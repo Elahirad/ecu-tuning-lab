@@ -34,7 +34,7 @@ function ECU(p) {
     detect: () => null, blocks: () => [], fix: () => [], ckText: '', ckNote: '', findings: [], quick: [],
     bname: f => f.known ? p.name : p.name + ', unsupported version',
     unknownNote: f => `<div class="note bad"><p><b>${esc(f.name)} is a ${p.name} file, but not a version this editor knows.</b> Its addresses may be different.</p></div>`,
-    dtcN: 0, dtcSize: 1, dtcIntro: '', ...p};
+    check: () => [], dtcN: 0, dtcSize: 1, dtcIntro: '', ...p};
 }
 // which ECU and build a file is; the fallback profile takes files nobody recognises
 function identify(data, orig) {
@@ -94,6 +94,45 @@ function fixChecksums(d) {
     wr(d, at, 'u32', w); done.push({...b, at, w});
   }
   return done;
+}
+
+/* ---------- Intel HEX ---------- */
+const isHex = d => d[0] === 0x3A && /^:[0-9A-Fa-f]{10}/.test(String.fromCharCode(...d.slice(0, 11)));
+// data records of a HEX file: {at: text offset of the data digits, a: address, n: bytes}. Throws on a damaged file.
+function hexRecs(src) {
+  const nib = c => c >= 48 && c <= 57 ? c - 48 : c >= 65 && c <= 70 ? c - 55 : c >= 97 && c <= 102 ? c - 87 : NaN, by = p => nib(src[p]) << 4 | nib(src[p + 1]), out = [];
+  let hi = 0;
+  for (let p = 0, line = 1; p < src.length; line++) {
+    let e = src.indexOf(10, p); if (e < 0) e = src.length;
+    if (src[p] === 0x3A) {
+      const n = by(p + 1), type = by(p + 7); let sum = 0;
+      if (p + 11 + 2 * n > e) throw Error('line ' + line + ' is cut short');
+      for (let i = 0; i < n + 5; i++) { const c = p + 1 + 2 * i; if (Number.isNaN(nib(src[c])) || Number.isNaN(nib(src[c + 1]))) throw Error('line ' + line + ' is not HEX'); sum += by(c); }
+      if (sum & 255) throw Error('line ' + line + ' has a wrong checksum');
+      if (type === 4) hi = (by(p + 9) << 8 | by(p + 11)) * 65536; else if (type === 2) hi = (by(p + 9) << 8 | by(p + 11)) * 16;
+      else if (type === 0) out.push({at: p + 9, a: hi + (by(p + 3) << 8 | by(p + 5)), n});
+    }
+    p = e + 1;
+  }
+  return out;
+}
+function hexRead(src) { // flash image; bytes the file does not hold are FF. Records above 16 MB (option bytes) are kept in the text but not shown.
+  const l = hexRecs(src).filter(r => r.a + r.n <= 1 << 24), size = l.reduce((m, r) => Math.max(m, r.a + r.n), 0), d = new Uint8Array(size).fill(255);
+  for (const r of l) for (let i = 0; i < r.n; i++) d[r.a + i] = parseInt(String.fromCharCode(src[r.at + 2 * i], src[r.at + 2 * i + 1]), 16);
+  return d;
+}
+function hexWrite(src, d) { // the same file with changed bytes replaced; every other character stays as it was
+  const out = src.slice(), was = hexRead(src), held = new Uint8Array(d.length), H = '0123456789ABCDEF', h = '0123456789abcdef';
+  const put = (p, v, s) => { out[p] = s.charCodeAt(v >> 4); out[p + 1] = s.charCodeAt(v & 15); };
+  for (const r of hexRecs(src)) {
+    if (r.a + r.n > d.length) continue;
+    held.fill(1, r.a, r.a + r.n); let dl = 0;
+    const low = src.slice(r.at, r.at + 2 * r.n + 2).some(c => c >= 97);
+    for (let i = 0; i < r.n; i++) if (d[r.a + i] !== was[r.a + i]) { put(r.at + 2 * i, d[r.a + i], low ? h : H); dl += d[r.a + i] - was[r.a + i]; }
+    if (dl) { const c = r.at + 2 * r.n; put(c, parseInt(String.fromCharCode(src[c], src[c + 1]), 16) - dl & 255, low ? h : H); }
+  }
+  for (let i = 0; i < d.length; i++) if (d[i] !== was[i] && !held[i]) throw Error('the original HEX file has no data at ' + hex(i));
+  return out;
 }
 
 /* ---------- build detection ---------- */

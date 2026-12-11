@@ -5,3 +5,4 @@ state.pkl
 state_ext.pkl
 # edited dumps saved from the editor
 *_edited.bin
+state_*.pkl

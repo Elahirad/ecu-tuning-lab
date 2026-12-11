@@ -2,7 +2,7 @@
 import {spawn} from 'child_process'; import fs from 'fs'; import os from 'os'; import path from 'path';
 import {fileURLToPath, pathToFileURL} from 'url';
 const H = path.dirname(fileURLToPath(import.meta.url)), M = path.join(H, '..', '..', 'Experiments');
-const shots = process.argv[2], A = path.join(M, 'AECS DENA', 'EF7_WithVacum_34A8T4P38B', 'bins') + path.sep, K = path.join(M, 'KESENS', '207_2001BA0095', 'bins') + path.sep;
+const shots = process.argv[2], A = path.join(M, 'AECS DENA', 'EF7_WithVacum_34A8T4P38B', 'bins') + path.sep, K = path.join(M, 'KESENS', '207_2001BA0095', 'bins') + path.sep, G = path.join(M, 'D6AT DENA', 'IK02121580', 'bins') + path.sep;
 const PAGE = process.env.EDITOR || path.join(H, '..', 'ECU_Editor.html'), CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'ecu-'));
 const ch = spawn(CHROME, ['--headless=new', '--remote-debugging-port=9377', '--user-data-dir=' + prof, '--window-size=1500,1000', '--no-first-run', 'about:blank'], {stdio: 'ignore'});
@@ -45,4 +45,17 @@ ok('undo across ECUs', await ev('ACT.pick({i:1}),apply([par(0x22E98,40000)],"x")
 await pick(5); await ev('go("home")'); ok('unsupported locked', await ev('$("#nav").innerText.replace(/\\n/g,",")') , await ev('$("#nav").innerText.replace(/\\n/g,",")')); await shot('9locked');
 await pick(1); await ev('saveDlg()'); await shot('a_save'); ok('saved copy is valid', await ev('(()=>{apply([par(0x22E98,40000)],"x");let out;const d=dl;window.dl=(n,x)=>out=out||x;globalThis.dl=window.dl;doSave();const good=out&&PROF.blocks(out).every(b=>b.ok)&&rd(out,0x22E98,"u16")===40000;ACT.undo();return good})()'));
 ok('search finds', await ev('S.q="3c3eb",nav(),$("#nav").innerText.includes("Base spark A")')); await ev('S.q="";nav()');
+// gearbox: HEX in and out, two versions, safety check
+await open(G + 'DAE_D6AT_DENA_IK02121580.hex', G + 'DAE_D6AT_DENA_IK01301780.bin');
+ok('gearbox detected', (await ev('S.files.slice(6).map(f=>f.ecu+":"+f.build+":"+f.known+":"+!!f.src).join()')) === 'd6at:new:true:true,d6at:old:true:false');
+for (const i of [6, 7]) { await pick(i); const n = await ev(`(()=>{let n=0,m=0;for(const p of PAGES){go(p[0]);n++} for(const g of DEFS.groups){go('group:'+g[0]);n++} for(const t of TABS){S.view={k:'table',id:t.a};S.sel=null;body();n++; if(base(t,F())==null){m++;continue} if(!document.querySelector('#grid td'))throw Error('no grid '+hex(t.a)); if(/NaN|undefined/.test($('main').textContent))throw Error('NaN in '+hex(t.a))} go('home');return n+' views, '+m+' not in this version'})()`); ok('views file ' + i, /views/.test(n), n + ' ck=' + await ev('ckBad(F())')); }
+await pick(6); ok('1>2 mode 0 reads 10 … 29 km/h', await ev('(r=>r[0]===10&&r[15]===29)(PROF.row(F(),F().data,5,0))'));
+ok('old version reads its own address', await ev('(()=>{const t=tabBy.get(0x10B92E);return base(t,S.files[7])===0x10B81A&&PROF.row(S.files[7],S.files[7].data,5,0).join()===PROF.row(F(),F().data,5,0).join()})()'));
+await ev('go("table:"+0x10BBCE)'); await shot('b_shift');
+ok('unsafe shift is flagged', await ev('(()=>{const b=0x10B92E+2*5;apply([{a:b,t:"u16",v:1*128}],"x");const w=PROF.check(F());ACT.undo();return w.length===2&&/hunt/.test(w.join())&&!PROF.check(F()).length})()'));
+ok('quick sport', true, await ev('doQuick("t_sport"),S.undo.at(-1).ch.length+" values, check: "+(PROF.check(F()).join()||"none")'));
+ok('HEX save round trip', await ev(`(()=>{const c=F().data.slice();PROF.fix(c);const h=hexWrite(F().src,c),back=hexRead(h);let lines=0;const a=new TextDecoder().decode(F().src).split('\\n'),b=new TextDecoder().decode(h).split('\\n');a.forEach((l,i)=>{if(l!==b[i])lines++});return back.length===c.length&&back.every((v,i)=>v===c[i])&&PROF.blocks(back).every(b=>b.ok)&&lines>0&&lines<=40&&a.length===b.length})()`));
+ok('same file as tcu_shift.py sport', (await ev(`(async()=>{const c=F().data.slice();PROF.fix(c);return [...new Uint8Array(await crypto.subtle.digest('SHA-1',hexWrite(F().src,c)))].map(x=>x.toString(16).padStart(2,'0')).join('')})()`)) === 'aec9b5701154158dc97a3e221bf0476d986bd929');
+ok('quick sport undone', await ev('ACT.undo(),nEdited(F())===0'));
+ok('HEX writer on a small file', await ev(`(()=>{const t=new TextEncoder().encode(':020000040000FA\\n:0400000001020304F2\\n:00000001FF\\n'),d=hexRead(t);if(d.join()!=='1,2,3,4')return false;d[1]=0x12;const o=new TextDecoder().decode(hexWrite(t,d));let thrown=false;try{hexWrite(t,Uint8Array.of(1,2,3,4,5))}catch(e){thrown=/no data/.test(e.message)}return o===':020000040000FA\\n:0400000001120304E2\\n:00000001FF\\n'&&thrown})()`));
 ok('no page errors', !errs.length, errs.join('\n')); console.log(bad ? bad + ' FAILED' : 'ALL OK'); await cmd('Browser.close'); await wait(500); ch.kill(); try { fs.rmSync(prof, {recursive: true, force: true}); } catch {} process.exit(bad ? 1 : 0);

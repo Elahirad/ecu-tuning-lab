@@ -41,7 +41,7 @@ html = '''<!DOCTYPE html>
 <style>%s</style></head><body>
 <header id="top"></header>
 <aside><div class="sf"><input id="q" type="search" placeholder="Search tables and notes" aria-label="Search tables and notes"><select id="filt" aria-label="Which tables to show"><option value="all">All tables</option><option value="named">Only identified ones</option><option value="edit">Only edited</option><option value="diff">Only different from comparison</option></select></div><nav id="nav"></nav></aside>
-<main tabindex="-1"></main><dialog id="dlg"></dialog><div id="toast" role="status"></div><input type="file" id="fi" multiple accept=".bin,.ori,.mod" hidden>
+<main tabindex="-1"></main><dialog id="dlg"></dialog><div id="toast" role="status"></div><input type="file" id="fi" multiple accept=".bin,.ori,.mod,.hex" hidden>
 <script>const ALLDEFS=%s;</script>
 <script>%s</script>
 </body></html>''' % (R('app.css'), alldefs, code)

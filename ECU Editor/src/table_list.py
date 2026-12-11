@@ -1,7 +1,7 @@
 """Write TABLES.md (named tables, settings, inputs) and all_tables.csv (everything) into each ECU's docs.   python table_list.py"""
 import os, json, csv
 H = os.path.dirname(os.path.abspath(__file__)); EXP = os.path.join(H, '..', '..', 'Experiments')
-DOCS = {'aecs': ('AECS DENA', 'EF7_WithVacum_34A8T4P38B'), 'kesens': ('KESENS', '207_2001BA0095')}
+DOCS = {'aecs': ('AECS DENA', 'EF7_WithVacum_34A8T4P38B'), 'kesens': ('KESENS', '207_2001BA0095'), 'd6at': ('D6AT DENA', 'IK02121580')}
 CONF = {'v': 'traced', 'p': 'probable', 'u': 'unknown'}
 cell = lambda s: ' '.join(str(s or '').split()).replace('|', '\\|').replace('**', '')
 for id, p in DOCS.items():

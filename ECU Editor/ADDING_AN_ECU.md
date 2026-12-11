@@ -39,6 +39,7 @@ A new software version of an ECU that is already there is usually *not* a new EC
 | `dtcItems(f, i, on)` | If given, the fault page shows on/off switches and writes these cells. Otherwise it shows a number to edit. | number |
 | `dtcSize`, `dtcExtra` | Bytes one fault entry owns; another `[address, bytes, label]` to mark in Hex. | 1, none |
 | `findings`, `quick`, `help` | Front-page cards, one-click changes, text for the help page. | empty |
+| `check(f)` | A list of warnings shown in the Save dialog, such as unsafe edits. | none |
 | `bname(f)`, `unknownNote(f)` | Label and warning for a file. | from `name` |
 
 A quick change with `only: 'manual'` appears only for that build. `f(v)` returns a list of `{a, t, v}` with absolute addresses and raw values; use `par(address, raw)` for a named setting and `tab(address, (raw, i) => newRaw)` for a whole table.

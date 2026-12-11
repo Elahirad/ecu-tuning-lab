@@ -1,6 +1,6 @@
 # ECU tuning
 
-Reverse engineering of two engine ECUs, and the editor built from it.
+Reverse engineering of two engine ECUs and a gearbox computer, and the editor built from it.
 
 ```
 ecu tuning/
@@ -13,6 +13,8 @@ ecu tuning/
         re tools and setup/   scripts, setup guide, disassembly
     KESENS/
       207_2001BA0095/         same layout
+    D6AT DENA/
+      IK02121580/             same layout: the automatic gearbox
 ```
 
 | I want to… | Go to |
@@ -20,19 +22,21 @@ ecu tuning/
 | Edit a bin | [ECU Editor/ECU_Editor.html](ECU%20Editor/ECU_Editor.html) |
 | Read what was found on the AECS (EF7 turbo) | [AECS docs](Experiments/AECS%20DENA/EF7_WithVacum_34A8T4P38B/docs/README.md) |
 | Read what was found on the KESENS (207) | [KESENS docs](Experiments/KESENS/207_2001BA0095/docs/README.md) |
-| Dig further into the code | AECS [tools](Experiments/AECS%20DENA/EF7_WithVacum_34A8T4P38B/re%20tools%20and%20setup/README.md), KESENS [tools](Experiments/KESENS/207_2001BA0095/re%20tools%20and%20setup/README.md) |
+| Read what was found on the D6AT gearbox | [D6AT docs](Experiments/D6AT%20DENA/IK02121580/docs/README.md) |
+| Dig further into the code | AECS [tools](Experiments/AECS%20DENA/EF7_WithVacum_34A8T4P38B/re%20tools%20and%20setup/README.md), KESENS [tools](Experiments/KESENS/207_2001BA0095/re%20tools%20and%20setup/README.md), D6AT [tools](Experiments/D6AT%20DENA/IK02121580/re%20tools%20and%20setup/README.md) |
 | Add another ECU | [ECU Editor/ADDING_AN_ECU.md](ECU%20Editor/ADDING_AN_ECU.md) |
 
-## The two ECUs
+## The ECUs
 
-| | AECS EF7 | KESENS 207 |
-|---|---|---|
-| Car | EF7 TC (DENA), automatic and 6-speed manual | Peugeot 207, TU5JP4 1.6 16V |
-| Software | 34A8T4P38B | 2001BA0095, 2001B30083 |
-| Chip | MPC5634M / SPC563M64, PowerPC VLE | Infineon TC1728, TriCore (Bosch ME17.8.8) |
-| Byte order | Big-endian | Little-endian |
-| Checksum | 16-bit word sum = 0 | CRC-32 = 0xCAFEAFFE |
-| Tables found / named | 1,221 / 122 | 611 / 69 |
+| | AECS EF7 | KESENS 207 | D6AT gearbox |
+|---|---|---|---|
+| Car | EF7 TC (DENA), automatic and 6-speed manual | Peugeot 207, TU5JP4 1.6 16V | DENA automatic (probably with the AECS automatic) |
+| Software | 34A8T4P38B | 2001BA0095, 2001B30083 | IK02121580, IK01301780 |
+| Chip | MPC5634M / SPC563M64, PowerPC VLE | Infineon TC1728, TriCore (Bosch ME17.8.8) | Renesas SH-2A, probably SH72531 |
+| Byte order | Big-endian | Little-endian | Big-endian |
+| Checksum | 16-bit word sum = 0 | CRC-32 = 0xCAFEAFFE | CRC-32 stored at 0x100244 |
+| Tables found / named | 1,221 / 122 | 611 / 69 | 1,401 / 134 |
+| File format | .bin | .bin | Intel HEX (.bin also opens) |
 
 ## Rules
 

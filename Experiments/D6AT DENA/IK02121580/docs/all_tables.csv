@@ -1,0 +1,1402 @@
+﻿address,old_build_address,type,nx,ny,x_input,y_input,x_axis_address,y_axis_address,area,name,scale,confidence,size_uncertain,layout_guessed,read_by
+0x10B3E0,0x10B328,s16,9,1,RAM FFF8305C (other scale),,0x10B3CE,,misc,,raw,unknown,,,62026
+0x10B4CE,0x10B3BA,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,2>1 downshift speed,×0.0078125 km/h,traced,,,6B4F4 6BA18 6BB8C
+0x10B5AE,0x10B49A,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,3>2 downshift speed,×0.0078125 km/h,traced,,,6B528 6BBB6 6BD16 6BE4C
+0x10B68E,0x10B57A,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,4>3 downshift speed,×0.0078125 km/h,traced,,,6B55A 6BD3E 6BEA6 6C002
+0x10B76E,0x10B65A,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,5>4 downshift speed,×0.0078125 km/h,traced,,,6B590 6BED6 6C05A
+0x10B84E,0x10B73A,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,6>5 downshift speed,×0.0078125 km/h,traced,,,6B5C6 6C08C
+0x10B92E,0x10B81A,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,1>2 upshift speed,×0.0078125 km/h,traced,,,6B3EC 6B8D0
+0x10BA0E,0x10B8FA,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,2>3 upshift speed,×0.0078125 km/h,traced,,,6B424 6B89C 6B9F2
+0x10BAEE,0x10B9DA,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,3>4 upshift speed,×0.0078125 km/h,traced,,,6B458 6B9C2 6BB2E
+0x10BBCE,0x10BABA,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,4>5 upshift speed,×0.0078125 km/h,traced,,,6B48E 6BB04 6BCB6
+0x10BCAE,0x10BB9A,u16,7,16,Drive mode,Pedal,0x10BD8F,0x10BD97,shift,5>6 upshift speed,×0.0078125 km/h,traced,,,6B4C2 6B96C 6BC8C 6BDDE
+0x10BE24,0x10BD14,u16,10,1,?,,0x10BE10,,sctl,,raw,unknown,,,6E086
+0x10BEB0,,u16,10,8,RAM FFF81416,RAM FFF81418,0x10BE8C,0x10BEA0,sctl,,raw,unknown,,,73C5C
+0x10BF92,0x10BDBA,u16,15,10,Oil temp,RAM FFF813E4,0x10BF6E,0x10BF7E,sctl,,raw,unknown,,,746A2
+0x10C0E4,0x10BF0C,u16,15,10,Oil temp,RAM FFF813E6,0x10C0C0,0x10C0D0,sctl,,raw,unknown,,,74996
+0x10C236,0x10C05E,u16,15,10,Oil temp,RAM FFF813E8,0x10C212,0x10C222,sctl,,raw,unknown,,,73DCC
+0x10C388,0x10C1B0,u16,15,10,Oil temp,RAM FFF813EA,0x10C364,0x10C374,sctl,,raw,unknown,,,74132
+0x10C4DA,0x10C302,u16,15,10,Oil temp,RAM FFF813EC,0x10C4B6,0x10C4C6,sctl,,raw,unknown,,,74404
+0x10C606,0x10C42E,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74634
+0x10C624,0x10C44C,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,7491A
+0x10C642,0x10C46A,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,73D52
+0x10C660,0x10C488,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,740B4
+0x10C67E,0x10C4A6,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74362
+0x10C69C,0x10C4C4,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74650
+0x10C6BA,0x10C4E2,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74936
+0x10C6D8,0x10C500,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,73D6C
+0x10C6F6,0x10C51E,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,740D2
+0x10C714,0x10C53C,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,7437C
+0x10C752,0x10C57A,u16,15,1,RAM FFF819DC,,0x10C734,,sctl,,raw,unknown,,,75292 76812 7B730 7D336
+0x10C790,0x10C5B8,u16,15,1,RAM FFF819DC,,0x10C772,,sctl,,raw,unknown,,,74E54 763D0
+0x10C7CE,0x10C5F6,u16,15,1,RAM FFF819DC,,0x10C7B0,,sctl,,raw,unknown,,,75B30 76C50 77090 774D0
+0x10C80C,0x10C634,u16,15,1,RAM FFF81DA6,,0x10C7EE,,sctl,,raw,unknown,,,7C54C 7DA6A 7E154 7EF38
+0x10C84A,0x10C672,u16,15,1,RAM FFF819DC,,0x10C82C,,sctl,,raw,unknown,,,756E2 75F82 7BE4C 7CC26
+0x10C868,0x10C690,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,7466A
+0x10C886,0x10C6AE,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74952
+0x10C8A4,0x10C6CC,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,73D8A
+0x10C8C2,0x10C6EA,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,740EA
+0x10C8E0,0x10C708,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,743BE
+0x10C8FE,0x10C726,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74B7A
+0x10C93C,0x10C764,u16,15,1,RAM FFF814F8,,0x10C91E,,sctl,,raw,unknown,,,747BA 748E6
+0x10C95A,0x10C782,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,747D6
+0x10C998,0x10C7C0,u16,15,1,RAM FFF814F6,,0x10C97A,,sctl,,raw,unknown,,,74812 748AC
+0x10C9B6,0x10C7DE,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74832
+0x10C9F4,0x10C81C,u16,15,1,?,,0x10C9D6,,sctl,,raw,unknown,,,74AAE 74B48
+0x10CA12,0x10C83A,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74AD0
+0x10CA50,0x10C878,u16,15,1,?,,0x10CA32,,sctl,,raw,unknown,,,73EBE 73F58 73FD4 74084
+0x10CA6E,0x10C896,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,73EDA
+0x10CAAC,0x10C8D4,u16,15,1,?,,0x10CA8E,,sctl,,raw,unknown,,,74222 742B4 74334
+0x10CACA,0x10C8F2,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74240
+0x10CB08,0x10C930,u16,15,1,?,,0x10CAEA,,sctl,,raw,unknown,,,744F2 74586 74602
+0x10CB26,0x10C94E,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74512
+0x10CB44,0x10C96C,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74710
+0x10CB53,0x10C97B,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,749E0
+0x10CB62,0x10C98A,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,73E14
+0x10CB71,0x10C999,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74178
+0x10CB80,0x10C9A8,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,7444A
+0x10CB8F,0x10C9B7,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,7472A
+0x10CB9E,0x10C9C6,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74A22
+0x10CBAD,0x10C9D5,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,73E38
+0x10CBBC,0x10C9E4,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74192
+0x10CBCB,0x10C9F3,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74462
+0x10CBDA,0x10CA02,u8,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,74B92
+0x10CCCC,0x10CAF4,u16,15,1,RAM FFF8155E,,0x10CCAE,,sctl,,raw,unknown,,,74DFE 75270 75F26 767EC
+0x10CD0A,0x10CB32,u16,15,1,RAM FFF81560,,0x10CCEC,,sctl,,raw,unknown,,,74E36 763AA 7B6FA 7F5BE
+0x10CD48,0x10CB70,u16,15,1,RAM FFF81562,,0x10CD2A,,sctl,,raw,unknown,,,75B0E 76C32 7706E 774B0
+0x10CD86,0x10CBAE,u16,15,1,RAM FFF81564,,0x10CD68,,sctl,,raw,unknown,,,7568A 767BC 76BFA 7703A
+0x10CDC4,0x10CBEC,u16,15,1,RAM FFF81566,,0x10CDA6,,sctl,,raw,unknown,,,75240 756CC 75ADC 75F5E
+0x10CE02,0x10CC2A,u16,15,1,RAM FFF8155E,,0x10CDE4,,sctl,,raw,unknown,,,74E1A 75F44 77496 7BE2E
+0x10CE40,0x10CC68,u16,15,1,Speed 190C,,0x10CE22,,sctl,,raw,unknown,,,7B712 7F5D8 7FDCE 8065E
+0x10CE7E,0x10CCA6,u16,15,1,Speed 190C,,0x10CE60,,sctl,,raw,unknown,,,7CC0A 7E134 7E834 7EF18
+0x10CEBC,0x10CCE4,u16,15,1,RAM FFF81564,,0x10CE9E,,sctl,,raw,unknown,,,756A6 767D6 76C16 77056
+0x10CEFA,0x10CD22,u16,15,1,RAM FFF81566,,0x10CEDC,,sctl,,raw,unknown,,,7525A 75AFA 76392 7C530
+0x10CF38,0x10CD60,u16,15,1,RAM FFF8155E,,0x10CF1A,,sctl,,raw,unknown,,,74DCC 75EF4 77448 7BDE8
+0x10CF76,0x10CD9E,u16,15,1,?,,0x10CF58,,sctl,,raw,unknown,,,7B6C8 7F588 7FD7E 8060E
+0x10CFB4,0x10CDDC,u16,15,1,?,,0x10CF96,,sctl,,raw,unknown,,,7CBBE 7E0E4 7E7E4 7EEC8
+0x10CFF2,0x10CE1A,u16,15,1,RAM FFF81564,,0x10CFD4,,sctl,,raw,unknown,,,75654 76786 76BC2 77004
+0x10D030,0x10CE58,u16,15,1,RAM FFF81566,,0x10D012,,sctl,,raw,unknown,,,7520C 75AA4 76340 7C4E2
+0x10D06E,0x10CE96,u16,15,1,RAM FFF8155E,,0x10D050,,sctl,,raw,unknown,,,74DEE 75F14 77462 7BE00
+0x10D0AC,0x10CED4,u16,15,1,Speed 190C,,0x10D08E,,sctl,,raw,unknown,,,7B6E4 7F5A4 7FD9A 8062A
+0x10D0EA,0x10CF12,u16,15,1,Speed 190C,,0x10D0CC,,sctl,,raw,unknown,,,7CBD8 7E100 7E800 7EEE4
+0x10D128,0x10CF50,u16,15,1,RAM FFF81564,,0x10D10A,,sctl,,raw,unknown,,,7566E 767A0 76BE4 7701E
+0x10D166,0x10CF8E,u16,15,1,RAM FFF81566,,0x10D148,,sctl,,raw,unknown,,,75222 75ABE 7635A 7C4FC
+0x10D1C4,,u16,15,15,RAM FFF81568,RAM FFF81588,0x10D188,0x10D1A6,pershift,,raw,unknown,,,750D2
+0x10D3C6,0x10D1EE,u16,15,15,RAM FFF81568,RAM FFF81588,0x10D38A,0x10D3A8,pershift,,raw,unknown,,,76648
+0x10D5C8,0x10D3F0,u16,15,15,RAM FFF81568,RAM FFF81588,0x10D58C,0x10D5AA,pershift,,raw,unknown,,,7551E
+0x10D7CA,0x10D5F2,u16,15,15,RAM FFF81568,RAM FFF81588,0x10D78E,0x10D7AC,pershift,,raw,unknown,,,76A8A
+0x10D9CC,0x10D7F4,u16,15,15,RAM FFF81568,RAM FFF81588,0x10D990,0x10D9AE,pershift,,raw,unknown,,,76ECC
+0x10DBCE,0x10D9F6,u16,15,15,RAM FFF81568,RAM FFF81588,0x10DB92,0x10DBB0,pershift,,raw,unknown,,,7596E
+0x10DDD0,0x10DBF8,u16,15,15,RAM FFF81568,RAM FFF81588,0x10DD94,0x10DDB2,pershift,,raw,unknown,,,7730E
+0x10DFD2,0x10DDFA,u16,15,15,RAM FFF81568,RAM FFF81588,0x10DF96,0x10DFB4,pershift,,raw,unknown,,,75DBE
+0x10E1D4,0x10DFFC,u16,15,15,RAM FFF81568,RAM FFF81588,0x10E198,0x10E1B6,pershift,,raw,unknown,,,7774C
+0x10E3D6,0x10E1FE,u16,15,15,RAM FFF81568,RAM FFF81588,0x10E39A,0x10E3B8,pershift,,raw,unknown,,,7620A
+0x10E59A,0x10E3C2,u16,15,1,Turbine speed,,0x11D5D0,,ramp,,raw,unknown,,,7AB02
+0x10E5B8,0x10E3E0,u16,15,1,Turbine speed,,0x11D5D0,,ramp,,raw,unknown,,,7A9C6
+0x10E5DA,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F8E2
+0x10E5F8,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F8CE
+0x10E616,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F902
+0x10E634,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80106
+0x10E652,0x11B59A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,800EE
+0x10E670,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,80120
+0x10E68E,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,8098C
+0x10E6AC,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,80976
+0x10E6CA,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,809AE
+0x10E6E8,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F9EA
+0x10E706,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F9D6
+0x10E724,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7FA02
+0x10E742,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,801C4
+0x10E760,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,801AA
+0x10E77E,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,801DE
+0x10E79C,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80A50
+0x10E7BA,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,80A36
+0x10E7D8,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,80A8C
+0x10E816,,u16,15,1,RAM FFF81EEC,,0x10E7F8,,ramp,,raw,unknown,,,80372
+0x10E834,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80284
+0x10E852,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,8024A
+0x10E870,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,8029C
+0x10E8AE,,u16,15,1,RAM FFF81EEC,,0x10E890,,ramp,,raw,unknown,,,80C06
+0x10E8CC,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80B0C
+0x10E8EA,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,80AF6
+0x10E908,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,80B26
+0x10E926,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,802D0
+0x10E944,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,802B8
+0x10E962,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,802E8
+0x10E980,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80B5C
+0x10E99E,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,80B42
+0x10E9BC,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,80B7A
+0x10E9DA,,s16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F926 809D2
+0x10E9F8,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F942 809EE
+0x10EA16,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F95A 80A04
+0x10EA34,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F970 80A1E
+0x10EA72,,u16,15,1,Output speed,,0x10EA54,,ramp,,raw,unknown,,,7FB58
+0x10EA90,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F988
+0x10EAAE,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F9A2
+0x10EACC,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F9BC
+0x10EAEA,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80350
+0x10EB08,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80BD8
+0x10EB26,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7B604 7D22E 7E73E 7FBBA
+0x10EB44,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C470 7D94C 7E06C 7EE50
+0x10EB62,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7BD3E 7CB4C 7F50E 8048C
+0x10EB80,,s16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BFB2
+0x10EB9E,,s16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DBC0
+0x10EBBC,,s16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C6B8
+0x10EBDA,,s16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E2AA
+0x10EBF8,,s16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CD96
+0x10EC16,,s16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E9AE
+0x10EC34,,s16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D4A2
+0x10EC72,0x11A4C8,u16,15,1,?,,0x10EC54,,ramp,,raw,unknown,,,7BB5A 80220
+0x10ECB0,,u16,15,1,?,,0x10EC92,,ramp,,raw,unknown,,,7FA44 80ACA
+0x10ECEE,0x11A506,u16,15,1,?,,0x10ECD0,,ramp,,raw,unknown,,,7C2D6
+0x10ED2C,0x11A544,u16,15,1,?,,0x10ED0E,,ramp,,raw,unknown,,,7DEC0
+0x10ED6A,0x11A582,u16,15,1,?,,0x10ED4C,,ramp,,raw,unknown,,,7C9C6
+0x10EDA8,0x11A5C0,u16,15,1,?,,0x10ED8A,,ramp,,raw,unknown,,,7E5AA
+0x10EDE6,0x11A5FE,u16,15,1,?,,0x10EDC8,,ramp,,raw,unknown,,,7D0A0
+0x10EE24,0x11A63C,u16,15,1,?,,0x10EE06,,ramp,,raw,unknown,,,7F364
+0x10EE62,0x11A67A,u16,15,1,?,,0x10EE44,,ramp,,raw,unknown,,,7ECAC
+0x10EEA0,0x11A6B8,u16,15,1,?,,0x10EE82,,ramp,,raw,unknown,,,7D7AA
+0x10EEBE,0x11A6D6,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,81904
+0x10EEDC,0x11A6F4,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,829E2
+0x10EEFA,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7FF0A 807B8
+0x10EF1A,0x11A712,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,81916
+0x10EF38,0x11A730,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,829F4
+0x10EF76,,u16,15,1,RAM FFF81EEC,,0x10EF58,,ramp,,raw,unknown,,,7FEDE
+0x10EF94,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7FE94
+0x10EFB2,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7FEB0
+0x10EFD0,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7FE78
+0x10F00E,,u16,15,1,RAM FFF81EEC,,0x10EFF0,,ramp,,raw,unknown,,,8078C
+0x10F02C,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80716
+0x10F04A,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,8075C
+0x10F068,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,806FA
+0x10F086,0x11A74E,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7BA58
+0x10F0A4,0x11A76C,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7BA40
+0x10F0C2,0x11A78A,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BA70
+0x10F0E0,0x11A7A8,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C18E 81C94
+0x10F0FE,0x11A7C6,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C178 81C7A
+0x10F11C,0x11A7E4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C1A8 81CAE
+0x10F13A,0x11A802,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DE64
+0x10F158,0x11A820,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7DE4A
+0x10F176,0x11A83E,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DE7C
+0x10F194,0x11A85C,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C880 82DB2
+0x10F1B2,0x11A87A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C866 82D98
+0x10F1D0,0x11A898,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C898 82DCC
+0x10F1EE,0x11A8B6,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E54E 8116A
+0x10F20C,0x11A8D4,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7E534 81150
+0x10F22A,0x11A8F2,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E566 81182
+0x10F248,0x11A910,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CF58
+0x10F266,0x11A92E,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7CF42
+0x10F284,0x11A94C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CF74
+0x10F2A2,0x11A96A,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F308
+0x10F2C0,0x11A988,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F2EE
+0x10F2DE,0x11A9A6,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F320
+0x10F2FC,0x11A9C4,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7EC50 8227A
+0x10F31A,0x11A9E2,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7EC36 82260
+0x10F338,0x11AA00,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EC68 82292
+0x10F356,0x11AA1E,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D666
+0x10F374,0x11AA3C,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D64E
+0x10F392,0x11AA5A,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D67C
+0x10F3B0,0x11AA78,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7BB04
+0x10F3CE,0x11AA96,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7BAEE
+0x10F3EC,0x11AAB4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BB1C
+0x10F40A,0x11AAD2,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C280 8156E 81D90
+0x10F428,0x11AAF0,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C268 81554 81D74
+0x10F446,0x11AB0E,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C298 81588 81DAA
+0x10F464,0x11AB2C,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DD46
+0x10F482,0x11AB4A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7DD60
+0x10F4A0,0x11AB68,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DD78
+0x10F4BE,0x11AB86,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C970 82682 82EBE
+0x10F4DC,0x11ABA4,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C95A 8266A 82EA4
+0x10F4FA,0x11ABC2,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C988 8269C 82ED6
+0x10F518,0x11ABE0,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E430 8107A 812A2
+0x10F536,0x11ABFE,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7E44A 81094 812C0
+0x10F554,0x11AC1C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E462 810AE 812DC
+0x10F572,0x11AC3A,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D04C
+0x10F590,0x11AC58,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D034
+0x10F5AE,0x11AC76,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D066
+0x10F5CC,0x11AC94,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F1EA
+0x10F5EA,0x11ACB2,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F204
+0x10F608,0x11ACD0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F21C
+0x10F626,0x11ACEE,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7EB32 82154 823B6
+0x10F644,0x11AD0C,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7EB4C 8216E 823D0
+0x10F662,0x11AD2A,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EB64 82188 823EC
+0x10F680,0x11AD48,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D758
+0x10F69E,0x11AD66,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D740
+0x10F6BC,0x11AD84,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D770
+0x10F6DA,,s16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7BA8A 8013E
+0x10F6F8,0x11ADC0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BAA2 80158
+0x10F716,0x11ADDE,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C1C2 81520 81CCA
+0x10F734,0x11ADFC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C1D6 81538 81CE4
+0x10F752,0x11AE1A,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DD94
+0x10F770,0x11AE38,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DDAC
+0x10F78E,0x11AE56,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C8B2 82630 82DE8
+0x10F7AC,0x11AE74,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C8CA 8264C 82E02
+0x10F7CA,0x11AE92,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E47E 810CA 812F8
+0x10F7E8,0x11AEB0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E496 810E4 8130E
+0x10F806,0x11AECE,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CF8E
+0x10F824,0x11AEEC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CFA0
+0x10F842,0x11AF0A,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F238
+0x10F860,0x11AF28,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F250
+0x10F87E,0x11AF46,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7EB80 821A4 82408
+0x10F89C,0x11AF64,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EB98 821BE 8241E
+0x10F8BA,0x11AF82,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D698
+0x10F8D8,0x11AFA0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D6AA
+0x10F8F6,0x11AFBE,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7BABC 80174
+0x10F914,0x11AFDC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BAD4 8018E
+0x10F932,0x11AFFA,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C1F0 817BC
+0x10F950,0x11B018,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C208 817D4
+0x10F96E,0x11B036,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DDC8
+0x10F98C,0x11B054,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DDE0
+0x10F9AA,0x11B072,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C8E2 8289A 82E1E
+0x10F9C8,0x11B090,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C8F6 828B2 82E38
+0x10F9E6,0x11B0AE,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E4B2
+0x10FA04,0x11B0CC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E4CA
+0x10FA22,0x11B0EA,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CFBC
+0x10FA40,0x11B108,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CFD2
+0x10FA5E,0x11B126,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F26C
+0x10FA7C,0x11B144,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F284
+0x10FA9A,0x11B162,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7EBB4 821DA
+0x10FAB8,0x11B180,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EBCC 821F4
+0x10FAD6,0x11B19E,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D6C8
+0x10FAF4,0x11B1BC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D6DE
+0x10FB12,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7BB86 8003E
+0x10FB30,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7BB9C 80058
+0x10FB4E,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BBC2 80072
+0x10FB6C,0x11B216,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,800D6
+0x10FB8A,0x11B252,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,808CE
+0x10FBA8,0x11B270,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,808E8
+0x10FBC6,0x11B28E,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,80904
+0x10FBE4,0x11B2AC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,8095E
+0x10FC02,0x11B2CA,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C222 81D00
+0x10FC20,0x11B2E8,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C23A 81D1A
+0x10FC3E,0x11B306,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C24C 81D34
+0x10FC5C,0x11B324,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DDFC
+0x10FC7A,0x11B342,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7DE16
+0x10FC98,0x11B360,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DE2E
+0x10FCB6,0x11B37E,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C912 82E54
+0x10FCD4,0x11B39C,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C92A 82E6E
+0x10FCF2,0x11B3BA,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C940 82E88
+0x10FD10,0x11B3D8,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E4E6 81100
+0x10FD2E,0x11B3F6,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7E500 8111A
+0x10FD4C,0x11B414,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E518 81134
+0x10FD6A,0x11B432,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CFEE
+0x10FD88,0x11B450,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D008
+0x10FDA6,0x11B46E,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D01C
+0x10FDC4,0x11B48C,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F2A0
+0x10FDE2,0x11B4AA,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F2BA
+0x10FE00,0x11B4C8,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F2D2
+0x10FE1E,0x11B4E6,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7EBE8 82210
+0x10FE3C,0x11B504,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7EC02 8222A
+0x10FE5A,0x11B522,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EC1A 82244
+0x10FE78,0x11B540,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D6F6
+0x10FE96,0x11B55E,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D710
+0x10FEB4,0x11B57C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D724
+0x10FED2,0x11B1F8,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,8008E
+0x10FEF0,0x11B5B8,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,80916
+0x10FF0E,0x11B5D6,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7B77E 7FDEA
+0x10FF2C,0x11B5F4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BE9A 81496 81AD0
+0x10FF4A,0x11B612,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DB5C
+0x10FF68,0x11B630,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C59A 825AA 82B98
+0x10FF86,0x11B64E,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E246 80EF0
+0x10FFA4,0x11B66C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CC76
+0x10FFC2,0x11B68A,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F02A
+0x10FFE0,0x11B6A8,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E948 81FD0
+0x10FFFE,0x11B6C6,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D386
+0x11001C,0x11B6E4,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7B7DE
+0x11003A,0x11B702,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7BEFA 81B28
+0x110058,0x11B720,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C5FC 82BF0
+0x110076,0x11B73E,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7CCD8
+0x110094,0x11B75C,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D3E6
+0x1100B2,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,8050A
+0x1100D0,0x11B798,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DACA
+0x1100EE,0x11B7B6,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E1B4 80E90
+0x11010C,0x11B7D4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EF9A
+0x11012A,0x11B7F2,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E8B6 81F70
+0x110148,0x11B810,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7B7C4
+0x110166,0x11B82E,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BEE0 81B0C
+0x110184,0x11B84C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C5E0 82BD4
+0x1101A2,0x11B86A,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CCBC
+0x1101C0,0x11B888,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D3CC
+0x1101DE,0x11B8A6,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7B9A4
+0x1101EE,0x11B8B6,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7B9C0
+0x11020C,0x11B8D4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BA24
+0x11022A,0x11B8F2,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C128
+0x110239,0x11B901,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C0EC
+0x110248,0x11B910,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C144
+0x110266,0x11B92E,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C108
+0x1102A2,0x11B96A,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C15A
+0x1102C0,0x11B988,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DCF8
+0x1102D0,0x11B998,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7DD12
+0x1102EE,0x11B9B6,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DD2A
+0x11030C,0x11B9D4,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C816
+0x11031B,0x11B9E3,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C7E6
+0x110348,0x11BA10,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C830
+0x110384,0x11BA4C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C84A
+0x1103A2,0x11BA6A,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,81C2A
+0x1103B2,0x11BA7A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,81C44
+0x1103D0,0x11BA98,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,81C5E
+0x1103EE,0x11BAB6,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E3E2 8102A
+0x1103FE,0x11BAC6,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7E3FC 81044
+0x11041C,0x11BAE4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E414 8105E
+0x11043A,0x11BB02,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CEF2
+0x110449,0x11BB11,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CEC2
+0x110476,0x11BB20,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7CF0C
+0x1104B2,0x11BB7A,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CF26
+0x1104D0,0x11BB98,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F19C
+0x1104E0,0x11BBA8,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F1B6
+0x1104FE,0x11BBC6,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F1CE
+0x11051C,0x11BBE4,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,82D0E
+0x11052C,0x11BBF4,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,82D28
+0x11054A,0x11BC12,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,82D42
+0x110568,0x11BC30,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7EAE4 82104
+0x110578,0x11BC40,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7EAFE 8211E
+0x110596,0x11BC5E,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EB16 82138
+0x1105B4,0x11BC7C,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D5FE
+0x1105C3,0x11BC8B,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D5DC
+0x1105F0,0x11BC9A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D618
+0x11062C,0x11BCF4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D632
+0x11064A,0x11BD12,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7B88A
+0x11065A,0x11BD22,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7B8A2
+0x110678,0x11BD40,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7B8BA
+0x110696,0x11BD5E,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,807D6
+0x1106A6,0x11BD6E,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,807EE
+0x1106C4,0x11BD8C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,80808
+0x1106E2,0x11BDAA,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7BFCE
+0x1106F2,0x11BDBA,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7BFE6
+0x110710,0x11BDD8,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7BFFE
+0x11072E,0x11BDF6,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DBDE
+0x11073E,0x11BE06,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7DBF8
+0x11075C,0x11BE24,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DC10
+0x11077A,0x11BE42,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C6FC
+0x11078A,0x11BE52,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C714
+0x1107A8,0x11BE70,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C72C
+0x1107C6,0x11BE8E,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,81B8A
+0x1107D6,0x11BE9E,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,81BA4
+0x1107F4,0x11BEBC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,81BBE
+0x110812,0x11BEDA,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E2C8 80F4A
+0x110822,0x11BEEA,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7E312 80F66
+0x110840,0x11BF08,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E32A 80F80
+0x11085E,0x11BF26,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CDD8
+0x11086E,0x11BF36,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7CDF0
+0x11088C,0x11BF54,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CE08
+0x1108AA,0x11BF72,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F084
+0x1108BA,0x11BF82,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F0A0
+0x1108D8,0x11BFA0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F0E4
+0x1108F6,0x11BFBE,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,82C6E
+0x110906,0x11BFCE,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,82C88
+0x110924,0x11BFEC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,82CA2
+0x110942,0x11C00A,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E9CC 8202A
+0x110952,0x11C01A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7E9E8 82046
+0x110970,0x11C038,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EA00 82060
+0x11098E,0x11C056,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D4BE
+0x11099E,0x11C066,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D4D6
+0x1109BC,0x11C084,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D4EE
+0x1109DA,0x11C0A2,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7FF4E
+0x1109EA,0x11C0B2,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7FF68
+0x110A08,0x11C0D0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7FF82
+0x110A26,0x11C0EE,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7B8D4
+0x110A36,0x11C0FE,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7B8EC
+0x110A54,0x11C11C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7B904
+0x110A72,0x11C13A,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C018
+0x110A82,0x11C14A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C030
+0x110AA0,0x11C168,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C048
+0x110ABE,0x11C186,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DC2C
+0x110ACE,0x11C196,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7DC46
+0x110AEC,0x11C1B4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DC5E
+0x110B0A,0x11C1D2,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C746
+0x110B1A,0x11C1E2,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C75E
+0x110B38,0x11C200,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C776
+0x110B56,0x11C21E,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,81BDA
+0x110B66,0x11C22E,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,81BF4
+0x110B84,0x11C24C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,81C0E
+0x110BA2,0x11C26A,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E346 80F9C
+0x110BB2,0x11C27A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7E360 80FB8
+0x110BD0,0x11C298,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E378 80FD2
+0x110BEE,0x11C2B6,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CE22
+0x110BFE,0x11C2C6,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7CE3A
+0x110C1C,0x11C2E4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CE52
+0x110C3A,0x11C302,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F100
+0x110C4A,0x11C312,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F11A
+0x110C68,0x11C330,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F132
+0x110C86,0x11C34E,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,82CBE
+0x110C96,0x11C35E,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,82CD8
+0x110CB4,0x11C37C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,82CF2
+0x110CD2,0x11C39A,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7EA1C 8207C
+0x110CE2,0x11C3AA,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7EA38 82098
+0x110D00,0x11C3C8,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EA50 820B2
+0x110D1E,0x11C3E6,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D508
+0x110D2E,0x11C3F6,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D520
+0x110D4C,0x11C414,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D538
+0x110D6A,0x11C432,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7B91E
+0x110D7A,0x11C442,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7B936
+0x110D98,0x11C460,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7B94E
+0x110DB6,0x11C47E,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80824
+0x110DC6,0x11C48E,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,8083C
+0x110DE4,0x11C4AC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,80856
+0x110E02,0x11C4CA,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C062 81768
+0x110E12,0x11C4DA,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C07A 81786
+0x110E30,0x11C4F8,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C0C4 817A2
+0x110E4E,0x11C516,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DC7A
+0x110E5E,0x11C526,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7DC94
+0x110E7C,0x11C544,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7DCDC
+0x110E9A,0x11C562,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C790 82848
+0x110EAA,0x11C572,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7C7A8 82864
+0x110EC8,0x11C590,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7C7C0 82882
+0x110EE6,0x11C5AE,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,818B6
+0x110EF6,0x11C5BE,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,818D0
+0x110F14,0x11C5DC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,818EE
+0x110F32,0x11C5FA,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E394
+0x110F42,0x11C60A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7E3AE
+0x110F60,0x11C628,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7E3C6
+0x110F7E,0x11C646,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CE6C
+0x110F8E,0x11C656,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7CE84
+0x110FAC,0x11C674,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7CE9C
+0x110FCA,0x11C692,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F14E
+0x110FDA,0x11C6A2,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F168
+0x110FF8,0x11C6C0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F180
+0x111016,0x11C6DE,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,82994
+0x111026,0x11C6EE,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,829AE
+0x111044,0x11C70C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,829CC
+0x111062,0x11C72A,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7EA6C
+0x111072,0x11C73A,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7EAB0
+0x111090,0x11C758,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7EAC8
+0x1110AE,0x11C776,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D552
+0x1110BE,0x11C786,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7D59C
+0x1110DC,0x11C7A4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7D5B4
+0x1110FA,0x11C7C2,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7FF9E
+0x11110A,0x11C7D2,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7FFB8
+0x111128,0x11C7F0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7FFD2
+0x1111DA,0x11C8A2,u16,11,1,RAM FFF81D82,,0x1111C4,,ramp,,raw,unknown,,,8324E 83652 83922 84654
+0x111210,0x11C8D8,u16,15,1,RAM FFF81D08,,0x1111F2,,ramp,,raw,unknown,,,7B79C 7FE0A
+0x11124E,0x11C916,u16,15,1,RAM FFF81D08,,0x111230,,ramp,,raw,unknown,,,7BEB8 814B6 81AF0
+0x11128C,0x11C954,u16,15,1,RAM FFF81D08,,0x11126E,,ramp,,raw,unknown,,,7DB7C
+0x1112CA,0x11C992,u16,15,1,RAM FFF81D08,,0x1112AC,,ramp,,raw,unknown,,,7C5B8 825CA 82BB8
+0x111308,0x11C9D0,u16,15,1,RAM FFF81D08,,0x1112EA,,ramp,,raw,unknown,,,7E266 80F10
+0x111346,0x11CA0E,u16,15,1,RAM FFF81D08,,0x111328,,ramp,,raw,unknown,,,7CC94
+0x111384,0x11CA4C,u16,15,1,RAM FFF81D08,,0x111366,,ramp,,raw,unknown,,,7F04A
+0x1113C2,0x11CA8A,u16,15,1,RAM FFF81D08,,0x1113A4,,ramp,,raw,unknown,,,7E968 81FF0
+0x111400,0x11CAC8,u16,15,1,RAM FFF81D08,,0x1113E2,,ramp,,raw,unknown,,,7D3A4
+0x111434,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7B86E
+0x111452,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F728
+0x111470,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,81504
+0x11148E,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7BF8A
+0x1114AC,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7DB98
+0x1114CA,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,82614
+0x1114E8,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7C690
+0x111506,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,8128A
+0x111524,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E282
+0x111542,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7CD6C
+0x111560,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F066
+0x11157E,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,8239A
+0x11159C,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7E984
+0x1115BA,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7D478
+0x1115D8,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80BC0
+0x1115F6,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80302
+0x111634,,u16,15,1,RAM FFF81D08,,0x111616,,ramp,,raw,unknown,,,7F6C8
+0x111672,,u16,15,1,RAM FFF81D08,,0x111654,,ramp,,raw,unknown,,,80698
+0x111690,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F6AA
+0x1116AE,0x11B234,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,8067A
+0x1116E6,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7FE50
+0x111704,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F70C
+0x111722,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,806DE
+0x11174A,0x11A32E,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7FE34
+0x111768,0x11A3BA,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F6F0
+0x111786,0x11B77A,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,806C2
+0x1117A4,0x11ADA2,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7B9E2
+0x1117C2,0x11BCB8,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7BA0E
+0x1117E0,,u8,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7FFEE
+0x1117F0,0x11B1DA,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,80008
+0x11180E,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,80022
+0x11184A,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F87A
+0x111868,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F8A0
+0x111886,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,80872
+0x1118A4,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,8089E
+0x1118C2,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,808B4
+0x1118E0,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F8B6
+0x111912,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F744
+0x111930,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F79A
+0x11194E,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F7B6
+0x11196C,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F7CC
+0x11198A,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F7F4
+0x1119A8,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F80E
+0x1119C6,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7F824
+0x1119E4,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,7F84A
+0x111A02,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7F860
+0x111A24,,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,8528E
+0x111A42,,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,85436
+0x111A60,0x11CB36,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,855E6
+0x111B50,,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,8546A
+0x111BA6,0x11CC7C,u16,12,1,Output speed,,0x111B8E,,cspeed,,raw,unknown,,,85278
+0x111BD8,0x11CCAE,u16,12,1,Output speed,,0x111BC0,,cspeed,,raw,unknown,,,8541E
+0x111C0A,0x11CCE0,u16,12,1,Output speed,,0x111BF2,,cspeed,,raw,unknown,,,852F4
+0x111C3C,0x11CD12,u16,12,1,Output speed,,0x111C24,,cspeed,,raw,unknown,,,854F2
+0x111C6E,0x11CD44,u16,12,1,Output speed,,0x111C56,,cspeed,,raw,unknown,,,8553A
+0x111CA0,0x11CD76,u16,12,1,Output speed,,0x111C88,,cspeed,,raw,unknown,,,8533C
+0x111CD2,0x11CDA8,u16,12,1,Output speed,,0x111CBA,,cspeed,,raw,unknown,,,85582
+0x111D04,0x11CDDA,u16,12,1,Output speed,,0x111CEC,,cspeed,,raw,unknown,,,85386
+0x111D36,0x11CE0C,u16,12,1,Output speed,,0x111D1E,,cspeed,,raw,unknown,,,855CC
+0x111D68,0x11CE3E,u16,12,1,Output speed,,0x111D50,,cspeed,,raw,unknown,,,853D0
+0x111D98,0x11CE6E,u16,11,1,RAM FFF819D0,,0x111D82,,cspeed,,raw,unknown,,,85D3C 85F64
+0x111DC6,0x11CE9C,u16,11,1,RAM FFF819D0,,0x111DB0,,cspeed,,raw,unknown,,,85CC8 85EEE
+0x111DF4,0x11CECA,u16,11,1,?,,0x111DDE,,cspeed,,raw,unknown,,,85C90 85EB6
+0x111E20,0x11CEF6,u16,10,1,Output speed,,0x111E0C,,cspeed,,raw,unknown,,,8525C
+0x111E4A,0x11CF20,u16,10,1,Output speed,,0x111E36,,cspeed,,raw,unknown,,,85402
+0x111E74,0x11CF4A,u16,10,1,Output speed,,0x111E60,,cspeed,,raw,unknown,,,852E0
+0x111E9E,0x11CF74,u16,10,1,Output speed,,0x111E8A,,cspeed,,raw,unknown,,,854D8
+0x111EC8,0x11CF9E,u16,10,1,Output speed,,0x111EB4,,cspeed,,raw,unknown,,,85522
+0x111EF2,0x11CFC8,u16,10,1,Output speed,,0x111EDE,,cspeed,,raw,unknown,,,85322
+0x111F1C,0x11CFF2,u16,10,1,Output speed,,0x111F08,,cspeed,,raw,unknown,,,85568
+0x111F46,0x11D01C,u16,10,1,Output speed,,0x111F32,,cspeed,,raw,unknown,,,8536E
+0x111F70,0x11D046,u16,10,1,Output speed,,0x111F5C,,cspeed,,raw,unknown,,,855B4
+0x111F9A,0x11D070,u16,10,1,Output speed,,0x111F86,,cspeed,,raw,unknown,,,853B6
+0x1120C6,0x11D19C,u16,15,1,Turbine speed,,0x1120A8,,cspeed,,raw,unknown,,,85814
+0x1120F8,,u8,9,1,Oil temp,,0x1120EF,,cspeed,,raw,unknown,,,852AA
+0x11210B,,u8,9,1,Oil temp,,0x112102,,cspeed,,raw,unknown,,,85454
+0x112134,0x11098C,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,866DE
+0x112152,0x1109AA,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,869C8
+0x112170,0x1109C8,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,86766
+0x11218E,0x1109E6,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,86A50
+0x1121AC,0x110A04,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,86AD8
+0x1121CA,0x110A22,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,867F0
+0x1121E8,0x110A40,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,86B62
+0x112206,0x110A5E,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,8687A
+0x112224,0x110A7C,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,86C32
+0x112242,0x110A9A,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,86940
+0x11228C,0x110B7E,u16,9,1,Oil temp,,0x112283,,garage,,raw,unknown,,,8AF98 8B9D0
+0x1122A8,0x110B9A,u16,9,1,Oil temp,,0x11229F,,garage,,raw,unknown,,,8AE3E 8B850
+0x1122E6,0x11E9F4,u16,11,1,RAM FFF81B74,,0x1122D0,,garage,,raw,unknown,,,8ABD0 8B59C
+0x112314,0x11EA22,u16,11,1,RAM FFF81B74,,0x1122FE,,garage,,raw,unknown,,,8AB82 8B54E
+0x112342,0x11EA50,u16,11,1,?,,0x11232C,,garage,,raw,unknown,,,8AB64 8B530
+0x112376,,u16,9,1,Oil temp,,0x11236D,,garage,,raw,unknown,,,8AE60 8B872
+0x1123A2,0x110BBA,u16,9,1,Oil temp,,0x112399,,garage,,raw,unknown,,,8C044 8C43C
+0x1123CA,0x110BE2,s16,9,1,?,,0x1123B8,,garage,,raw,unknown,,,8CC4C
+0x1123FC,0x110C14,u16,15,1,Speed 120E,,0x1123DE,,garage,,raw,unknown,,,8CEC8
+0x112424,0x110C3C,u16,9,1,Oil temp,,0x11241B,,garage,,raw,unknown,,,8CCA8
+0x112468,0x11EB7A,u16,12,1,Output speed,,0x112450,,cspeed,,raw,unknown,,,8E378
+0x11249A,0x11EBAC,u16,12,1,Output speed,,0x112482,,cspeed,,raw,unknown,,,8E418
+0x112554,,u16,10,1,Torque B,,0x112540,,slip,,raw,unknown,,,938D2
+0x112598,0x11F072,u16,6,1,RAM FFF82FC6,,0x112591,,slip,,raw,unknown,,,9422C
+0x1125C2,0x11F09C,s16,11,1,RAM FFF81EB2,,0x1125AC,,slip,,raw,unknown,,,93F18
+0x1125F2,0x11F0CC,u16,10,1,Torque B,,0x1125DE,,slip,,raw,unknown,,,93244
+0x11261C,0x11F0F6,u16,10,1,Torque B,,0x112608,,slip,,raw,unknown,,,93226
+0x11265E,0x11F138,u16,19,1,RAM FFF81E40,,0x112638,,slip,,raw,unknown,,,943B8
+0x1126AC,0x11F186,u16,19,1,RAM FFF81E40,,0x112686,,slip,,raw,unknown,,,93E5C
+0x1126FA,0x11F1D4,u16,19,1,RAM FFF81E40,,0x1126D4,,slip,,raw,unknown,,,94398
+0x112748,0x11F222,u16,19,1,RAM FFF81E40,,0x112722,,slip,,raw,unknown,,,93E38
+0x112796,0x11F270,u16,19,1,?,,0x112770,,slip,,raw,unknown,,,94374
+0x1127E4,0x11F2BE,u16,19,1,?,,0x1127BE,,slip,,raw,unknown,,,93E14
+0x11281E,0x11F2F8,u16,9,1,RAM FFF81206,,0x11280C,,slip,,raw,unknown,,,9318C
+0x112844,0x11F31E,u16,9,1,RAM FFF81EB4,,0x112832,,slip,,raw,unknown,,,93C3E 94C24
+0x112862,0x11F33C,u8,11,1,RAM FFF82D2B,,0x112857,,slip,,raw,unknown,,,94FA0
+0x112884,0x11F35E,u16,10,1,Speed 120E,,0x112870,,slip,,raw,unknown,,,94F7A
+0x1128D2,0x11F3AC,u16,10,1,Turbine speed,,0x1128BE,,slip,,raw,unknown,,,9314C
+0x1128FC,0x110CCC,u8,15,1,Turbine speed,,0x10CC2A,,line,,raw,unknown,,,95D1C
+0x11290B,0x110CDB,u8,15,1,Torque B,,0x112D72,,line,,raw,unknown,,,95D06
+0x11291A,0x110CEA,u16,15,1,Torque B,,0x112D72,,line,,raw,unknown,,,95B24
+0x112938,0x110D08,u16,15,1,Torque B,,0x112D72,,line,,raw,unknown,,,95AA0
+0x112956,0x110D26,u16,15,1,Torque B,,0x112D72,,line,,raw,unknown,,,95A1C
+0x112974,0x110D44,u16,15,12,Torque B,RAM FFF82FCA,0x112D72,0x112D91,line,Line pressure map 1 (torque x state),raw,probable,,,95C6E
+0x112ADC,0x110EAC,u16,15,10,Torque B,RAM FFF82FCA,0x112D72,0x112D9E,line,Line pressure map 2 (torque x state),raw,probable,,,95BC4
+0x112C08,0x110FD8,u16,15,1,Turbine speed,,0x10CC2A,,line,,raw,unknown,,,95B3C
+0x112C26,0x110FF6,u16,15,1,Turbine speed,,0x10CC2A,,line,,raw,unknown,,,95AB8
+0x112C44,0x111014,u16,15,1,Turbine speed,,0x10CC2A,,line,,raw,unknown,,,95A30
+0x112C62,0x111032,u16,15,1,Turbine speed,,0x10CC2A,,line,,raw,unknown,,,959DC
+0x112C80,0x111050,u16,15,1,Turbine speed,,0x10CC2A,,line,,raw,unknown,,,95C86
+0x112C9E,0x11106E,u16,15,1,Turbine speed,,0x10CC2A,,line,,raw,unknown,,,95BDC
+0x112CBC,0x11108C,u16,15,1,Oil temp,,0x10CC49,,line,,raw,unknown,,,95B6C
+0x112CDA,0x1110AA,u16,15,1,Oil temp,,0x10CC49,,line,,raw,unknown,,,95AE8
+0x112CF8,0x1110C8,u16,15,1,Oil temp,,0x10CC49,,line,,raw,unknown,,,95A64
+0x112D16,0x1110E6,u16,15,1,Oil temp,,0x10CC49,,line,,raw,unknown,,,95CB6
+0x112D34,0x111104,u16,15,1,Oil temp,,0x10CC49,,line,,raw,unknown,,,95C0C
+0x112D52,0x111122,s16,15,1,Torque B,,0x112D72,,line,,raw,unknown,,,95D44
+0x112DBD,0x11118D,u8,10,1,Pedal,,0x112DB3,,misc,,raw,unknown,,,9606E 96160
+0x112DDE,0x1111AE,u8,10,1,Speed 120E,,0x112DCA,,misc,,raw,unknown,,,960C4 960EE
+0x112E0A,0x1111DA,s16,10,1,Speed 120E,,0x112DF6,,misc,,raw,unknown,,,6B08A 967A2 967CA
+0x112E34,0x111204,s16,10,1,Speed 120E,,0x112E20,,misc,,raw,unknown,,,9688A 968AE 96964 969AE
+0x112E5E,0x11122E,u8,10,1,Speed 120E,,0x112E4A,,misc,,raw,unknown,,,6B0D8 967FA
+0x11309A,0x111452,u16,8,1,RAM FFF81F72,,0x11308A,,misc,,raw,unknown,,,9AB62 9AFAC 9B488
+0x1130BC,0x111474,u16,8,1,RAM FFF81F72,,0x1130AC,,misc,,raw,unknown,,,9AB86 9AFD0 9B4AE
+0x1130DE,0x111496,u16,8,1,RAM FFF81F72,,0x1130CE,,misc,,raw,unknown,,,9ABA0 9B004 9B4E4
+0x113190,0x111614,u8,10,1,RAM FFF82156,,0x11317C,,func,,raw,unknown,,,A429A
+0x1131D0,0x111654,u8,11,11,?,RAM FFF83091,0x1131BA,0x1131C5,func,,raw,unknown,,,A43E2
+0x113261,0x1116E5,u8,11,11,?,RAM FFF83092,0x11324B,0x113256,func,,raw,unknown,,,A4436
+0x1132F2,0x111776,u8,11,11,?,RAM FFF83093,0x1132DC,0x1132E7,func,,raw,unknown,,,A448C
+0x113383,0x111807,u8,11,11,?,RAM FFF83094,0x11336D,0x113378,func,,raw,unknown,,,A44E2
+0x113414,0x111898,u8,11,11,?,RAM FFF83095,0x1133FE,0x113409,func,,raw,unknown,,,A4534
+0x1134A5,0x111929,u8,11,11,?,RAM FFF83091,0x11348F,0x11349A,func,,raw,unknown,,,A4588
+0x113536,0x1119BA,u8,11,11,?,RAM FFF83092,0x113520,0x11352B,func,,raw,unknown,,,A45EE
+0x1135C7,0x111A4B,u8,11,11,?,RAM FFF83093,0x1135B1,0x1135BC,func,,raw,unknown,,,A4646
+0x113658,0x111ADC,u8,11,11,?,RAM FFF83094,0x113642,0x11364D,func,,raw,unknown,,,A469A
+0x1136E9,0x111B6D,u8,11,11,?,RAM FFF83095,0x1136D3,0x1136DE,func,,raw,unknown,,,A46EC
+0x1137C6,0x111C4A,s16,10,1,?,,0x1137B2,,misc,,raw,unknown,,,A4AEA
+0x1139C0,0x111E44,s16,10,9,Vehicle speed,RAM FFF82D2F (other scale),0x11399A,0x1139AE,misc,,raw,unknown,,,A4AC4
+0x113B60,0x111FE4,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 2>1 shift speed,×0.0078125 km/h,traced,,,A5526
+0x113BC0,0x112044,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 3>2 shift speed,×0.0078125 km/h,traced,,,A5572
+0x113C20,0x1120A4,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 4>3 shift speed,×0.0078125 km/h,traced,,,A55EC
+0x113C80,0x112104,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 5>4 shift speed,×0.0078125 km/h,traced,,,A563A
+0x113CE0,0x112164,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 6>5 shift speed,×0.0078125 km/h,traced,,,A568A
+0x113D40,0x1121C4,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup, unused copy, gear 2",×0.0078125 km/h,traced,,,A5970
+0x113DA0,0x112224,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup, unused copy, gear 3",×0.0078125 km/h,traced,,,A56DC
+0x113E00,0x112284,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup, unused copy, gear 4",×0.0078125 km/h,traced,,,A572C
+0x113E60,0x1122E4,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup, unused copy, gear 5",×0.0078125 km/h,traced,,,A577C
+0x113EC0,0x112344,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup, unused copy, gear 6",×0.0078125 km/h,traced,,,A57CC
+0x113F20,0x1123A4,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup speed, gear 2",×0.0078125 km/h,traced,,,A59BC
+0x113F80,0x112404,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup speed, gear 3",×0.0078125 km/h,traced,,,A5924
+0x113FE0,0x112464,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup speed, gear 4",×0.0078125 km/h,traced,,,A58C4
+0x114040,0x1124C4,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 1>2 shift speed,×0.0078125 km/h,traced,,,A54DE
+0x1140A0,0x112524,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 2>3 shift speed,×0.0078125 km/h,traced,,,A548C
+0x114100,0x112584,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 3>4 shift speed,×0.0078125 km/h,traced,,,A543C
+0x114160,0x1125E4,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (1),raw,traced,,,A5508
+0x11416A,0x1125EE,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (2),raw,traced,,,A5556
+0x114174,0x1125F8,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (3),raw,traced,,,A55CE
+0x11417E,0x112602,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (4),raw,traced,,,A561C
+0x114188,0x11260C,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (5),raw,traced,,,A566A
+0x114192,0x112616,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (6),raw,traced,,,A5952
+0x11419C,0x112620,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (7),raw,traced,,,A56BC
+0x1141A6,0x11262A,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (8),raw,traced,,,A570A
+0x1141B0,0x112634,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (9),raw,traced,,,A575A
+0x1141BA,0x11263E,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (10),raw,traced,,,A57A6
+0x1141C4,0x112648,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (11),raw,traced,,,A54B8
+0x1141CE,0x112652,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (12),raw,traced,,,A546E
+0x1141D8,0x11265C,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (13),raw,traced,,,A541E
+0x1141E2,0x112666,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (14),raw,traced,,,A53C4
+0x1141EC,0x112670,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (15),raw,traced,,,A5362
+0x1141F6,0x11267A,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (16),raw,traced,,,A599A
+0x114200,0x112684,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (17),raw,traced,,,A5904
+0x11420A,0x11268E,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (18),raw,traced,,,A58A2
+0x114214,0x112698,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (19),raw,traced,,,A5848
+0x11421E,0x1126A2,u8,10,1,RAM FFF81204,,0x11422A,,offs,Weight curve cond.1 (20),raw,traced,,,A57F6
+0x114254,0x1126D8,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114254,×0.0078125 km/h,probable,,,A6984
+0x114334,0x1127B8,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114334,×0.0078125 km/h,probable,,,A69A4
+0x114414,0x112898,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114414,×0.0078125 km/h,probable,,,A69CA
+0x1144F4,0x112978,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x1144F4,×0.0078125 km/h,probable,,,A6AD6
+0x1145D4,0x112A58,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x1145D4,×0.0078125 km/h,probable,,,A6AF8
+0x1146B4,0x112B38,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x1146B4,×0.0078125 km/h,probable,,,A6D54
+0x114794,0x112C18,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114794,×0.0078125 km/h,probable,,,A6B76
+0x114874,0x112CF8,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114874,×0.0078125 km/h,probable,,,A6B9A
+0x114954,0x112DD8,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114954,×0.0078125 km/h,probable,,,A6C06
+0x114A34,0x112EB8,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114A34,×0.0078125 km/h,probable,,,A6C2C
+0x114B14,0x112F98,s16,10,16,Temperature 2,Pedal,0x115505,0x115510,offs,Offset cond.3: map at 0x114B14,×0.0078125 km/h,probable,,,A6D9A
+0x114C54,0x1130D8,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114C54,×0.0078125 km/h,probable,,,A6BE2
+0x114D34,0x1131B8,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114D34,×0.0078125 km/h,probable,,,A6BBE
+0x114E14,0x113298,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114E14,×0.0078125 km/h,probable,,,A6C50
+0x114EF4,0x113378,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114EF4,×0.0078125 km/h,probable,,,A6C72
+0x114FD4,0x113458,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x114FD4,×0.0078125 km/h,probable,,,A6960
+0x1150B4,0x113538,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x1150B4,×0.0078125 km/h,probable,,,A693E
+0x115194,0x113618,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x115194,×0.0078125 km/h,probable,,,A691A
+0x115274,0x1136F8,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x115274,×0.0078125 km/h,probable,,,A6A8C
+0x115354,0x1137D8,s16,7,16,Drive mode,Pedal,0x1154FD,0x115510,offs,Offset cond.3: map at 0x115354,×0.0078125 km/h,probable,,,A6AB2
+0x115434,0x1138B8,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A676E
+0x11543E,0x1138C2,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6788
+0x115448,0x1138CC,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A67A4
+0x115452,0x1138D6,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6860
+0x11545C,0x1138E0,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6846
+0x115466,0x1138EA,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A68EC
+0x115470,0x1138F4,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A67B8
+0x11547A,0x1138FE,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A67D0
+0x115484,0x113908,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6876
+0x11548E,0x113912,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A688E
+0x115498,0x11391C,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6758
+0x1154A2,0x113926,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6740
+0x1154AC,0x113930,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6724
+0x1154B6,0x11393A,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6818
+0x1154C0,0x113944,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6830
+0x1154CA,0x11394E,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A68D6
+0x1154D4,0x113958,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A6802
+0x1154DE,0x113962,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A67EA
+0x1154E8,0x11396C,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A68A6
+0x1154F2,0x113976,u8,10,1,Temperature 2,,0x115505,,offs,,raw,unknown,,,A68BE
+0x115538,0x113A08,u16,10,1,?,,0x115524,,adapt,,raw,unknown,,,ABF3A
+0x115574,0x113A44,u16,6,1,RAM FFF8201C,,0x115568,,adapt,,raw,unknown,,,ABADA
+0x115598,0x113A68,u16,11,1,RAM FFF8237C,,0x115582,,adapt,,raw,unknown,,,AC32C
+0x1155C6,0x113A96,u16,11,1,RAM FFF8237C,,0x1155B0,,adapt,,raw,unknown,,,AC2DC
+0x1155F4,0x113AC4,u16,11,1,?,,0x1155DE,,adapt,,raw,unknown,,,AC2BE
+0x115620,0x113AF0,u16,10,1,?,,0x11560C,,adapt,,raw,unknown,,,ABF08
+0x115678,,u16,15,1,Oil temp,,0x115669,,adapt,,raw,unknown,,,AFB48
+0x1156B2,,u16,11,1,RAM FFF82CD4,,0x1156A7,,adapt,,raw,unknown,,,AF806
+0x1156E8,,u16,15,1,RAM FFF824DC,,0x1156CA,,adapt,,raw,unknown,,,AF830 AF868
+0x11571E,,u16,15,1,Oil temp,,0x11570F,,adapt,,raw,unknown,,,B040C B0498
+0x11574C,,u16,15,1,Oil temp,,0x11573D,,adapt,,raw,unknown,,,B006A B00F8
+0x115794,,s16,20,1,Torque A,,0x11576C,,adapt,,raw,unknown,,,B0000
+0x1157E6,,s16,20,1,Torque A,,0x1157BE,,adapt,,raw,unknown,,,AFDC8
+0x115826,0x113B3E,s16,11,1,?,,0x115810,,adapt,,raw,unknown,,,ADA4A
+0x115854,0x113B6C,s16,11,1,RAM FFF82556,,0x11583E,,adapt,,raw,unknown,,,AEA5A
+0x115882,0x113B9A,s16,11,1,?,,0x11586C,,adapt,,raw,unknown,,,AE288
+0x1158A8,0x113BC0,u8,15,1,RAM FFF83163,,0x115899,,adapt,,raw,unknown,,,AE262
+0x1158C7,0x113BDF,u8,15,1,RAM FFF83163,,0x1158B8,,adapt,,raw,unknown,,,ADA1C
+0x11595A,0x113C42,s16,11,1,?,,0x115944,,adapt,,raw,unknown,,,B0D4E
+0x115988,0x113C70,s16,11,1,RAM FFF826A4,,0x115972,,adapt,,raw,unknown,,,B1A84
+0x1159B6,0x113C9E,s16,11,1,?,,0x1159A0,,adapt,,raw,unknown,,,B13F8
+0x1159DC,0x113CC4,u8,15,1,RAM FFF83194,,0x1159CD,,adapt,,raw,unknown,,,B13D0
+0x1159FB,0x113CE3,u8,15,1,RAM FFF83194,,0x1159EC,,adapt,,raw,unknown,,,B0D24
+0x115A84,0x113D6C,u16,15,1,Oil temp,,0x10CC49,,adapt,,raw,unknown,,,B49A8
+0x115AA2,0x113D8A,u16,15,1,Oil temp,,0x10CC49,,adapt,,raw,unknown,,,B4850
+0x115AC0,0x113DA8,u16,15,1,Oil temp,,0x10CC49,,adapt,,raw,unknown,,,B48C8
+0x115ADE,0x113DC6,u16,15,1,Oil temp,,0x10CC49,,adapt,,raw,unknown,,,B4938
+0x115B1E,0x113E06,s16,10,5,RAM FFF81ADC,Turbine speed,0x115B00,0x115B14,adapt,,raw,unknown,,,B49E8
+0x115BA4,0x113E8C,s16,10,5,RAM FFF81ADC,Turbine speed,0x115B86,0x115B9A,adapt,,raw,unknown,,,B489C
+0x115C2A,0x113F12,s16,10,5,RAM FFF81ADC,Turbine speed,0x115C0C,0x115C20,adapt,,raw,unknown,,,B490E
+0x115CB0,0x113F98,s16,10,5,RAM FFF81ADC,Turbine speed,0x115C92,0x115CA6,adapt,,raw,unknown,,,B497C
+0x115D24,0x11400A,u16,15,1,Torque A,,0x10CC0A,,adapt,,raw,unknown,,,B4B3A
+0x115D42,0x114028,u16,15,1,Torque A,,0x10CC0A,,adapt,,raw,unknown,,,B4AF8
+0x115D60,0x114046,u16,15,1,Torque A,,0x10CC0A,,adapt,,raw,unknown,,,B4B0E
+0x115D7E,0x114064,u16,15,1,Torque A,,0x10CC0A,,adapt,,raw,unknown,,,B4B24
+0x115D9C,0x114082,u16,15,1,Oil temp,,0x10CC49,,adapt,,raw,unknown,,,B586A B5A22 B5C0C
+0x115DBA,0x1140A0,u8,15,1,Oil temp,,0x10CC49,,adapt,,raw,unknown,,,B5220
+0x115E78,0x11415C,s16,11,1,RAM FFF82940,,0x115E62,,adapt,,raw,unknown,,,BAC2E BAE96
+0x115EA6,0x11418A,s16,11,1,RAM FFF82940,,0x115E90,,adapt,,raw,unknown,,,BB116
+0x115ED4,0x1141B8,s16,11,1,RAM FFF82940,,0x115EBE,,adapt,,raw,unknown,,,BB39A
+0x115F02,0x1141E6,s16,11,1,RAM FFF82940,,0x115EEC,,adapt,,raw,unknown,,,BB610
+0x115F30,0x114214,s16,11,1,RAM FFF82940,,0x115F1A,,adapt,,raw,unknown,,,BB8B0
+0x115F78,0x114254,s16,11,1,RAM FFF82940,,0x115F62,,adapt,,raw,unknown,,,B8036
+0x115FA6,0x114282,s16,11,1,RAM FFF82940,,0x115F90,,adapt,,raw,unknown,,,B834E
+0x115FD4,0x1142B0,s16,11,1,RAM FFF82940,,0x115FBE,,adapt,,raw,unknown,,,B8640
+0x116002,0x1142DE,s16,11,1,RAM FFF82940,,0x115FEC,,adapt,,raw,unknown,,,B8928
+0x116030,0x11430C,s16,11,1,RAM FFF82940,,0x11601A,,adapt,,raw,unknown,,,B8C40
+0x11606E,0x11434A,s16,11,1,?,,0x116058,,adapt,,raw,unknown,,,B968A
+0x11609C,0x114378,s16,11,1,?,,0x116086,,adapt,,raw,unknown,,,B9A96
+0x1160CA,0x1143A6,s16,11,1,?,,0x1160B4,,adapt,,raw,unknown,,,B9EA6
+0x1160F8,0x1143D4,s16,11,1,?,,0x1160E2,,adapt,,raw,unknown,,,BA292
+0x116126,0x114402,s16,11,1,?,,0x116110,,adapt,,raw,unknown,,,BA69A
+0x116154,0x114430,s16,11,1,RAM FFF819E2,,0x11613E,,adapt,,raw,unknown,,,BB0D6
+0x116182,0x11445E,s16,11,1,RAM FFF819E2,,0x11616C,,adapt,,raw,unknown,,,BB356
+0x1161B0,0x11448C,s16,11,1,RAM FFF819E2,,0x11619A,,adapt,,raw,unknown,,,BB5CE
+0x1161DE,0x1144BA,s16,11,1,RAM FFF819E2,,0x1161C8,,adapt,,raw,unknown,,,BB856
+0x1163D8,0x1146B4,s16,11,1,RAM FFF819E2,,0x1163C2,,adapt,,raw,unknown,,,B82AE
+0x116406,0x1146E2,s16,11,1,RAM FFF819E2,,0x1163F0,,adapt,,raw,unknown,,,B85C2
+0x116434,0x114710,s16,11,1,RAM FFF819E2,,0x11641E,,adapt,,raw,unknown,,,B88AE
+0x116462,0x11473E,s16,11,1,RAM FFF819E2,,0x11644C,,adapt,,raw,unknown,,,B8BA2
+0x116490,,s16,11,1,RAM FFF831D2,,0x11647A,,adapt,,raw,unknown,,,B7FFA
+0x1165A4,0x114880,s16,11,1,RAM FFF82848,,0x11658E,,adapt,,raw,unknown,,,B8312
+0x1165D2,0x1148AE,s16,11,1,RAM FFF82848,,0x1165BC,,adapt,,raw,unknown,,,B8600
+0x116600,0x1148DC,s16,11,1,RAM FFF82848,,0x1165EA,,adapt,,raw,unknown,,,B88EC
+0x11662E,0x11490A,s16,11,1,RAM FFF82848,,0x116618,,adapt,,raw,unknown,,,B8C02
+0x11665C,0x114938,s16,11,1,RAM FFF819E2,,0x116646,,adapt,,raw,unknown,,,B99A2
+0x11668A,0x114966,s16,11,1,RAM FFF819E2,,0x116674,,adapt,,raw,unknown,,,B9DB0
+0x1166B8,0x114994,s16,11,1,RAM FFF819E2,,0x1166A2,,adapt,,raw,unknown,,,BA1BE
+0x1166E6,0x1149C2,s16,11,1,RAM FFF819E2,,0x1166D0,,adapt,,raw,unknown,,,BA5C8
+0x1167FA,0x114AD6,s16,11,1,?,,0x1167E4,,adapt,,raw,unknown,,,B95EA
+0x116828,0x114B04,s16,11,1,?,,0x116812,,adapt,,raw,unknown,,,B99FA
+0x116856,0x114B32,s16,11,1,?,,0x116840,,adapt,,raw,unknown,,,B9DE8
+0x116884,0x114B60,s16,11,1,?,,0x11686E,,adapt,,raw,unknown,,,BA1F6
+0x1168B2,0x114B8E,s16,11,1,?,,0x11689C,,adapt,,raw,unknown,,,BA600
+0x11696C,,u16,15,1,Oil temp,,0x11695D,,misc,,raw,unknown,,,C4702
+0x116A1A,0x114C5A,s16,6,18,Torque B,Oil temp,0x1169FC,0x116A08,misc,,raw,unknown,,,62A2A
+0x116B0A,0x114D4A,s16,11,1,?,,0x116AF4,,misc,,raw,unknown,,,62A58
+0x116B68,0x114DC8,u16,6,1,?,,0x116B61,,misc,,raw,unknown,,,6C410
+0x116B84,0x114DE4,u8,6,6,RAM FFF83337,RAM FFF82D0A,0x116B78,0x116B7E,gears,Gear permission matrix 6x6,raw,probable,,,6CD54
+0x116BFE,0x114E5E,u8,6,11,Temperature 2,Speed 120E,0x116BE2,0x116BE8,misc,,raw,unknown,,,6E15E
+0x116C64,0x114EC4,s16,10,6,Speed 120E,RAM FFF81204,0x116C44,0x116C58,misc,,raw,unknown,,,6DF72
+0x116CF2,0x114F52,s16,10,1,Speed 120E,,0x116CDE,,misc,,raw,unknown,,,6DFBC
+0x116D24,0x114F84,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 2 - full lock: release below,×0.0078125 km/h,traced,,,70A34
+0x116E04,0x115064,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 2 - open: engage above,×0.0078125 km/h,traced,,,70938
+0x116EE4,0x115144,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 2 - slip: go to full lock above,×0.0078125 km/h,traced,,,709B4
+0x116FC4,0x115224,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 2 - slip: release below,×0.0078125 km/h,traced,,,70992
+0x1170A4,0x115304,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 3 - full lock: release below,×0.0078125 km/h,traced,,,70BBA
+0x117184,0x1153E4,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 3 - open: engage above,×0.0078125 km/h,traced,,,70AB0
+0x117264,0x1154C4,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 3 - slip: go to full lock above,×0.0078125 km/h,traced,,,70B3E
+0x117344,0x1155A4,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 3 - slip: release below,×0.0078125 km/h,traced,,,70B0C
+0x117424,0x115684,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 4 - full lock: release below,×0.0078125 km/h,traced,,,70D2E
+0x117504,0x115764,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 4 - open: engage above,×0.0078125 km/h,traced,,,70C3A
+0x1175E4,0x115844,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 4 - slip: go to full lock above,×0.0078125 km/h,traced,,,70CC6
+0x1176C4,0x115924,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 4 - slip: release below,×0.0078125 km/h,traced,,,70C96
+0x1177A4,0x115A04,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 5 - full lock: release below,×0.0078125 km/h,traced,,,70EBC
+0x117884,0x115AE4,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 5 - open: engage above,×0.0078125 km/h,traced,,,70DAA
+0x117964,0x115BC4,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 5 - slip: go to full lock above,×0.0078125 km/h,traced,,,70E50
+0x117A44,0x115CA4,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 5 - slip: release below,×0.0078125 km/h,traced,,,70E1E
+0x117B24,0x115D84,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 6 - full lock: release below,×0.0078125 km/h,traced,,,7101C
+0x117C04,0x115E64,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 6 - open: engage above,×0.0078125 km/h,traced,,,70F3C
+0x117CE4,0x115F44,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 6 - slip: go to full lock above,×0.0078125 km/h,traced,,,70FC2
+0x117DC4,0x116024,u16,7,16,Drive mode,Pedal,0x116D0B,0x116D13,lockup,Lockup gear 6 - slip: release below,×0.0078125 km/h,traced,,,70F92
+0x117EB0,0x116110,u16,15,1,Oil temp,,0x10CC49,,slip,,raw,unknown,,,71140
+0x117ED8,0x116138,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,737F8
+0x117EF6,0x116156,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,7397A
+0x117F14,0x116174,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,734E0
+0x117F32,0x116192,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,735FC
+0x117F50,0x1161B0,u16,15,1,Oil temp,,0x10CC49,,sctl,,raw,unknown,,,73704
+0x117F98,0x1161F6,u16,10,8,RAM FFF81416,RAM FFF81418,0x117F74,0x117F88,sctl,,raw,unknown,,,73C0A
+0x118060,0x1162BE,u16,10,8,?,RAM FFF8305C (other scale),0x11803C,0x118050,sctl,,raw,unknown,,,73B00
+0x118128,0x116386,u16,10,8,RAM FFF81416,RAM FFF81418,0x118104,0x118118,sctl,,raw,unknown,,,73B5A
+0x1181F0,0x11644E,u16,10,8,RAM FFF81416,RAM FFF81418,0x1181CC,0x1181E0,sctl,,raw,unknown,,,73BB4
+0x1182BC,0x11651A,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,74F4E
+0x11847E,0x1166DC,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,7648C
+0x118640,0x11689E,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,75394
+0x118802,0x116A60,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,768CE
+0x1189C4,0x116C22,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,76D10
+0x118B86,0x116DE4,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,757E4
+0x118D48,0x116FA6,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,77152
+0x118F0A,0x117168,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,75C34
+0x1190CC,0x11732A,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,77592
+0x11928E,0x1174EC,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,76080
+0x119450,0x1176AE,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,74FDC
+0x119612,0x117870,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,764CE
+0x1197D4,0x117A32,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,75420
+0x119996,0x117BF4,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,76912
+0x119B58,0x117DB6,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,76D54
+0x119D1A,0x117F78,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,75870
+0x119EDC,0x11813A,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,77196
+0x11A09E,0x1182FC,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,75CC0
+0x11A260,0x1184BE,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,775D6
+0x11A422,0x118680,u16,15,15,Torque A,Turbine speed,0x10CC0A,0x10CC2A,pershift,,raw,unknown,,,7610E
+0x11A63E,0x118860,u16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,7778C
+0x11A65C,0x11887E,u16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,7778C
+0x11A698,0x1188BA,u16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,7778C
+0x11A6D4,0x1188F6,u16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,7778C
+0x11A710,0x118932,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75064
+0x11A71F,0x118941,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,765C0
+0x11A72E,0x118950,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,754F8
+0x11A73D,0x11895F,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76A64
+0x11A74C,0x11896E,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76EA6
+0x11A75B,0x11897D,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75948
+0x11A76A,0x11898C,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,772E8
+0x11A779,0x11899B,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75D98
+0x11A788,0x1189AA,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,77728
+0x11A797,0x1189B9,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,761E4
+0x11A7A6,0x1189C8,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75048
+0x11A7B5,0x1189D7,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,765A4
+0x11A7C4,0x1189E6,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,754DC
+0x11A7D3,0x1189F5,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76A48
+0x11A7E2,0x118A04,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76E8A
+0x11A7F1,0x118A13,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7592C
+0x11A800,0x118A22,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,772CC
+0x11A80F,0x118A31,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75D7C
+0x11A81E,0x118A40,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7770C
+0x11A82D,0x118A4F,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,761C8
+0x11A83C,0x118A5E,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,74F7E
+0x11A85A,0x118A7C,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,764A8
+0x11A878,0x118A9A,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,753C8
+0x11A896,0x118AB8,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,768EA
+0x11A8B4,0x118AD6,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76D2C
+0x11A8D2,0x118AF4,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75818
+0x11A8F0,0x118B12,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7716E
+0x11A90E,0x118B30,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75C68
+0x11A92C,0x118B4E,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,775AE
+0x11A94A,0x118B6C,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,760B4
+0x11A968,0x118B8A,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,74FFA
+0x11A986,0x118BA8,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,764EA
+0x11A9A4,0x118BC6,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7543E
+0x11A9C2,0x118BE4,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7692C
+0x11A9E0,0x118C02,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76D6E
+0x11A9FE,0x118C20,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7588C
+0x11AA1C,0x118C3E,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,771B0
+0x11AA3A,0x118C5C,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75CDE
+0x11AA58,0x118C7A,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,775F0
+0x11AA76,0x118C98,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76128
+0x11AA94,0x118CB6,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,75082
+0x11AAB2,0x118CD4,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7509A
+0x11AAD0,0x118CF2,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,765F0
+0x11AAEE,0x118D10,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7660E
+0x11AB0C,0x118D2E,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,7548E
+0x11AB2A,0x118D4C,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,754A8
+0x11AB48,0x118D6A,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,769FE
+0x11AB66,0x118D88,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76A18
+0x11AB84,0x118DA6,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,76E40
+0x11ABA2,0x118DC4,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76E5A
+0x11ABC0,0x118DE2,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,758E0
+0x11ABDE,0x118E00,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,758F8
+0x11ABFC,0x118E1E,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,77282
+0x11AC1A,0x118E3C,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7729C
+0x11AC38,0x118E5A,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,75D30
+0x11AC56,0x118E78,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75D48
+0x11AC74,0x118E96,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,776C2
+0x11AC92,0x118EB4,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,776DC
+0x11ACB0,0x118ED2,s16,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,7617C
+0x11ACCE,0x118EF0,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76194
+0x11ACEC,0x118F0E,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,74E74
+0x11AD0A,0x118F2C,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,763EC
+0x11AD28,0x118F4A,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,752B2
+0x11AD46,0x118F68,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7682E
+0x11AD64,0x118F86,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76C70
+0x11AD82,0x118FA4,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75702
+0x11ADA0,0x118FC2,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,770B0
+0x11ADBE,0x118FE0,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75B50
+0x11ADDC,0x118FFE,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,774F0
+0x11ADFA,0x11901C,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75F9C
+0x11AE18,0x11903A,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,7502C
+0x11AE27,0x119049,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75014
+0x11AE36,0x119058,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,76522
+0x11AE45,0x119067,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7650A
+0x11AE54,0x119076,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,75472
+0x11AE63,0x119085,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7545A
+0x11AE72,0x119094,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,76964
+0x11AE81,0x1190A3,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7694C
+0x11AE90,0x1190B2,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,76DA6
+0x11AE9F,0x1190C1,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76D8E
+0x11AEAE,0x1190D0,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,758C2
+0x11AEBD,0x1190DF,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,758AA
+0x11AECC,0x1190EE,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,771E8
+0x11AEDB,0x1190FD,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,771D0
+0x11AEEA,0x11910C,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,75D12
+0x11AEF9,0x11911B,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75CFA
+0x11AF08,0x11912A,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,77628
+0x11AF17,0x119139,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,77610
+0x11AF26,0x119148,u8,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,7615E
+0x11AF35,0x119157,u8,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76146
+0x11AF44,0x119166,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,74E9E
+0x11AF54,0x119176,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,74EBA
+0x11AF72,0x119194,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,74ED2
+0x11AF90,0x1191B2,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,76418
+0x11AFA0,0x1191C2,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,76432
+0x11AFBE,0x1191E0,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76450
+0x11AFDC,0x1191FE,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,752E0
+0x11AFEC,0x11920E,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,752FA
+0x11B00A,0x11922C,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75312
+0x11B028,0x11924A,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,7685C
+0x11B038,0x11925A,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,76874
+0x11B056,0x119278,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,7688C
+0x11B074,0x119296,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,76C9C
+0x11B084,0x1192A6,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,76CB6
+0x11B0A2,0x1192C4,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,76CD4
+0x11B0C0,0x1192E2,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,75730
+0x11B0D0,0x1192F2,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,7574A
+0x11B0EE,0x119310,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75762
+0x11B10C,0x11932E,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,770DA
+0x11B11C,0x11933E,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,770F6
+0x11B13A,0x11935C,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,77112
+0x11B158,0x11937A,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,75B7E
+0x11B168,0x11938A,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,75B98
+0x11B186,0x1193A8,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75BB4
+0x11B1A4,0x1193C6,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,7751A
+0x11B1B4,0x1193D6,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,77536
+0x11B1D2,0x1193F4,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,77554
+0x11B1F0,0x119412,u8,15,1,Torque A,,0x10CC0A,,pershift,,raw,unknown,,,75FC8
+0x11B200,0x119422,u16,15,1,Turbine speed,,0x10CC2A,,pershift,,raw,unknown,,,75FE4
+0x11B21E,0x119440,u16,15,1,Oil temp,,0x10CC49,,pershift,,raw,unknown,,,75FFC
+0x11B252,,u16,10,1,Output speed,,0x11B23E,,pershift,,raw,unknown,,,750F0
+0x11B27C,,u16,10,1,Output speed,,0x11B268,,pershift,,raw,unknown,,,76666
+0x11B2A6,0x119474,u16,10,1,Output speed,,0x11B292,,pershift,,raw,unknown,,,7553C
+0x11B2D0,0x11949E,u16,10,1,Output speed,,0x11B2BC,,pershift,,raw,unknown,,,76AAE
+0x11B2FA,0x1194C8,u16,10,1,Output speed,,0x11B2E6,,pershift,,raw,unknown,,,76EEC
+0x11B324,0x1194F2,u16,10,1,Output speed,,0x11B310,,pershift,,raw,unknown,,,7598E
+0x11B34E,0x11951C,u16,10,1,Output speed,,0x11B33A,,pershift,,raw,unknown,,,7732E
+0x11B378,0x119546,u16,10,1,Output speed,,0x11B364,,pershift,,raw,unknown,,,75DDC
+0x11B3A2,0x119570,u16,10,1,Output speed,,0x11B38E,,pershift,,raw,unknown,,,7776E
+0x11B3CC,0x11959A,u16,10,1,Output speed,,0x11B3B8,,pershift,,raw,unknown,,,7622A
+0x11B41A,,u16,13,1,RAM FFF81B46,,0x11B400,,ramp,,raw,unknown,,,79CDE
+0x11B434,0x1195C4,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7968E
+0x11B452,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,78472
+0x11B470,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,786B8
+0x11B48E,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,78926
+0x11B4AC,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,78B78
+0x11B4E8,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7848C
+0x11B524,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,786D2
+0x11B542,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,78956
+0x11B560,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,78942
+0x11B57E,,u16,15,1,Turbine speed,,0x10CC2A,,ramp,,raw,unknown,,,78BA8
+0x11B59C,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,78B90
+0x11B5BA,0x1195E2,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,79208
+0x11B5D8,0x119600,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78C18
+0x11B5F8,0x11BB3E,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78D5E 79D24
+0x11B61A,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,796A4
+0x11B638,,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,796EE
+0x11B656,0x119B2C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,796BC
+0x11B6A8,,u16,15,10,RAM FFF816BE,RAM FFF816C0,0x11B676,0x11B694,ramp,,raw,unknown,,,7903E
+0x11B7E0,0x11A358,u16,10,1,Pedal,,0x11B7D5,,ramp,,raw,unknown,,,79096
+0x11B7F4,,u8,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,77F56
+0x11B838,0x11A1F2,u16,15,10,RAM FFF816BE,?,0x11B806,0x11B824,ramp,,raw,unknown,,,78DEC
+0x11B966,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7987A
+0x11B990,,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78FE6 79DC8
+0x11B9B0,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,79808
+0x11B9D4,,s16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7912C
+0x11B9F2,,s16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,791EA
+0x11BA10,0x119B0E,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,79720
+0x11BA2E,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,79CC8
+0x11BA60,0x119644,u16,9,1,Output speed,,0x11BA4E,,ramp,,raw,unknown,,,79C96
+0x11BA72,0x119656,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7967A
+0x11BA90,0x119674,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,79C2A
+0x11BAB2,0x119696,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,79C46
+0x11BAD0,,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7973C
+0x11BAF2,0x1196B8,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,79666
+0x11BB20,0x119AD2,u16,15,1,Pedal,,0x11BB11,,ramp,,raw,unknown,,,79BB2
+0x11BB4E,,u16,15,1,Pedal,,0x11BB3F,,ramp,,raw,unknown,,,79AA6
+0x11BB6C,0x1196D6,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7953C
+0x11BB8A,0x1196F4,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,7957A
+0x11BBA8,0x119712,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,79554
+0x11BBC6,0x119730,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78E7C 79A32
+0x11BBE4,0x11974E,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,782D2
+0x11BC02,0x11976C,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78556
+0x11BC20,0x11978A,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,787A6
+0x11BC3E,0x1197A8,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78A14
+0x11BC5C,0x1197C6,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,7829C
+0x11BC7A,0x1197E4,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78526
+0x11BC98,0x119802,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78774
+0x11BCB6,0x119820,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,789E0
+0x11BCD4,0x11983E,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,79476
+0x11BCF2,0x11985C,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,794EA
+0x11BD10,0x11987A,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,794CC
+0x11BD2E,0x119898,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,79398
+0x11BD4C,0x1198B6,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,793CE
+0x11BD6A,0x1198D4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,793B2
+0x11BD88,0x1198F2,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,79404
+0x11BDA6,0x119910,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,7943A
+0x11BDC4,0x11992E,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7941E
+0x11BDE2,0x11994C,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,78342
+0x11BE00,0x11996A,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78394
+0x11BE1E,0x119988,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7835E
+0x11BE3C,0x1199A6,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,785BE
+0x11BE5A,0x1199C4,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,785F6
+0x11BE78,0x1199E2,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,785DC
+0x11BE96,0x119A00,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,78820
+0x11BEB4,0x119A1E,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78878
+0x11BED2,0x119A3C,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7883E
+0x11BEF0,0x119A5A,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,78A84
+0x11BF0E,0x119A78,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78AB6
+0x11BF2C,0x119A96,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,78A9C
+0x11BF4A,0x119AB4,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,795BE
+0x11BF68,0x119AF0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,79B88
+0x11BF86,,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,79A80
+0x11BFA4,0x119B4A,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78314
+0x11BFC2,0x119B68,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78592
+0x11BFE0,0x119B86,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,787EC
+0x11BFFE,0x119BA4,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78A2E
+0x11C01C,0x119BC2,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78244
+0x11C03A,0x119BE0,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,784EA
+0x11C058,0x119BFE,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,78720
+0x11C076,0x119C1C,u16,15,1,Turbine speed,,0x11C8E6,,ramp,,raw,unknown,,,789A8
+0x11C0C8,0x119C6E,u16,15,10,RAM FFF816BE,RAM FFF816C0,0x11C096,0x11C0B4,ramp,,raw,unknown,,,78ED4
+0x11C22A,0x119DD0,u16,15,10,RAM FFF816C0,RAM FFF817DA,0x11C1F8,0x11C216,ramp,,raw,unknown,,,792CE
+0x11C38A,0x119F30,u16,15,10,RAM FFF816BE,RAM FFF816C0,0x11C358,0x11C376,ramp,,raw,unknown,,,7925C
+0x11C4EC,0x11A092,u16,15,10,RAM FFF816C0,RAM FFF817DA,0x11C4BA,0x11C4D8,ramp,,raw,unknown,,,792AC
+0x11C7E6,0x11A38C,u16,15,1,RAM FFF81B56,,0x11C7C8,,ramp,,raw,unknown,,,795E2
+0x11C852,0x11A3F8,u16,15,1,Output speed,,0x11C834,,ramp,,raw,unknown,,,79BEE
+0x11C890,0x11A436,u16,15,1,Output speed,,0x11C872,,ramp,,raw,unknown,,,79AC8
+0x11C918,0x10E414,u16,9,1,Output speed,,0x11C906,,ramp,,raw,unknown,,,7B32C
+0x11C94A,,u16,15,1,RAM FFF81C08,,0x11C92C,,ramp,,raw,unknown,,,7B358
+0x11C978,0x10E626,u16,15,1,Pedal,,0x11C969,,ramp,,raw,unknown,,,7B2BC
+0x11C9A6,0x10E662,u16,15,1,Pedal,,0x11C997,,ramp,,raw,unknown,,,7B1FC
+0x11C9C6,0x10E428,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7AF88
+0x11C9E4,0x10E446,u16,15,1,Turbine speed,,0x11D5D0,,ramp,,raw,unknown,,,7AFC0
+0x11CA02,0x10E464,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7AFA4
+0x11CA20,0x10E482,u16,15,1,Turbine speed,,0x11D5D0,,ramp,,raw,unknown,,,7ACF8 7B18A
+0x11CA3E,0x10E4A0,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7A73A
+0x11CA5C,0x10E4BE,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7A722
+0x11CA7A,0x10E4DC,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7A74C
+0x11CA98,0x10E4FA,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7AF02
+0x11CAB6,0x10E518,u16,15,1,Turbine speed,,0x11D5D0,,ramp,,raw,unknown,,,7AF38
+0x11CAD4,0x10E536,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7AF1A
+0x11CAF2,0x10E554,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7AE2A
+0x11CB10,0x10E572,u16,15,1,Turbine speed,,0x11D5D0,,ramp,,raw,unknown,,,7AE60
+0x11CB2E,0x10E590,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7AE48
+0x11CB4C,0x10E5AE,u16,15,1,Torque A,,0x10CC0A,,ramp,,raw,unknown,,,7AE96
+0x11CB6A,0x10E5CC,u16,15,1,Turbine speed,,0x11D5D0,,ramp,,raw,unknown,,,7AEC8
+0x11CB88,0x10E5EA,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7AEB0
+0x11CBA6,0x10E608,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7AFF2
+0x11CBC4,0x10E644,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7B294
+0x11CBE2,0x10E680,u16,15,1,Oil temp,,0x10CC49,,ramp,,raw,unknown,,,7B1D2
+0x11CC3A,0x10E6D8,u16,15,10,RAM FFF817C2,RAM FFF817C4,0x11CC08,0x11CC26,ramp,,raw,unknown,,,7AD8E
+0x11CD9C,0x10E83A,u16,15,10,RAM FFF817C4,RAM FFF817DA,0x11CD6A,0x11CD88,ramp,,raw,unknown,,,7AB76
+0x11CEFC,0x10E99A,u16,15,10,RAM FFF817C2,RAM FFF817C4,0x11CECA,0x11CEE8,ramp,,raw,unknown,,,7AB52
+0x11D05E,0x10EAFC,u16,15,10,RAM FFF817C4,RAM FFF817DA,0x11D02C,0x11D04A,ramp,,raw,unknown,,,7AB96
+0x11D1C0,0x10EC5E,u16,15,10,RAM FFF817C4,RAM FFF817A4,0x11D18E,0x11D1AC,ramp,,raw,unknown,,,7ABBA
+0x11D320,0x10EDBE,u16,15,10,RAM FFF817C2,?,0x11D2EE,0x11D30C,ramp,,raw,unknown,,,7AA54
+0x11D45C,0x10EEFA,u16,15,1,Oil temp,,0x11D44D,,ramp,,raw,unknown,,,7A2D0
+0x11D486,0x10EF24,u16,10,1,Pedal,,0x11D47B,,ramp,,raw,unknown,,,7AD4C
+0x11D4BA,0x10EF58,u16,15,1,RAM FFF81C14,,0x11D49C,,ramp,,raw,unknown,,,7B014
+0x11D4E8,0x10EF86,u16,15,1,Oil temp,,0x11D4D9,,ramp,,raw,unknown,,,7A4D2
+0x11D516,0x10EFB4,u16,15,1,Oil temp,,0x11D507,,ramp,,raw,unknown,,,7A5C2
+0x11D554,0x10EFF2,u16,15,1,Output speed,,0x11D536,,ramp,,raw,unknown,,,7B2D6
+0x11D592,0x10F030,u16,15,1,Output speed,,0x11D574,,ramp,,raw,unknown,,,7B21E
+0x11D636,,u16,15,1,Output speed,,0x11D618,,cspeed,,raw,unknown,,,8043C
+0x11D66E,0x110580,u16,12,1,Output speed,,0x11D656,,cspeed,,raw,unknown,,,80CE0
+0x11D686,,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,80330 80BA6
+0x11D6A4,,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,80318 80B8C
+0x11D6F0,,u16,11,7,Speed 1998,?,0x11D6CC,0x11D6E2,cspeed,,raw,unknown,,,7FAFA 80C84
+0x11D7B2,,u16,11,7,Speed 1998,?,0x11D78E,0x11D7A4,cspeed,,raw,unknown,,,7FAE4 80C6E
+0x11D936,0x10F320,s16,11,7,Speed 1998,?,0x11D912,0x11D928,cspeed,,raw,unknown,,,7C382 815E8
+0x11D9F8,0x10F3E2,u16,11,7,Speed 1998,?,0x11D9D4,0x11D9EA,cspeed,,raw,unknown,,,7DF56
+0x11DABA,0x10F4A4,u16,11,7,Speed 1998,?,0x11DA96,0x11DAAC,cspeed,,raw,unknown,,,7DF3E
+0x11DC3E,0x10F628,s16,11,7,Speed 1998,?,0x11DC1A,0x11DC30,cspeed,,raw,unknown,,,7CA4C 826FC
+0x11DD00,0x10F6EA,u16,11,7,Speed 1998,?,0x11DCDC,0x11DCF2,cspeed,,raw,unknown,,,81380
+0x11DDC2,0x10F7AC,u16,11,7,Speed 1998,?,0x11DD9E,0x11DDB4,cspeed,,raw,unknown,,,81364
+0x11DE84,0x10F86E,u16,11,7,Speed 1998,?,0x11DE60,0x11DE76,cspeed,,raw,unknown,,,7E65C
+0x11DF46,0x10F930,u16,11,7,Speed 1998,?,0x11DF22,0x11DF38,cspeed,,raw,unknown,,,7E644
+0x11E0CA,0x10FAB4,s16,11,7,Speed 1998,?,0x11E0A6,0x11E0BC,cspeed,,raw,unknown,,,7D126
+0x11E18C,0x10FB76,u16,11,7,Speed 1998,?,0x11E168,0x11E17E,cspeed,,raw,unknown,,,7F41C
+0x11E24E,0x10FC38,u16,11,7,Speed 1998,?,0x11E22A,0x11E240,cspeed,,raw,unknown,,,7F404
+0x11E310,0x10FCFA,u16,11,7,Speed 1998,?,0x11E2EC,0x11E302,cspeed,,raw,unknown,,,82490
+0x11E3D2,0x10FDBC,u16,11,7,Speed 1998,?,0x11E3AE,0x11E3C4,cspeed,,raw,unknown,,,82474
+0x11E494,0x10FE7E,u16,11,7,Speed 1998,?,0x11E470,0x11E486,cspeed,,raw,unknown,,,7ED66
+0x11E556,0x10FF40,u16,11,7,Speed 1998,?,0x11E532,0x11E548,cspeed,,raw,unknown,,,7ED2A
+0x11E6DA,0x1100C4,s16,11,7,Speed 1998,?,0x11E6B6,0x11E6CC,cspeed,,raw,unknown,,,7D856
+0x11E85E,0x11030A,s16,11,7,Speed 1998,?,0x11E83A,0x11E850,cspeed,,raw,unknown,,,7BC62 803E8
+0x11E912,0x1103BE,u16,12,1,Output speed,,0x11E8FA,,cspeed,,raw,unknown,,,7DFDE
+0x11E944,0x1103F0,u16,12,1,Output speed,,0x11E92C,,cspeed,,raw,unknown,,,7E6BE 813C8
+0x11E976,0x110422,u16,12,1,Output speed,,0x11E95E,,cspeed,,raw,unknown,,,7F47C
+0x11E9A8,0x110454,u16,12,1,Output speed,,0x11E990,,cspeed,,raw,unknown,,,7EDC8 824D8
+0x11E9DA,0x110486,u16,12,1,Output speed,,0x11E9C2,,cspeed,,raw,unknown,,,7BCBA
+0x11EA0C,0x1104B8,u16,12,1,Output speed,,0x11E9F4,,cspeed,,raw,unknown,,,7C3DC 81620
+0x11EA3E,0x1104EA,u16,12,1,Output speed,,0x11EA26,,cspeed,,raw,unknown,,,7CAA2 82734
+0x11EA70,0x11051C,u16,12,1,Output speed,,0x11EA58,,cspeed,,raw,unknown,,,7D17C
+0x11EAA2,0x11054E,u16,12,1,Output speed,,0x11EA8A,,cspeed,,raw,unknown,,,7D8AE
+0x11EAD4,,u16,12,1,Output speed,,0x11EABC,,cspeed,,raw,unknown,,,7FB24 80CB2
+0x11EB06,0x1105B2,u16,12,1,Output speed,,0x11EAEE,,cspeed,,raw,unknown,,,7DFAE
+0x11EB38,0x1105E4,u16,12,1,Output speed,,0x11EB20,,cspeed,,raw,unknown,,,7E68C 811BC
+0x11EB6A,0x110616,u16,12,1,Output speed,,0x11EB52,,cspeed,,raw,unknown,,,7F44A
+0x11EB9C,0x110648,u16,12,1,Output speed,,0x11EB84,,cspeed,,raw,unknown,,,7ED96 822CC
+0x11EBCE,0x11067A,u16,12,1,Output speed,,0x11EBB6,,cspeed,,raw,unknown,,,7BC88 8040E
+0x11EC00,0x1106AC,u16,12,1,Output speed,,0x11EBE8,,cspeed,,raw,unknown,,,7C3A8 81DE4
+0x11EC32,0x1106DE,u16,12,1,Output speed,,0x11EC1A,,cspeed,,raw,unknown,,,7CA70 82F10
+0x11EC64,0x110710,u16,12,1,Output speed,,0x11EC4C,,cspeed,,raw,unknown,,,7D14C
+0x11EC96,0x110742,u16,12,1,Output speed,,0x11EC7E,,cspeed,,raw,unknown,,,7D87C
+0x11ECC8,,u16,12,1,Output speed,,0x11ECB0,,cspeed,,raw,unknown,,,7FB3E 80CCC
+0x11ECFA,0x1107A6,u16,12,1,Output speed,,0x11ECE2,,cspeed,,raw,unknown,,,7DFCC
+0x11ED2C,0x1107D8,u16,12,1,Output speed,,0x11ED14,,cspeed,,raw,unknown,,,7E6AA 813B0
+0x11ED5E,0x11080A,u16,12,1,Output speed,,0x11ED46,,cspeed,,raw,unknown,,,7F46A
+0x11ED90,0x11083C,u16,12,1,Output speed,,0x11ED78,,cspeed,,raw,unknown,,,7EDB4 824C0
+0x11EDC2,0x11086E,u16,12,1,Output speed,,0x11EDAA,,cspeed,,raw,unknown,,,7BCA4 80428
+0x11EDF4,0x1108A0,u16,12,1,Output speed,,0x11EDDC,,cspeed,,raw,unknown,,,7C3C2 81608 8180A
+0x11EE26,0x1108D2,u16,12,1,Output speed,,0x11EE0E,,cspeed,,raw,unknown,,,7CA90 8271C 828E8
+0x11EE58,0x110904,u16,12,1,Output speed,,0x11EE40,,cspeed,,raw,unknown,,,7D16A
+0x11EE8A,0x110936,u16,12,1,Output speed,,0x11EE72,,cspeed,,raw,unknown,,,7D89C
+0x11EEFC,0x11D1FA,u16,15,10,Speed 19A6,?,0x11EECA,0x11EEE8,cspeed,,raw,unknown,,,86682
+0x11F05E,0x11D35C,u16,15,10,Speed 19A6,?,0x11F02C,0x11F04A,cspeed,,raw,unknown,,,8696C
+0x11F1C0,0x11D4BE,u16,15,10,Speed 19A6,?,0x11F18E,0x11F1AC,cspeed,,raw,unknown,,,8670A
+0x11F322,0x11D620,u16,15,10,Speed 19A6,?,0x11F2F0,0x11F30E,cspeed,,raw,unknown,,,869F4
+0x11F484,0x11D782,u16,15,10,Speed 19A6,?,0x11F452,0x11F470,cspeed,,raw,unknown,,,86A7C
+0x11F5E6,0x11D8E4,u16,15,10,Speed 19A6,?,0x11F5B4,0x11F5D2,cspeed,,raw,unknown,,,86792
+0x11F748,0x11DA46,u16,15,10,Speed 19A6,?,0x11F716,0x11F734,cspeed,,raw,unknown,,,86B04
+0x11F8AA,0x11DBA8,u16,15,10,Speed 19A6,?,0x11F878,0x11F896,cspeed,,raw,unknown,,,8681C
+0x11FA0C,0x11DD0A,u16,15,10,Speed 19A6,?,0x11F9DA,0x11F9F8,cspeed,,raw,unknown,,,86BCA
+0x11FB6E,0x11DE6C,u16,15,10,Speed 19A6,?,0x11FB3C,0x11FB5A,cspeed,,raw,unknown,,,868E0
+0x11FCB0,0x11DFAE,u16,10,1,Output speed,,0x11FC9C,,cspeed,,raw,unknown,,,866C8
+0x11FCDA,0x11DFD8,u16,10,1,Output speed,,0x11FCC6,,cspeed,,raw,unknown,,,869B2
+0x11FD04,0x11E002,u16,10,1,Output speed,,0x11FCF0,,cspeed,,raw,unknown,,,86750
+0x11FD2E,0x11E02C,u16,10,1,Output speed,,0x11FD1A,,cspeed,,raw,unknown,,,86A3A
+0x11FD58,0x11E056,u16,10,1,Output speed,,0x11FD44,,cspeed,,raw,unknown,,,86AC2
+0x11FD82,0x11E080,u16,10,1,Output speed,,0x11FD6E,,cspeed,,raw,unknown,,,867D8
+0x11FDAC,0x11E0AA,u16,10,1,Output speed,,0x11FD98,,cspeed,,raw,unknown,,,86B4A
+0x11FDD6,0x11E0D4,u16,10,1,Output speed,,0x11FDC2,,cspeed,,raw,unknown,,,86862
+0x11FE00,0x11E0FE,u16,10,1,Output speed,,0x11FDEC,,cspeed,,raw,unknown,,,86C16
+0x11FE2A,0x11E128,u16,10,1,Output speed,,0x11FE16,,cspeed,,raw,unknown,,,86926
+0x11FE84,0x11E182,u16,11,1,RAM FFF81A12,,0x11FE6E,,cspeed,,raw,unknown,,,870BE
+0x11FEE0,0x11E1DE,u16,11,1,RAM FFF81A12,,0x11FECA,,cspeed,,raw,unknown,,,86FF8
+0x11FF3C,0x11E23A,u16,11,1,?,,0x11FF26,,cspeed,,raw,unknown,,,86FA4
+0x11FF68,0x11E266,u16,10,1,Output speed,,0x11FF54,,cspeed,,raw,unknown,,,866AE
+0x11FF92,0x11E290,u16,10,1,Output speed,,0x11FF7E,,cspeed,,raw,unknown,,,86998
+0x11FFBC,0x11E2BA,u16,10,1,Output speed,,0x11FFA8,,cspeed,,raw,unknown,,,86736
+0x11FFE6,0x11E2E4,u16,10,1,Output speed,,0x11FFD2,,cspeed,,raw,unknown,,,86A20
+0x120010,0x11E30E,u16,10,1,Output speed,,0x11FFFC,,cspeed,,raw,unknown,,,86AA8
+0x12003A,0x11E338,u16,10,1,Output speed,,0x120026,,cspeed,,raw,unknown,,,867BE
+0x120064,0x11E362,u16,10,1,Output speed,,0x120050,,cspeed,,raw,unknown,,,86B30
+0x12008E,0x11E38C,u16,10,1,Output speed,,0x12007A,,cspeed,,raw,unknown,,,86848
+0x1200B8,0x11E3B6,u16,10,1,Output speed,,0x1200A4,,cspeed,,raw,unknown,,,86BFC
+0x1200E2,0x11E3E0,u16,10,1,Output speed,,0x1200CE,,cspeed,,raw,unknown,,,8690C
+0x120100,0x11E3FE,u16,15,1,Torque A,,0x10CC0A,,cspeed,,raw,unknown,,,86C4A
+0x12023E,0x11E53C,u16,15,1,Oil temp,,0x10CC49,,clutch,,raw,unknown,,,87A68 87AB2
+0x12025C,0x11E55A,u16,15,1,Oil temp,,0x10CC49,,clutch,,raw,unknown,,,87B00 87B52
+0x12027A,0x11E578,u16,15,1,Oil temp,,0x10CC49,,clutch,,raw,unknown,,,8774E 877A0 877EC 87838
+0x120298,0x11E596,u16,15,1,Oil temp,,0x10CC49,,clutch,,raw,unknown,,,87886 878D2 8791E
+0x1202B6,0x11E5B4,u16,15,1,Oil temp,,0x10CC49,,clutch,,raw,unknown,,,8796A 879B6 87A20
+0x1202F6,0x11E5F4,u16,15,1,?,,0x1202D8,,clutch,,raw,unknown,,,886FA
+0x120342,0x11E640,u16,15,6,?,Turbine speed,0x120318,0x120336,clutch,Torque to clutch pressure map,raw,probable,,,87BCA
+0x120416,0x11E714,u16,15,1,?,,0x1203F8,,clutch,,raw,unknown,,,88644
+0x120454,0x11E752,u16,15,1,RAM FFF81A6C,,0x120436,,clutch,,raw,unknown,,,885CE
+0x120472,0x11E770,u16,15,1,Turbine speed,,0x10CC2A,,clutch,,raw,unknown,,,88664
+0x120490,0x11E78E,u16,15,1,Oil temp,,0x10CC49,,clutch,,raw,unknown,,,8869C
+0x1204CE,0x11E7CC,u16,15,1,RAM FFF814F6,,0x1204B0,,clutch,,raw,unknown,,,87A50
+0x12050C,0x11E80A,u16,15,1,RAM FFF814F8,,0x1204EE,,clutch,,raw,unknown,,,87A9A
+0x12054A,0x11E848,u16,15,1,RAM FFF814FA,,0x12052C,,clutch,,raw,unknown,,,87AE6 87B38
+0x120588,0x11E886,u16,15,1,RAM FFF814FE,,0x12056A,,clutch,,raw,unknown,,,87734 87786 877D2 8781E
+0x1205C6,0x11E8C4,u16,15,1,RAM FFF81506,,0x1205A8,,clutch,,raw,unknown,,,8786C 878BA 87904
+0x120604,0x11E902,u16,15,1,RAM FFF8150C,,0x1205E6,,clutch,,raw,unknown,,,87950 8799C 879EE
+0x120642,0x11E940,u16,15,1,Torque A,,0x120624,,clutch,,raw,unknown,,,87B82
+0x1206A8,0x11E9A6,u16,15,1,Oil temp,,0x10CC49,,clutch,,raw,unknown,,,87BA4
+0x1206FC,0x110AF0,s16,9,1,?,,0x1206EA,,garage,,raw,unknown,,,88EFC 8A1A8
+0x12072E,0x110B22,u16,15,1,Speed 120E,,0x120710,,garage,,raw,unknown,,,8930C 89BCA
+0x120764,0x110B56,u16,9,1,Oil temp,,0x12075B,,garage,,raw,unknown,,,88FD0 89846
+0x1207A6,0x11EA9C,u16,11,1,RAM FFF81C28,,0x120790,,garage,,raw,unknown,,,8D890
+0x1207D4,0x11EACA,u16,11,1,RAM FFF81C28,,0x1207BE,,garage,,raw,unknown,,,8D846
+0x120802,0x11EAF8,u16,11,1,?,,0x1207EC,,garage,,raw,unknown,,,8D828
+0x120822,0x11EB18,u16,9,1,Oil temp,,0x120819,,garage,,raw,unknown,,,8DA36
+0x12083E,0x11EB34,u16,9,1,Oil temp,,0x120835,,garage,,raw,unknown,,,8DB5A
+0x12087C,,u16,15,1,Oil temp,,0x12086D,,garage,,raw,unknown,,,8DA56
+0x1208C2,0x11EBE4,u16,11,1,RAM FFF81CC0,,0x1208AC,,garage,,raw,unknown,,,8F318
+0x1208F0,0x11EC12,u16,11,1,RAM FFF81CC0,,0x1208DA,,garage,,raw,unknown,,,8F2FA
+0x12091E,0x11EC40,u16,11,1,?,,0x120908,,garage,,raw,unknown,,,8F2DC
+0x120956,0x11EC82,u16,11,1,RAM FFF81D2E,,0x120940,,slip,,raw,unknown,,,8F7C4 90CB8
+0x120984,0x11ECB0,u16,11,1,RAM FFF81CC0,,0x12096E,,slip,,raw,unknown,,,8F502 90EF4 9160C
+0x1209B2,0x11ECDE,u16,11,1,RAM FFF81D2E,,0x12099C,,slip,,raw,unknown,,,8F79A 90C9A
+0x1209E0,0x11ED0C,u16,11,1,RAM FFF81CC0,,0x1209CA,,slip,,raw,unknown,,,8F4E6 90ED6 915EE
+0x120A0E,0x11ED3A,u16,11,1,?,,0x1209F8,,slip,,raw,unknown,,,8F770 90C7C
+0x120A3C,0x11ED68,u16,11,1,?,,0x120A26,,slip,,raw,unknown,,,8F4C6 90EB4 915CC
+0x120A96,0x11EDC2,u16,10,1,Torque B,,0x120A82,,slip,,raw,unknown,,,94612
+0x120AC0,0x11EDEC,u16,10,1,Torque B,,0x120AAC,,slip,,raw,unknown,,,9316E
+0x120AE8,0x11EE14,u16,9,1,RAM FFF81E46,,0x120AD6,,slip,,raw,unknown,,,93200
+0x120B24,0x11EE50,u16,10,10,Torque B,RAM FFF81E46,0x120AFC,0x120B10,slip,,raw,unknown,,,93C14 94BF6
+0x120C00,0x11EF2C,s16,9,1,RAM FFF81EEE,,0x120BEE,,slip,,raw,unknown,,,944BC 9469C
+0x120C3A,0x11EF66,u16,10,9,Torque B,RAM FFF81E46,0x120C14,0x120C28,slip,,raw,unknown,,,931E8
+0x120D04,0x11F030,u16,10,1,RAM FFF81E4E,,0x120CF0,,slip,,raw,unknown,,,950A0
+0x120D34,0x11F3F2,u16,15,1,Oil temp,,0x120D25,,misc,,raw,unknown,,,96630
+0x120D86,0x11F444,u8,13,13,RAM FFF82FC6,RAM FFF82FC5,0x120D6C,0x120D79,gears,,raw,unknown,,,98D04
+0x120E4B,0x11F509,u8,13,13,RAM FFF8333D,RAM FFF82FC5,0x120E31,0x120E3E,gears,,raw,unknown,,,98CE0
+0x120F1A,0x11F5EE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9CF42
+0x120F62,0x11F636,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9CF5C
+0x120FAA,0x11F67E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9CF78
+0x120FF2,0x11F6C6,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9CF94
+0x12103A,0x11F70E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D4EA
+0x12115A,0x11F82E,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9E89A
+0x1211A2,0x11F876,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D07E
+0x1211EA,0x11F756,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D0A0
+0x121232,0x11FFC6,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D0C0
+0x1212C2,0x11F996,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D5F2
+0x12130A,0x11F9DE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D60E
+0x121352,0x11F79E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D62E
+0x1213E2,0x11FAB6,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D716
+0x12142A,0x11FAFE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D732
+0x121502,0x11FBD6,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9E9E8
+0x12154A,0x11FC1E,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9E8D8
+0x121592,0x11FC66,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D1A8
+0x1215DA,0x11FCAE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D1C8
+0x121622,0x11FCF6,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D1EA
+0x1216B2,0x12024E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D83C
+0x1216FA,0x12009E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D964
+0x121742,0x1202DE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D986
+0x1217D2,0x11FEA6,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9EA24
+0x12181A,0x11FEEE,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9E934
+0x121862,0x11FF36,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D2E2
+0x1218AA,0x11FF7E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D304
+0x121982,0x120056,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D946
+0x121AA2,0x120176,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9EAB0
+0x121AEA,0x1201BE,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9EA62
+0x121B32,0x120206,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9E970
+0x121B7A,,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D3EA
+0x121BC2,0x120296,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D404
+0x121C0A,0x11FB46,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D752
+0x121C52,0x120326,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D9A2
+0x121C9A,0x12036E,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9EB82
+0x121CE2,0x1203B6,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9EB2A
+0x121D2A,0x1203FE,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9EAEC
+0x121D72,0x120446,u16,6,6,RAM FFF8120C,Speed 1FBC,0x122B7C,0x122BB4,pedal,,raw,unknown,,,9E9AC
+0x121DBA,0x12061A,u8,6,6,RAM FFF82016,RAM FFF8201C,0x122B8A,0x122BC2,pedal,,raw,unknown,,,9C512
+0x121E02,0x12048E,u8,6,6,RAM FFF82016,RAM FFF8201C,0x122B8A,0x122BC2,pedal,,raw,unknown,,,9C4C4
+0x121F6A,0x12063E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9CEEC 9CFC6
+0x121FB2,0x120686,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D48A 9D528
+0x121FFA,0x1206CE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D01A 9D100
+0x122042,0x120716,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D58E 9D66E
+0x12208A,0x12075E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D6B0 9D792
+0x1220D2,0x1207A6,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D142 9D228
+0x12211A,0x1207EE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D7DA 9D898
+0x122162,0x120836,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D282 9D346
+0x1221AA,0x12087E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D8E0 9D9CE
+0x1221F2,0x1208C6,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D384 9D444
+0x12223A,0x12090E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9CF0C
+0x122282,0x120956,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D4AA
+0x1222CA,0x12099E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D03A
+0x122312,0x1209E6,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D5B0
+0x12235A,0x120A2E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D6D2
+0x1223A2,0x120A76,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D166
+0x1223EA,0x120ABE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D7FC
+0x122432,0x120B06,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D2A2
+0x12247A,0x120B4E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D900
+0x1224C2,0x120B96,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D3A6
+0x12250A,0x120BDE,u16,6,6,Pedal or throttle,Speed 1FBC,0x122B98,0x122BD0,pedal,,raw,unknown,,,9EA88
+0x12259A,0x120CFE,u16,6,6,Pedal or throttle,Speed 1FBC,0x122B98,0x122BD0,pedal,,raw,unknown,,,9EBA8
+0x12286A,0x120F3E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9CF2A
+0x1228B2,0x120F86,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D4CA
+0x1228FA,0x120FCE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D05C
+0x122942,0x121016,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D5CE
+0x12298A,0x12105E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D6F2
+0x1229D2,0x1210A6,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D186
+0x122A1A,0x1210EE,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D81C 9D9EC
+0x122A62,0x121136,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D2C4
+0x122AAA,0x12117E,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D922
+0x122AF2,0x1211C6,u16,6,6,Pedal or throttle,Speed 2006,0x122B6E,0x122BA6,pedal,,raw,unknown,,,9D3C6 9D7AE
+0x122B48,0x12121C,u16,6,1,RAM FFF8201C,,0x122B3C,,pedal,,raw,unknown,,,9E4A0
+0x122BFC,0x1114D6,u16,11,1,?,,0x122CA2,,misc,,raw,unknown,,,9F5B6
+0x122C12,0x1114EC,u16,11,1,?,,0x122CA2,,misc,,raw,unknown,,,9F720
+0x122C28,0x111502,u16,11,1,?,,0x122CA2,,misc,,raw,unknown,,,9F59A 9F66C
+0x122C60,0x11153A,u16,15,1,RAM FFF823CA,,0x122C42,,misc,,raw,unknown,,,9FAD2
+0x122D32,0x12130E,u16,6,1,RAM FFF82192,,0x122D26,,misc,,raw,unknown,,,A4B52
+0x122D54,0x121330,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup speed, gear 5",×0.0078125 km/h,traced,,,A586E
+0x122DB4,0x121390,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,"Offset cond.1: lockup speed, gear 6",×0.0078125 km/h,traced,,,A581A
+0x122E14,0x1213F0,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 4>5 shift speed,×0.0078125 km/h,traced,,,A53EC
+0x122E74,0x121450,s16,3,16,Drive mode,Pedal,0x11423F,0x114243,offs,Offset cond.1: 5>6 shift speed,×0.0078125 km/h,traced,,,A5390
+0x122ED6,0x1214B2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup, unused copy, gear 2",×0.0078125 km/h,traced,,,A5F8A
+0x122F96,0x121572,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup, unused copy, gear 3",×0.0078125 km/h,traced,,,A5FE0
+0x123056,0x121632,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup, unused copy, gear 4",×0.0078125 km/h,traced,,,A6038
+0x123116,0x1216F2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup, unused copy, gear 5",×0.0078125 km/h,traced,,,A6090
+0x1231D6,0x1217B2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup, unused copy, gear 6",×0.0078125 km/h,traced,,,A60E8
+0x123296,,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 1>2 shift speed,×0.0078125 km/h,traced,,,A5C0C
+0x123356,0x121872,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 2>3 shift speed,×0.0078125 km/h,traced,,,A5C66
+0x123416,0x121932,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 3>4 shift speed,×0.0078125 km/h,traced,,,A5CBE
+0x1234D6,0x1219F2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 4>5 shift speed,×0.0078125 km/h,traced,,,A5D16
+0x123596,0x121AB2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 5>6 shift speed,×0.0078125 km/h,traced,,,A5D7E
+0x123656,0x121B72,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup, unused copy, gear 2",×0.0078125 km/h,traced,,,A5F70
+0x123716,0x121C32,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup, unused copy, gear 3",×0.0078125 km/h,traced,,,A5FC4
+0x1237D6,0x121CF2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup, unused copy, gear 4",×0.0078125 km/h,traced,,,A601A
+0x123896,0x121DB2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup, unused copy, gear 5",×0.0078125 km/h,traced,,,A6072
+0x123956,0x121E72,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup, unused copy, gear 6",×0.0078125 km/h,traced,,,A60CA
+0x123A16,,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 1>2 shift speed,×0.0078125 km/h,traced,,,A5BEE
+0x123AD6,0x121F32,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 2>3 shift speed,×0.0078125 km/h,traced,,,A5C48
+0x123B96,0x121FF2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 3>4 shift speed,×0.0078125 km/h,traced,,,A5CA0
+0x123C56,0x1220B2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 4>5 shift speed,×0.0078125 km/h,traced,,,A5CF8
+0x123D16,0x122172,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 5>6 shift speed,×0.0078125 km/h,traced,,,A5D50
+0x123DD6,,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 2>1 shift speed,×0.0078125 km/h,traced,,,A5DB8
+0x123E96,0x122232,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 3>2 shift speed,×0.0078125 km/h,traced,,,A5E10
+0x123F56,0x1222F2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 4>3 shift speed,×0.0078125 km/h,traced,,,A5E68
+0x124016,0x1223B2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 5>4 shift speed,×0.0078125 km/h,traced,,,A5EC0
+0x1240D6,0x122472,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 high: 6>5 shift speed,×0.0078125 km/h,traced,,,A5F18
+0x124196,,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 2>1 shift speed,×0.0078125 km/h,traced,,,A5DD6
+0x124256,0x122532,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 3>2 shift speed,×0.0078125 km/h,traced,,,A5E2E
+0x124316,0x1225F2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 4>3 shift speed,×0.0078125 km/h,traced,,,A5E86
+0x1243D6,0x1226B2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 5>4 shift speed,×0.0078125 km/h,traced,,,A5EDE
+0x124496,0x122772,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,Offset cond.2 low: 6>5 shift speed,×0.0078125 km/h,traced,,,A5F36
+0x124556,0x122832,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup speed, gear 2",×0.0078125 km/h,traced,,,A6140
+0x124616,0x1228F2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup speed, gear 3",×0.0078125 km/h,traced,,,A6198
+0x1246D6,0x1229B2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup speed, gear 4",×0.0078125 km/h,traced,,,A61F0
+0x124796,0x122A72,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup speed, gear 5",×0.0078125 km/h,traced,,,A6248
+0x124856,0x122B32,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 low: lockup speed, gear 6",×0.0078125 km/h,traced,,,A629E
+0x124916,0x122BF2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup speed, gear 2",×0.0078125 km/h,traced,,,A6122
+0x1249D6,0x122CB2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup speed, gear 3",×0.0078125 km/h,traced,,,A617A
+0x124A96,0x122D72,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup speed, gear 4",×0.0078125 km/h,traced,,,A61D2
+0x124B56,0x122E32,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup speed, gear 5",×0.0078125 km/h,traced,,,A622A
+0x124C16,0x122EF2,s16,6,16,Drive mode,Pedal,0x124CD7,0x124CDE,offs,"Offset cond.2 high: lockup speed, gear 6",×0.0078125 km/h,traced,,,A6284
+0x124E4E,0x1230AE,s16,11,1,?,,0x124E38,,adapt,,raw,unknown,,,A9564
+0x124FBE,,s16,11,1,?,,0x124FA8,,adapt,,raw,unknown,,,A9798
+0x1250D2,0x123166,s16,11,1,?,,0x1250BC,,adapt,,raw,unknown,,,A9882
+0x12512E,0x12321E,s16,11,1,?,,0x125118,,adapt,,raw,unknown,,,A9006
+0x125278,0x1232DE,u8,15,1,RAM FFF81D08,,0x12525A,,adapt,,raw,unknown,,,A8D94
+0x1252A8,,u8,15,1,RAM FFF81D08,,0x12528A,,adapt,,raw,unknown,,,A8D54
+0x1252D8,0x12330E,u8,15,1,RAM FFF81D08,,0x1252BA,,adapt,,raw,unknown,,,A8E72
+0x125308,,u8,15,1,RAM FFF81D08,,0x1252EA,,adapt,,raw,unknown,,,A8E06
+0x125338,0x12333E,u8,15,1,RAM FFF81D08,,0x12531A,,adapt,,raw,unknown,,,A8F28
+0x125368,,u8,15,1,RAM FFF81D08,,0x12534A,,adapt,,raw,unknown,,,A8EE8
+0x125398,0x12336E,u8,15,1,RAM FFF81D08,,0x12537A,,adapt,,raw,unknown,,,A8FDE
+0x1253C8,,u8,15,1,RAM FFF81D08,,0x1253AA,,adapt,,raw,unknown,,,A8F9C
+0x1253F8,0x12339E,u8,15,1,RAM FFF81D08,,0x1253DA,,adapt,,raw,unknown,,,A9608
+0x125428,,u8,15,1,RAM FFF81D08,,0x12540A,,adapt,,raw,unknown,,,A95CC
+0x125458,0x1233CE,u8,15,1,RAM FFF81D08,,0x12543A,,adapt,,raw,unknown,,,A96BE
+0x125488,,u8,15,1,RAM FFF81D08,,0x12546A,,adapt,,raw,unknown,,,A9680
+0x1254B8,0x1233FE,u8,15,1,RAM FFF81D08,,0x12549A,,adapt,,raw,unknown,,,A9770
+0x1254E8,,u8,15,1,RAM FFF81D08,,0x1254CA,,adapt,,raw,unknown,,,A9734
+0x125518,0x12342E,u8,15,1,RAM FFF81D08,,0x1254FA,,adapt,,raw,unknown,,,A9856
+0x125548,,u8,15,1,RAM FFF81D08,,0x12552A,,adapt,,raw,unknown,,,A97F2
+0x1255D2,0x1234B0,s16,11,7,RAM FFF826CE,?,0x1255AE,0x1255C4,adapt,,raw,unknown,,,B28A4
+0x125696,0x123574,u16,5,10,RAM FFF826CE,RAM FFF826CC,0x125678,0x125682,adapt,,raw,unknown,,,B28D8
+0x125712,0x1235F0,u16,11,1,RAM FFF826C8,,0x1256FC,,adapt,,raw,unknown,,,B2AE4
+0x125740,0x12361E,u16,11,1,RAM FFF826C8,,0x12572A,,adapt,,raw,unknown,,,B2AC2
+0x12576E,0x12364C,u16,11,1,RAM FFF826C8,,0x125758,,adapt,,raw,unknown,,,B2AA0
+0x125784,0x123662,u16,15,1,Oil temp,,0x10CC49,,adapt,,raw,unknown,,,B283E
+0x1257A2,0x123680,u16,15,1,Oil temp,,0x10CC49,,adapt,,raw,unknown,,,B2C74
+0x125888,,s16,11,1,RAM FFF819E2,,0x125872,,adapt,,raw,unknown,,,BAE56
+0x1258B6,,s16,11,1,RAM FFF819E2,,0x1258A0,,adapt,,raw,unknown,,,B7F8E
+0x1258E4,,s16,11,1,RAM FFF819E2,,0x1258CE,,adapt,,raw,unknown,,,B95B2
+0x125912,0x123904,s16,11,1,RAM FFF819E2,,0x1258FC,,adapt,,raw,unknown,,,B7F6E
+0x125940,0x123766,s16,11,1,RAM FFF819E2,,0x12592A,,adapt,,raw,unknown,,,B828A
+0x12596E,0x123794,s16,11,1,RAM FFF819E2,,0x125958,,adapt,,raw,unknown,,,B85A2
+0x12599C,0x1237C2,s16,11,1,RAM FFF819E2,,0x125986,,adapt,,raw,unknown,,,B888C
+0x1259CA,0x1237F0,s16,11,1,RAM FFF819E2,,0x1259B4,,adapt,,raw,unknown,,,B8B80
+0x1259F8,0x12381E,s16,11,1,RAM FFF831D2,,0x1259E2,,adapt,,raw,unknown,,,B7FB2
+0x125A26,0x12384C,s16,11,1,RAM FFF831D2,,0x125A10,,adapt,,raw,unknown,,,B82FA
+0x125A54,0x12387A,s16,11,1,RAM FFF831D2,,0x125A3E,,adapt,,raw,unknown,,,B85E8
+0x125A82,0x1238A8,s16,11,1,RAM FFF831D2,,0x125A6C,,adapt,,raw,unknown,,,B88D4
+0x125AB0,0x1238D6,s16,11,1,RAM FFF831D2,,0x125A9A,,adapt,,raw,unknown,,,B8BEA
+0x125ADE,0x114852,s16,11,1,RAM FFF82848,,0x125AC8,,adapt,,raw,unknown,,,B7FE0
+0x125B0C,0x123932,s16,11,1,RAM FFF82848,,0x125AF6,,adapt,,raw,unknown,,,B8242
+0x125B3A,0x123960,s16,11,1,RAM FFF82848,,0x125B24,,adapt,,raw,unknown,,,B8536
+0x125B68,0x12398E,s16,11,1,RAM FFF82848,,0x125B52,,adapt,,raw,unknown,,,B8846
+0x125B96,0x1239BC,s16,11,1,RAM FFF82848,,0x125B80,,adapt,,raw,unknown,,,B8B36
+0x125C0C,0x123A32,s16,11,1,RAM FFF82940,,0x125BF6,,adapt,,raw,unknown,,,B8020
+0x125C3A,0x123A60,s16,11,1,RAM FFF82940,,0x125C24,,adapt,,raw,unknown,,,B8338
+0x125C68,0x123A8E,s16,11,1,RAM FFF82940,,0x125C52,,adapt,,raw,unknown,,,B8626
+0x125C96,0x123ABC,s16,11,1,RAM FFF82940,,0x125C80,,adapt,,raw,unknown,,,B8912
+0x125CC4,0x123AEA,s16,11,1,RAM FFF82940,,0x125CAE,,adapt,,raw,unknown,,,B8C28

@@ -28,7 +28,7 @@ const ls = {get: k => { try { return localStorage.getItem(k) || ''; } catch { re
 let toastT; function toast(m) { const t = $('#toast'); t.textContent = m; t.style.display = 'block'; clearTimeout(toastT); toastT = setTimeout(() => t.style.display = 'none', 4500); }
 function md(s) {
   return String(s || '').split('\n\n').map(p => '<p>' + esc(p).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>')
-    .replace(/0x([0-9A-F]{5})\b/g, (m, h) => { const a = parseInt(h, 16); return tabBy.has(a) ? `<button class="lnk" data-go="table:${a}">${m}</button>` : parBy.has(a) ? `<button class="lnk" data-go="group:${parBy.get(a).g}">${m}</button>` : m; }) + '</p>').join('');
+    .replace(/0x([0-9A-F]{5,6})\b/g, (m, h) => { const a = parseInt(h, 16); return tabBy.has(a) ? `<button class="lnk" data-go="table:${a}">${m}</button>` : parBy.has(a) ? `<button class="lnk" data-go="group:${parBy.get(a).g}">${m}</button>` : m; }) + '</p>').join('');
 }
 
 /* ---------- reading and editing ---------- */
@@ -67,14 +67,15 @@ async function addFiles(list) {
   for (const fl of list) {
     if (S.files.length >= 8) { toast('Eight files at most.'); break; }
     if (fl.size < 0x40000 || fl.size > 16 << 20) { toast(`${fl.name}: this is not a full flash dump. It must be at least 256 KB.`); continue; }
-    const d = new Uint8Array(await fl.arrayBuffer());
-    addBin(fl.name, d, d.slice());
+    let d = new Uint8Array(await fl.arrayBuffer()), src;
+    if (isHex(d)) try { src = d; d = hexRead(src); } catch (e) { toast(`${fl.name}: this HEX file is damaged, ${e.message}.`); continue; }
+    addBin(fl.name, d, d.slice(), src);
   }
   render(); saveSoon();
 }
-function addBin(name, data, orig) {
+function addBin(name, data, orig, src) { // src: the text of an Intel HEX file
   const e = identify(data, orig); if (!e) return toast(`${name}: no ECU in this editor recognises this file.`); // by content, never by file name
-  const f = {name, data, orig, ...e};
+  const f = {name, data, orig, src, ...e};
   S.files.push(f); if (S.act < 0) S.act = 0; if (S.ref === 'orig') S.autoref = true;
 }
 function closeFile(i) {
@@ -96,28 +97,32 @@ function changeList(f) {
   return out;
 }
 function saveDlg() {
-  const f = F(), l = changeList(f), bad = ckBad(f), d = $('#dlg');
+  const f = F(), l = changeList(f), bad = ckBad(f), warn = locked(f) ? [] : PROF.check(f), d = $('#dlg');
   d.innerHTML = `<h2>Save ${esc(f.name)}</h2><p>${l.length ? `${l.length} item${l.length > 1 ? 's' : ''} changed.` : 'Nothing has been changed in this file.'}</p>
    ${l.length ? `<details><summary>Show the changes</summary><pre style="white-space:pre-wrap;font-size:12px;max-height:200px;overflow:auto">${esc(l.join('\n'))}</pre></details>` : ''}
-   <label>File name<input type="text" id="svn" value="${esc(f.name.replace(/\.[^.]*$/, '').replace(/_edited$/, '') + '_edited.bin')}"></label>
+   ${warn.length ? `<div class="note bad"><p><b>${warn.length > 1 ? 'These edits look' : 'This edit looks'} unsafe:</b></p><ul>${warn.slice(0, 8).map(w => `<li>${esc(w)}</li>`).join('')}</ul>${warn.length > 8 ? `<p>And ${warn.length - 8} more.</p>` : ''}</div>` : ''}
+   <label>File name<input type="text" id="svn" value="${esc(f.name.replace(/\.[^.]*$/, '').replace(/_edited$/, '') + '_edited.' + (f.src ? 'hex' : 'bin'))}"></label>
    <label><input type="checkbox" id="svc" checked> Fix the checksum in the saved file</label>
    <p class="dim">${bad ? `${bad} checksum block${bad > 1 ? 's are' : ' is'} wrong right now.` : 'All checksums are correct right now.'} ${PROF.ckNote}</p>
    <label><input type="checkbox" id="svl"> Also save a list of the changes (.txt)</label>
-   <p class="dim">The file downloads under the name above. The one you opened is not touched. Keep the original.</p>
+   <p class="dim">The file downloads under the name above. The one you opened is not touched. Keep the original.${f.src ? ' A name ending in .bin saves a binary instead of HEX.' : ''}</p>
    <div class="bar"><button class="pri" data-act="dosave">Save file</button><button data-act="dlgx">Cancel</button></div>`;
   d.showModal();
 }
 function doSave() {
-  const f = F(), out = f.data.slice(), n = $('#svn').value.trim() || 'edited.bin'; let msg = 'Saved ' + n + '.';
+  const f = F(), out = f.data.slice(), n = $('#svn').value.trim() || 'edited.bin', asHex = /\.hex$/i.test(n); let msg, file = out;
+  if (asHex && !f.src) return toast('This file was opened as a .bin, so it can only be saved as one.');
+  msg = 'Saved ' + n + '.';
   if ($('#svc').checked) { const x = PROF.fix(out), still = PROF.blocks(out).filter(b => b.checked && !b.ok).length; msg += still ? ` Warning: ${still} checksum block(s) are still wrong.` : x.length ? ` ${x.length} checksum word(s) fixed.` : ' Checksums were already correct.'; }
   else msg += ' Checksum left as it was.';
-  dl(n, out); if ($('#svl').checked) dl(n.replace(/\.bin$/i, '') + '_changes.txt', [f.name, '', ...changeList(f)].join('\r\n'), 'text/plain');
+  if (asHex) try { file = hexWrite(f.src, out); } catch (e) { return toast('Not saved: ' + e.message + '.'); }
+  dl(n, file); if ($('#svl').checked) dl(n.replace(/\.(bin|hex)$/i, '') + '_changes.txt', [f.name, '', ...changeList(f)].join('\r\n'), 'text/plain');
   $('#dlg').close(); toast(msg);
 }
 // session in IndexedDB, so a reload does not lose edits
 const idb = fn => new Promise((res, rej) => { try { const r = indexedDB.open('ecu-editor', 1); r.onupgradeneeded = () => r.result.createObjectStore('s'); r.onerror = () => rej(r.error); r.onsuccess = () => { const tx = r.result.transaction('s', 'readwrite'), q = fn(tx.objectStore('s')); tx.oncomplete = () => { res(q.result); r.result.close(); }; tx.onerror = () => rej(tx.error); }; } catch (e) { rej(e); } });
-let svT; function saveSoon() { clearTimeout(svT); svT = setTimeout(() => idb(s => s.put({files: S.files.map(f => ({name: f.name, data: f.data, orig: f.orig})), act: S.act, ref: S.ref}, 'session')).catch(() => {}), 600); }
-async function restore() { try { const s = await idb(o => o.get('session')); if (s && s.files && s.files.length && !S.files.length) { for (const f of s.files) addBin(f.name, f.data, f.orig); S.act = Math.min(Math.max(s.act, 0), S.files.length - 1); S.ref = s.ref; S.autoref = false; render(); toast('Reopened your last session.'); } } catch {} }
+let svT; function saveSoon() { clearTimeout(svT); svT = setTimeout(() => idb(s => s.put({files: S.files.map(f => ({name: f.name, data: f.data, orig: f.orig, src: f.src})), act: S.act, ref: S.ref}, 'session')).catch(() => {}), 600); }
+async function restore() { try { const s = await idb(o => o.get('session')); if (s && s.files && s.files.length && !S.files.length) { for (const f of s.files) addBin(f.name, f.data, f.orig, f.src); S.act = Math.min(Math.max(s.act, 0), S.files.length - 1); S.ref = s.ref; S.autoref = false; render(); toast('Reopened your last session.'); } } catch {} }
 
 /* ---------- shell ---------- */
 function render() { sync(); header(); nav(); body(); }
@@ -161,7 +166,7 @@ function body() {
   if (S.view.k === 'table' && F() && !locked(F())) afterTable();
 }
 function go(s) { const [k, id] = s.split(':'); S.view = {k, id: k === 'table' ? +id : id}; if (k === 'group') S.open[id] = 1; S.sel = null; render(); $('main').focus({preventScroll: true}); }
-const drop = () => `<div class="drop"><p><b>Drop one or more .bin files here</b></p><button class="pri" data-act="open">Open files</button><p class="dim" style="margin:12px 0 0">Files stay on this computer. Nothing is uploaded.</p></div>`;
+const drop = () => `<div class="drop"><p><b>Drop one or more .bin or .hex files here</b></p><button class="pri" data-act="open">Open files</button><p class="dim" style="margin:12px 0 0">Files stay on this computer. Nothing is uploaded.</p></div>`;
 const needFile = () => `<h2>Open a file first</h2>${drop()}`;
 const usernote = k => `<h3>Your notes</h3><textarea data-note="${PROF.notes + k}" aria-label="Your notes" placeholder="Kept in this browser">${esc(ls.get(PROF.notes + k))}</textarea>`;
 const pcode = (f, i) => { const c = PROF.dtcCode(f, i), n = 'PCBU'[c >> 14] + (c & 0x3FFF).toString(16).toUpperCase().padStart(4, '0'); return n; };
@@ -180,7 +185,7 @@ const VIEWS = {
       const a = base(p, f), rb = base(p, r), v = a != null ? toPhys(rd(f.data, a, p.t), p.z) : null, w = rb != null ? toPhys(rd(r.data, rb, p.t), p.z) : null, ed = a != null && editsIn(P1(p), f);
       return `<tr><td><b>${esc(p.n)}</b> ${conf(p.c)} <span class="dim">${hex(a ?? p.a)}</span><small>${md(p.note)}</small></td><td class="num">${a == null ? 'Not located in this build' : `<input data-par="${p.a}" value="${fnum(v, p.z[3])}" aria-label="${esc(p.n)}"> ${p.z[2]}`}</td><td class="num">${w == null ? '–' : v !== w ? `<b>${fnum(w, p.z[3])}</b>` : fnum(w, p.z[3])}</td><td>${ed ? `<button data-act="prev" data-a="${p.a}">Revert</button>` : ''}</td></tr>`;
     }).join('') + '</table>';
-    const row = t => { const e = editsIn(t, f), d = tdiff(t, f, r); return `<tr><td><button class="lnk" data-go="table:${t.a}"><b>${esc(label(t))}</b></button>${t.n ? ' ' + conf(t.c) : ''}${t.risk > 1 ? ' <span class="tag r">Engine risk</span>' : ''}</td><td>${axlist(t)}</td><td class="num">${t.nx}${t.ny > 1 ? ' × ' + t.ny : ''}</td><td>${e ? `<span class="warnt">${e} edited</span> ` : ''}${d && !(r.isOrig && e) ? d + ' different' : ''}</td></tr>`; };
+    const row = t => { const e = editsIn(t, f), d = tdiff(t, f, r); return `<tr><td><button class="lnk" data-go="table:${t.a}"><b>${esc(label(t))}</b></button>${t.n ? ' ' + conf(t.c) : ''}${t.risk > 1 ? ' <span class="tag r">Damage risk</span>' : ''}</td><td>${axlist(t)}</td><td class="num">${t.nx}${t.ny > 1 ? ' × ' + t.ny : ''}</td><td>${e ? `<span class="warnt">${e} edited</span> ` : ''}${d && !(r.isOrig && e) ? d + ' different' : ''}</td></tr>`; };
     const named = ts.filter(t => t.n), un = ts.filter(t => !t.n), tb = l => `<table class="list"><tr><th>Table</th><th>Axes</th><th class="num">Size</th><th>Status</th></tr>${l.map(row).join('')}</table>`;
     if (named.length) h += '<h3>Tables</h3>' + tb(named);
     if (un.length) h += `<h3>${named.length ? 'Unnamed tables in this area' : 'Tables'}</h3>` + tb(un);
