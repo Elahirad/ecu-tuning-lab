@@ -1,0 +1,1579 @@
+Changed calibration values (paired via code).  new_addr(file) old_addr(file) size  users
+
+NEW 20278  OLD 20278     1 B  users=80048E9A  
+   old: 12
+   new: 154
+
+NEW 22602  OLD 22602     2 B  users=800A03D2,800A7BB2  
+   old: 200
+   new: 1200
+
+NEW 2271A  OLD 22718     2 B  users=80053C44  
+   old: 133 251
+   new: 184 246
+
+NEW 22F29  OLD 22F27     1 B  users=80056A10  
+   old: 0
+   new: 8
+
+NEW 2304F  OLD 2304B     1 B  users=80057C72  
+   old: 1
+   new: 0
+
+NEW 23050  OLD 2304C     1 B  users=80057C72  
+   old: 0
+   new: 1
+
+NEW 23073  OLD 2306E     1 B  users=80057C72  
+   old: 0
+   new: 50
+
+NEW 23074  OLD 23070     2 B  users=80057C72  
+   old: 4895
+   new: 800
+
+NEW 2307C  OLD 23078     2 B  users=80057C72  
+   old: 4895
+   new: 800
+
+NEW 23138  OLD 23134     2 B  users=80058C94  
+   old: 7
+   new: 0
+
+NEW 23164  OLD 23160     2 B  users=80058C94  
+   old: 0
+   new: 4094
+
+NEW 23166  OLD 23162     2 B  users=80058C94  
+   old: 0
+   new: 4094
+
+NEW 23168  OLD 23164     2 B  users=80058C94  
+   old: 0
+   new: 4094
+
+NEW 2316A  OLD 23166     2 B  users=80058C94  
+   old: 0
+   new: 4094
+
+NEW 240CA  OLD 240C6     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 240CC  OLD 240C8     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 240CF  OLD 240CB     1 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 24108  OLD 24104     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 2410A  OLD 24106     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 2410D  OLD 24109     1 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 2410E  OLD 2410A     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 24110  OLD 2410C     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 24113  OLD 2410F     1 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 2419A  OLD 2418E     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 2419C  OLD 24190     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 2419F  OLD 24193     1 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 241D8  OLD 241CC     2 B  users=80059EFE  
+   old: 0
+   new: 1
+
+NEW 241DA  OLD 241CE     2 B  users=80059EFE  
+   old: 0
+   new: 1
+
+NEW 241DD  OLD 241D1     1 B  users=80059EFE  
+   old: 0
+   new: 1
+
+NEW 24256  OLD 2424A     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 24258  OLD 2424C     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 2425B  OLD 2424F     1 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 2429A  OLD 2428E     2 B  users=8005A294  
+   old: 0
+   new: 25
+
+NEW 2429C  OLD 24290     2 B  users=8005A294  
+   old: 0
+   new: 64
+
+NEW 2429F  OLD 24293     1 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 242B1  OLD 2429F     1 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 24302  OLD 242EA     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 24304  OLD 242EC     2 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 24307  OLD 242EF     1 B  users=8005A294  
+   old: 0
+   new: 1
+
+NEW 2456E  OLD 24556     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 24570  OLD 24558     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 24574  OLD 2455C     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 24642  OLD 2462A     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 24644  OLD 2462C     2 B  users=8005D0E6  
+   old: 0
+   new: 15
+
+NEW 24648  OLD 24630     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 2464A  OLD 24632     2 B  users=8005D0E6  
+   old: 0
+   new: 12800
+
+NEW 2464C  OLD 24634     2 B  users=8005D0E6  
+   old: 0
+   new: 4875
+
+NEW 24650  OLD 24638     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 24652  OLD 2463A     2 B  users=8005D0E6  
+   old: 0
+   new: 64
+
+NEW 24654  OLD 2463C     2 B  users=8005D0E6  
+   old: 0
+   new: 50
+
+NEW 24658  OLD 24640     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 2467A  OLD 24662     2 B  users=8005D0E6  
+   old: 0
+   new: 64
+
+NEW 2467C  OLD 24664     2 B  users=8005D0E6  
+   old: 0
+   new: 25
+
+NEW 24680  OLD 24668     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 24682  OLD 2466A     2 B  users=8005D0E6  
+   old: 0
+   new: 64
+
+NEW 24684  OLD 2466C     2 B  users=8005D0E6  
+   old: 0
+   new: 25
+
+NEW 24688  OLD 24670     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 2468A  OLD 24672     2 B  users=8005D0E6  
+   old: 0
+   new: 64
+
+NEW 2468C  OLD 24674     2 B  users=8005D0E6  
+   old: 0
+   new: 25
+
+NEW 24690  OLD 24678     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 24692  OLD 2464A     2 B  users=8005D0E6  
+   old: 0
+   new: 12800
+
+NEW 24694  OLD 2464C     2 B  users=8005D0E6  
+   old: 0
+   new: 4875
+
+NEW 24698  OLD 24650     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 246AA  OLD 2468A     2 B  users=8005D0E6  
+   old: 100
+   new: 64
+
+NEW 246AC  OLD 2468C     2 B  users=8005D0E6  
+   old: 256
+   new: 25
+
+NEW 246B2  OLD 24692     2 B  users=8005D0E6  
+   old: 0
+   new: 12800
+
+NEW 246B4  OLD 24694     2 B  users=8005D0E6  
+   old: 0
+   new: 4875
+
+NEW 246B8  OLD 24698     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 246BA  OLD 2469A     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 246BC  OLD 2469C     2 B  users=8005D0E6  
+   old: 0
+   new: 5
+
+NEW 246C2  OLD 246A2     2 B  users=8005D0E6  
+   old: 0
+   new: 64
+
+NEW 246C4  OLD 246A4     2 B  users=8005D0E6  
+   old: 0
+   new: 50
+
+NEW 246C8  OLD 246A8     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 246D2  OLD 246B2     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 246D4  OLD 246B4     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 246D8  OLD 246B8     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 246DA  OLD 246BA     2 B  users=8005D0E6  
+   old: 0
+   new: 52
+
+NEW 246DC  OLD 246BC     2 B  users=8005D0E6  
+   old: 0
+   new: 21
+
+NEW 246E0  OLD 246C0     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 247AE  OLD 2478E     2 B  users=8005D0E6  
+   old: 0
+   new: 51
+
+NEW 247B0  OLD 24790     2 B  users=8005D0E6  
+   old: 0
+   new: 20
+
+NEW 247B4  OLD 24794     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 247B6  OLD 24796     2 B  users=8005D0E6  
+   old: 0
+   new: 51
+
+NEW 247B8  OLD 24798     2 B  users=8005D0E6  
+   old: 0
+   new: 20
+
+NEW 247BC  OLD 2479C     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 247BE  OLD 2479E     2 B  users=8005D0E6  
+   old: 0
+   new: 51
+
+NEW 247C0  OLD 247A0     2 B  users=8005D0E6  
+   old: 0
+   new: 20
+
+NEW 247C4  OLD 247A4     2 B  users=8005D0E6  
+   old: 0
+   new: 1
+
+NEW 247C6  OLD 247A6    33 B  users=8005CE34  KL_inline KL_u8u8 16x1 
+   old: 16 0 5 10 17 36 44 53 62 75 86 120 136 148 162 176 190 0 6 12 21 46 55 67 78 96 109 155 174 188 206 224 243
+   new: 16 2 4 8 10 12 26 48 96 144 188 196 222 224 226 228 230 3 5 10 13 13 34 61 122 183 240 250 250 250 250 250 250
+
+NEW 248A8  OLD 24888     1 B  users=80061216,8006133E  
+   old: 0
+   new: 2
+
+NEW 24A6A  OLD 24A4A    32 B  users=8006133E  curve curve_dist_s16 16x1 
+   old: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   new: 0 0 0 0 0 0 0 0 64 128 192 448 576 640 768 896
+
+NEW 24A8A  OLD 24A6A    32 B  users=8006133E  curve curve_dist_s16 16x1 
+   old: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   new: 0 0 0 0 0 128 192 256 320 384 512 576 768 960 1152 1280
+
+NEW 24AAA  OLD 24A8A    32 B  users=8006133E  curve curve_dist_s16 16x1 
+   old: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   new: 0 0 0 0 0 128 192 256 320 384 576 768 1024 1280 1536 1664
+
+NEW 24B4E  OLD 24B2E     2 B  users=80061216  
+   old: 9830
+   new: 13108
+
+NEW 24B52  OLD 24B32     2 B  users=80061216  
+   old: 2000
+   new: 1000
+
+NEW 24B54  OLD 24B34     2 B  users=80061216  
+   old: 2000
+   new: 900
+
+NEW 24B56  OLD 24B36     2 B  users=80061216  
+   old: 0
+   new: 800
+
+NEW 24B58  OLD 24B38     2 B  users=80061216  
+   old: 0
+   new: 1000
+
+NEW 24B5A  OLD 24B3A     2 B  users=80061216  
+   old: 15000
+   new: 3600
+
+NEW 24B5C  OLD 24B3C     2 B  users=80061216  
+   old: 15000
+   new: 3500
+
+NEW 24B5E  OLD 24B3E     2 B  users=80061216  
+   old: 0
+   new: 3400
+
+NEW 24B60  OLD 24B40     2 B  users=80061216  
+   old: 0
+   new: 3300
+
+NEW 24B62  OLD 24B42     2 B  users=80061216  
+   old: 1524
+   new: 400
+
+NEW 24B64  OLD 24B44     1 B  users=80061216  
+   old: 218
+   new: 255
+
+NEW 24B65  OLD 24B45     1 B  users=80061216  
+   old: 218
+   new: 255
+
+NEW 24B66  OLD 24B46     1 B  users=80061216  
+   old: 0
+   new: 255
+
+NEW 24B67  OLD 24B47     1 B  users=80061216  
+   old: 0
+   new: 255
+
+NEW 24BA2  OLD 24B82     1 B  users=80061776  
+   old: 6
+   new: 20
+
+NEW 24BB0  OLD 24B90     2 B  users=80061776  
+   old: 4050
+   new: 4294
+
+NEW 24BC0  OLD 24BA0     2 B  users=80061776  
+   old: 6554
+   new: 655
+
+NEW 24BC4  OLD 24BA4     2 B  users=80061776  
+   old: 1034
+   new: 817
+
+NEW 24BC6  OLD 24BA6     2 B  users=80061776  
+   old: 1
+   new: 417
+
+NEW 24BC8  OLD 24BA8     2 B  users=80061776  
+   old: 11250
+   new: 2250
+
+NEW 24BCF  OLD 24BAF     1 B  users=80061776  
+   old: 200
+   new: 194
+
+NEW 24BD0  OLD 24BB0     1 B  users=80061776  
+   old: 133
+   new: 144
+
+NEW 24BDA  OLD 24BBA     2 B  users=80061776  
+   old: 1920
+   new: 1280
+
+NEW 24BDC  OLD 24BBC     2 B  users=80061776  
+   old: 30478
+   new: 24600
+
+NEW 24BEB  OLD 24BCB     1 B  users=80061C34  
+   old: 5
+   new: 2
+
+NEW 24BEC  OLD 24BCC     1 B  users=80061C34  
+   old: 5
+   new: 2
+
+NEW 24BED  OLD 24BCD     1 B  users=80061C34  
+   old: 100
+   new: 3
+
+NEW 24BEE  OLD 24BCE     1 B  users=80061C34  
+   old: 10
+   new: 2
+
+NEW 24BEF  OLD 24BCF     1 B  users=80061C34  
+   old: 5
+   new: 2
+
+NEW 24BF0  OLD 24BD0     1 B  users=80061C34  
+   old: 15
+   new: 2
+
+NEW 24BF8  OLD 24BD8     1 B  users=80061C34  
+   old: 19
+   new: 11
+
+NEW 24D51  OLD 24D31     1 B  users=80061C34  
+   old: 20
+   new: 1
+
+NEW 24D68  OLD 24D48     1 B  users=80061C34  
+   old: 5
+   new: 3
+
+NEW 25B1E  OLD 25AFE    50 B  users=80066B98  KL_inline KL_u16u16 12x1 
+   old: 12 3040 3520 4000 5000 6080 7000 8000 10080 12000 16000 20000 24000 597 597 592 427 427 427 512 512 519 512 555 597
+   new: 12 3040 3520 4000 5000 6080 7000 8000 10080 12000 16000 20000 24000 597 597 592 427 427 427 512 512 519 576 683 683
+
+NEW 26225  OLD 26205     1 B  users=8006C586,8006D02C,8006D7A6,8006E064,8006E7CE  
+   old: 0
+   new: 8
+
+NEW 26228  OLD 26208     4 B  users=8006C586,8006D02C,8006D7A6,8006E064,8006E7CE,800B0D78,800C17  
+   old: 00000000
+   new: 000001F3
+
+NEW 26288  OLD 26268     4 B  users=8006C586,8006D02C,8006D7A6,8006E064,8006E7CE,800B0D78,800C17  
+   old: 00000000
+   new: 00000208
+
+NEW 2628C  OLD 2626C     1 B  users=8006C586,8006D02C,8006D7A6,8006E064,8006E7CE  
+   old: 100
+   new: 1
+
+NEW 262CF  OLD 262AF     1 B  users=80068DA8  
+   old: 0
+   new: 3
+
+NEW 262D0  OLD 262B0     1 B  users=8005A294,80068DA8  
+   old: 0
+   new: 4
+
+NEW 262D1  OLD 262B1     1 B  users=80068DA8  
+   old: 0
+   new: 52
+
+NEW 2630A  OLD 262EA     1 B  users=80068DA8  
+   old: 0
+   new: 3
+
+NEW 2630B  OLD 262EB     1 B  users=8005A294,80068DA8  
+   old: 0
+   new: 1
+
+NEW 26310  OLD 262F0     1 B  users=80068DA8  
+   old: 0
+   new: 3
+
+NEW 26311  OLD 262F1     1 B  users=8005A294,80068DA8  
+   old: 0
+   new: 1
+
+NEW 263D8  OLD 263B2     1 B  users=80068DA8  
+   old: 0
+   new: 3
+
+NEW 263DA  OLD 263B4     1 B  users=80068DA8  
+   old: 0
+   new: 26
+
+NEW 2643D  OLD 26417     1 B  users=80068DA8  
+   old: 0
+   new: 4
+
+NEW 2643E  OLD 26418     1 B  users=80059EFE,80068DA8  
+   old: 0
+   new: 1
+
+NEW 2643F  OLD 26419     1 B  users=80068DA8  
+   old: 0
+   new: 40
+
+NEW 264D2  OLD 264AC     1 B  users=80058C94,80068DA8  
+   old: 0
+   new: 3
+
+NEW 264D3  OLD 264AD     1 B  users=8005A294,80068DA8  
+   old: 0
+   new: 8
+
+NEW 264D4  OLD 264AE     1 B  users=80068DA8  
+   old: 0
+   new: 56
+
+NEW 26527  OLD 26501     1 B  users=8006AB8A  
+   old: 0
+   new: 5
+
+NEW 26528  OLD 26502     1 B  users=8006AB8A  
+   old: 0
+   new: 8
+
+NEW 26529  OLD 26503     1 B  users=8006AB8A  
+   old: 0
+   new: 56
+
+NEW 26589  OLD 26563     1 B  users=8006AB8A  
+   old: 0
+   new: 5
+
+NEW 2658A  OLD 26564     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 8
+
+NEW 2658B  OLD 26565     1 B  users=8006AB8A  
+   old: 0
+   new: 48
+
+NEW 265EC  OLD 265C6     1 B  users=8006AB8A  
+   old: 8
+   new: 10
+
+NEW 265F6  OLD 265D0     1 B  users=8006AB8A  
+   old: 0
+   new: 5
+
+NEW 265F7  OLD 265D1     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 6
+
+NEW 265FA  OLD 265D4     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 8
+
+NEW 265FB  OLD 265D5     1 B  users=8006AB8A  
+   old: 0
+   new: 32
+
+NEW 265FE  OLD 265D8     1 B  users=8006AB8A  
+   old: 0
+   new: 32
+
+NEW 265FF  OLD 265D9     1 B  users=80068DA8,8006AB8A  
+   old: 0
+   new: 3
+
+NEW 26610  OLD 265E4     1 B  users=80068DA8  
+   old: 0
+   new: 3
+
+NEW 26612  OLD 265E6     1 B  users=80068DA8  
+   old: 0
+   new: 8
+
+NEW 26616  OLD 265B7     1 B  users=80068DA8  
+   old: 0
+   new: 3
+
+NEW 26617  OLD 265B8     1 B  users=8005A294,80068DA8  
+   old: 0
+   new: 8
+
+NEW 26618  OLD 265B9     1 B  users=80068DA8  
+   old: 0
+   new: 8
+
+NEW 2663C  OLD 265F9     1 B  users=8006AB8A  
+   old: 0
+   new: 5
+
+NEW 2663E  OLD 265FB     1 B  users=8006AB8A  
+   old: 0
+   new: 32
+
+NEW 26641  OLD 2660F     1 B  users=8006AB8A  
+   old: 0
+   new: 24
+
+NEW 26643  OLD 265F4     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 8
+
+NEW 26644  OLD 2660C     1 B  users=8006AB8A  
+   old: 0
+   new: 24
+
+NEW 2667C  OLD 26648     1 B  users=8006AB8A  
+   old: 8
+   new: 16
+
+NEW 2667E  OLD 2664A     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 8
+
+NEW 2667F  OLD 2664B     1 B  users=8006AB8A  
+   old: 0
+   new: 16
+
+NEW 26680  OLD 2664C     1 B  users=8006AB8A  
+   old: 0
+   new: 5
+
+NEW 2668A  OLD 26656     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 8
+
+NEW 2668B  OLD 26657     1 B  users=8006AB8A  
+   old: 0
+   new: 40
+
+NEW 2668C  OLD 26658     1 B  users=8006AB8A  
+   old: 0
+   new: 7
+
+NEW 2668D  OLD 26659     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 8
+
+NEW 2668E  OLD 2665A     1 B  users=8006AB8A  
+   old: 0
+   new: 24
+
+NEW 26692  OLD 2665E     1 B  users=80068DA8  
+   old: 0
+   new: 3
+
+NEW 26694  OLD 26660     1 B  users=80068DA8  
+   old: 0
+   new: 16
+
+NEW 266B6  OLD 2668A     1 B  users=8006AB8A  
+   old: 0
+   new: 3
+
+NEW 266DF  OLD 266BC     1 B  users=8006AB8A  
+   old: 33
+   new: 0
+
+NEW 26703  OLD 266D7     1 B  users=8006AB8A  
+   old: 25
+   new: 0
+
+NEW 26709  OLD 266DD     1 B  users=8006AB8A  
+   old: 4
+   new: 25
+
+NEW 2670A  OLD 266DE     1 B  users=8006AB8A  
+   old: 2
+   new: 25
+
+NEW 26711  OLD 266E5     1 B  users=8006AB8A  
+   old: 0
+   new: 4
+
+NEW 26752  OLD 26726     1 B  users=8006AB8A  
+   old: 1
+   new: 0
+
+NEW 26753  OLD 26727     1 B  users=8006AB8A  
+   old: 12
+   new: 0
+
+NEW 2675E  OLD 2672A     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 8
+
+NEW 2675F  OLD 2672B     1 B  users=8006AB8A  
+   old: 0
+   new: 48
+
+NEW 26763  OLD 2672F     1 B  users=8006AB8A  
+   old: 0
+   new: 5
+
+NEW 26764  OLD 26730     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 8
+
+NEW 26765  OLD 26731     1 B  users=8006AB8A  
+   old: 0
+   new: 32
+
+NEW 26767  OLD 26733     1 B  users=8005D0E6,8006AB8A  
+   old: 0
+   new: 8
+
+NEW 26768  OLD 26734     1 B  users=8006AB8A  
+   old: 0
+   new: 56
+
+NEW 2676A  OLD 26736     2 B  users=8006C586,8006D02C,8006D7A6,8006E064,8006E7CE  
+   old: 7
+   new: 15
+
+NEW 26772  OLD 2673E     2 B  users=8006F3C4,8006F5F2,8006F74E  
+   old: 0
+   new: 1
+
+NEW 26774  OLD 26740     2 B  users=8006F3C4,8006F5F2  
+   old: 0
+   new: 2
+
+NEW 26777  OLD 2674B     1 B  users=8006AB8A  
+   old: 200
+   new: 0
+
+NEW 26779  OLD 2674D     1 B  users=8006AB8A  
+   old: 200
+   new: 0
+
+NEW 2677B  OLD 2674F     1 B  users=8006AB8A  
+   old: 5
+   new: 0
+
+NEW 2677D  OLD 26751     1 B  users=8006AB8A  
+   old: 100
+   new: 0
+
+NEW 2679F  OLD 26773     1 B  users=8006AB8A,80070B88  
+   old: 8
+   new: 1
+
+NEW 267A0  OLD 26774     2 B  users=8006AB8A,80070B88  
+   old: 123
+   new: 35
+
+NEW 267A3  OLD 26777     1 B  users=8006AB8A  
+   old: 0
+   new: 2
+
+NEW 267A4  OLD 26778     1 B  users=8006AB8A  
+   old: 154
+   new: 0
+
+NEW 267AE  OLD 26782     1 B  users=8006AB8A  
+   old: 205
+   new: 102
+
+NEW 267AF  OLD 26783     1 B  users=8006AB8A  
+   old: 12
+   new: 2
+
+NEW 267B0  OLD 26784     1 B  users=8006AB8A  
+   old: 0
+   new: 51
+
+NEW 26811  OLD 267E5     1 B  users=8006AB8A  
+   old: 31
+   new: 10
+
+NEW 26812  OLD 267E6     1 B  users=8006AB8A  
+   old: 64
+   new: 130
+
+NEW 26813  OLD 267E7     1 B  users=8006AB8A  
+   old: 30
+   new: 7
+
+NEW 26817  OLD 26881     1 B  users=8006AB8A  
+   old: 100
+   new: 1
+
+NEW 26818  OLD 26882     1 B  users=8006AB8A  
+   old: 128
+   new: 0
+
+NEW 26819  OLD 26883     1 B  users=8006AB8A  
+   old: 96
+   new: 31
+
+NEW 2681A  OLD 267EE     1 B  users=8006AB8A  
+   old: 3
+   new: 64
+
+NEW 2681B  OLD 267EF     1 B  users=8006AB8A  
+   old: 21
+   new: 30
+
+NEW 2681C  OLD 267F0     1 B  users=8006AB8A  
+   old: 211
+   new: 248
+
+NEW 26821  OLD 267F5     1 B  users=8006AB8A  
+   old: 31
+   new: 23
+
+NEW 26822  OLD 267F6     1 B  users=8006AB8A  
+   old: 196
+   new: 3
+
+NEW 26823  OLD 267F7     1 B  users=8006AB8A  
+   old: 30
+   new: 21
+
+NEW 26832  OLD 26806     1 B  users=8006AB8A  
+   old: 0
+   new: 65
+
+NEW 26833  OLD 26807     1 B  users=8006AB8A  
+   old: 31
+   new: 28
+
+NEW 26834  OLD 26808     1 B  users=8006AB8A  
+   old: 232
+   new: 55
+
+NEW 268A1  OLD 26875     1 B  users=8006AB8A  
+   old: 78
+   new: 101
+
+NEW 268A3  OLD 26877     1 B  users=8006AB8A  
+   old: 125
+   new: 99
+
+NEW 268A5  OLD 26879     1 B  users=8006AB8A  
+   old: 125
+   new: 95
+
+NEW 268A6  OLD 2687A     1 B  users=8006AB8A  
+   old: 0
+   new: 128
+
+NEW 268A7  OLD 2687B     1 B  users=8006AB8A  
+   old: 105
+   new: 85
+
+NEW 268A9  OLD 2687D     1 B  users=8006AB8A  
+   old: 104
+   new: 78
+
+NEW 268AD  OLD 26884     1 B  users=8006AB8A  
+   old: 128
+   new: 125
+
+NEW 268AE  OLD 26885     1 B  users=8006AB8A  
+   old: 92
+   new: 0
+
+NEW 268AF  OLD 26886     1 B  users=8006AB8A  
+   old: 0
+   new: 105
+
+NEW 268B0  OLD 26887     1 B  users=8006AB8A  
+   old: 125
+   new: 0
+
+NEW 268B1  OLD 26888     1 B  users=8006AB8A  
+   old: 0
+   new: 104
+
+NEW 268B2  OLD 26889     1 B  users=8006AB8A  
+   old: 125
+   new: 0
+
+NEW 268B7  OLD 2688B     1 B  users=8006AB8A  
+   old: 106
+   new: 96
+
+NEW 268B8  OLD 2688C     1 B  users=8006AB8A  
+   old: 0
+   new: 128
+
+NEW 268B9  OLD 2688D     1 B  users=8006AB8A  
+   old: 106
+   new: 92
+
+NEW 268BA  OLD 2688E     1 B  users=8006AB8A  
+   old: 128
+   new: 0
+
+NEW 268BB  OLD 2688F     1 B  users=8006AB8A  
+   old: 105
+   new: 125
+
+NEW 268BD  OLD 26891     1 B  users=8006AB8A  
+   old: 105
+   new: 125
+
+NEW 268C5  OLD 26899     1 B  users=8006AB8A  
+   old: 125
+   new: 105
+
+NEW 268C6  OLD 2689A     1 B  users=8006AB8A  
+   old: 0
+   new: 128
+
+NEW 268C7  OLD 2689B     1 B  users=8006AB8A  
+   old: 125
+   new: 103
+
+NEW 268C9  OLD 2689D     1 B  users=8006AB8A  
+   old: 125
+   new: 102
+
+NEW 268E2  OLD 268B6     1 B  users=8006AB8A  
+   old: 255
+   new: 0
+
+NEW 268E3  OLD 268B7     1 B  users=8006AB8A  
+   old: 255
+   new: 125
+
+NEW 268E4  OLD 268B8     1 B  users=8006AB8A  
+   old: 240
+   new: 0
+
+NEW 26909  OLD 268DD     1 B  users=8006AB8A  
+   old: 1
+   new: 7
+
+NEW 2690B  OLD 268DF     1 B  users=8006AB8A  
+   old: 1
+   new: 250
+
+NEW 2690C  OLD 268E0     2 B  users=8006AB8A,80070AF4  
+   old: 6554
+   new: 452
+
+NEW 2690D  OLD 268E1     1 B  users=8006AB8A  
+   old: 25
+   new: 1
+
+NEW 26911  OLD 268E5     1 B  users=8006AB8A  
+   old: 99
+   new: 1
+
+NEW 26912  OLD 268E6     2 B  users=8006AB8A,80070B88  
+   old: 160
+   new: 410
+
+NEW 26913  OLD 268E7     1 B  users=8006AB8A  
+   old: 0
+   new: 1
+
+NEW 26917  OLD 268EB     1 B  users=8006AB8A,80071546  
+   old: 0
+   new: 120
+
+NEW 26919  OLD 268ED     1 B  users=8006AB8A,80071BB0  
+   old: 0
+   new: 99
+
+NEW 2693D  OLD 26905     1 B  users=8006AB8A  
+   old: 51
+   new: 0
+
+NEW 26940  OLD 2698B     1 B  users=8006AB8A,8007334A,8007339C,800733E8,80073448,8007375C,800738  
+   old: 2
+   new: 0
+
+NEW 26942  OLD 2698D     2 B  users=8006AB8A,80073448  
+   old: 4096
+   new: 22
+
+NEW 26943  OLD 2690B     1 B  users=8006AB8A  
+   old: 255
+   new: 0
+
+NEW 26944  OLD 2690C     2 B  users=8006AB8A,80073448  
+   old: 0
+   new: 5
+
+NEW 26946  OLD 26908     1 B  users=8006AB8A,80073448  
+   old: 230
+   new: 220
+
+NEW 26947  OLD 26909     1 B  users=8006AB8A  
+   old: 0
+   new: 78
+
+NEW 26948  OLD 2690A     1 B  users=8006AB8A  
+   old: 255
+   new: 134
+
+NEW 26957  OLD 2690E     1 B  users=8006AB8A,80073448  
+   old: 22
+   new: 3
+
+NEW 26958  OLD 2690F     1 B  users=8006AB8A,80073448  
+   old: 0
+   new: 220
+
+NEW 26959  OLD 26910     1 B  users=8006AB8A  
+   old: 5
+   new: 78
+
+NEW 2695A  OLD 26922     1 B  users=8006AB8A  
+   old: 5
+   new: 134
+
+NEW 2695B  OLD 26923     1 B  users=8006AB8A  
+   old: 3
+   new: 95
+
+NEW 2695C  OLD 26924     1 B  users=8006AB8A  
+   old: 220
+   new: 49
+
+NEW 2695D  OLD 2691F     1 B  users=8006AB8A  
+   old: 44
+   new: 112
+
+NEW 2695E  OLD 26920     1 B  users=8006AB8A  
+   old: 28
+   new: 220
+
+NEW 2695F  OLD 26921     1 B  users=8006AB8A  
+   old: 0
+   new: 128
+
+NEW 26960  OLD 26925     1 B  users=8006AB8A  
+   old: 78
+   new: 49
+
+NEW 26961  OLD 26926     1 B  users=8006AB8A  
+   old: 134
+   new: 137
+
+NEW 26962  OLD 26927     1 B  users=8006AB8A,80073448  
+   old: 95
+   new: 60
+
+NEW 26963  OLD 26928     1 B  users=8006AB8A  
+   old: 49
+   new: 80
+
+NEW 26964  OLD 26929     1 B  users=8006AB8A  
+   old: 112
+   new: 100
+
+NEW 26965  OLD 2692A     1 B  users=8006AB8A,80073448  
+   old: 220
+   new: 255
+
+NEW 26995  OLD 2695B     1 B  users=8006AB8A  
+   old: 95
+   new: 137
+
+NEW 26996  OLD 2695C     2 B  users=8006AB8A,80073448  
+   old: 24454
+   new: 32988
+
+NEW 26997  OLD 2695D     1 B  users=8006AB8A  
+   old: 95
+   new: 128
+
+NEW 26998  OLD 2695E     1 B  users=8006AB8A,80073448  
+   old: 49
+   new: 55
+
+NEW 26999  OLD 2695F     1 B  users=8006AB8A  
+   old: 137
+   new: 0
+
+NEW 2699A  OLD 26960     2 B  users=8006AB8A,80073448  
+   old: 35121
+   new: 62854
+
+NEW 2699B  OLD 26961     1 B  users=8006AB8A  
+   old: 137
+   new: 245
+
+NEW 2699C  OLD 26962     1 B  users=8006AB8A,8007334A  
+   old: 220
+   new: 4
+
+NEW 269A2  OLD 26968     2 B  users=8006AB8A,800733E8  
+   old: 61444
+   new: 27392
+
+NEW 269A3  OLD 26969     1 B  users=8006AB8A  
+   old: 240
+   new: 107
+
+NEW 269A4  OLD 2696A     2 B  users=8006AB8A,800733E8  
+   old: 5126
+   new: 41216
+
+NEW 269A5  OLD 2696B     1 B  users=8006AB8A  
+   old: 20
+   new: 161
+
+NEW 269A6  OLD 2696C    22 B  users=8006AB8A,80073448  KL_inline KL_u16u16 5x1 
+   old: 30726 27392 41216 5 80 160 320 640 1280 65 103
+   new: 5 80 160 320 640 1280 65 103 205 410 820
+
+NEW 269A7  OLD 2696D     1 B  users=8006AB8A  
+   old: 120
+   new: 0
+
+NEW 269A8  OLD 2696E     1 B  users=8006AB8A  
+   old: 0
+   new: 80
+
+NEW 269A9  OLD 2696F     1 B  users=8006AB8A  
+   old: 107
+   new: 0
+
+NEW 269C8  OLD 2698E     1 B  users=8006AB8A  
+   old: 16
+   new: 134
+
+NEW 269C9  OLD 2698F     1 B  users=8006AB8A  
+   old: 0
+   new: 95
+
+NEW 269CA  OLD 26990     1 B  users=8006AB8A  
+   old: 5
+   new: 49
+
+NEW 269D9  OLD 267EB     1 B  users=8006AB8A  
+   old: 27
+   new: 78
+
+NEW 269DA  OLD 267EC     1 B  users=8006AB8A  
+   old: 175
+   new: 134
+
+NEW 269DB  OLD 267ED     1 B  users=8006AB8A  
+   old: 23
+   new: 95
+
+NEW 269DC  OLD 269A2     1 B  users=8006AB8A  
+   old: 5
+   new: 49
+
+NEW 269DD  OLD 269A3     1 B  users=8006AB8A  
+   old: 3
+   new: 112
+
+NEW 269E5  OLD 2699F     1 B  users=8006AB8A,80073AD8  
+   old: 44
+   new: 255
+
+NEW 269E6  OLD 269A0     1 B  users=8006AB8A  
+   old: 24
+   new: 175
+
+NEW 269E7  OLD 269A1     1 B  users=8006AB8A  
+   old: 0
+   new: 94
+
+NEW 269E8  OLD 269AE     1 B  users=8006AB8A  
+   old: 60
+   new: 225
+
+NEW 269E9  OLD 269AF     1 B  users=8006AB8A  
+   old: 80
+   new: 106
+
+NEW 269EA  OLD 269B0     1 B  users=8006AB8A  
+   old: 100
+   new: 50
+
+NEW 269FD  OLD 269C3     1 B  users=8006AB8A  
+   old: 93
+   new: 130
+
+NEW 269FE  OLD 269C4     1 B  users=8006AB8A  
+   old: 134
+   new: 6
+
+NEW 269FF  OLD 269C5     1 B  users=8006AB8A  
+   old: 100
+   new: 143
+
+NEW 26A00  OLD 269C6     1 B  users=8006AB8A  
+   old: 177
+   new: 200
+
+NEW 26A01  OLD 269C7     1 B  users=8006AB8A  
+   old: 109
+   new: 0
+
+NEW 26A02  OLD 269C8     1 B  users=8006AB8A  
+   old: 134
+   new: 180
+
+NEW 26A03  OLD 269C9     1 B  users=8006AB8A  
+   old: 130
+   new: 0
+
+NEW 26A04  OLD 269CA     1 B  users=8006AB8A  
+   old: 6
+   new: 160
+
+NEW 26A05  OLD 269CB     1 B  users=8006AB8A  
+   old: 143
+   new: 0
+
+NEW 26A06  OLD 269CC     1 B  users=8006AB8A  
+   old: 200
+   new: 117
+
+NEW 26A08  OLD 269CE     1 B  users=8006AB8A  
+   old: 180
+   new: 90
+
+NEW 26A0A  OLD 269D0     2 B  users=8006AB8A,80073AD8  
+   old: 160
+   new: 500
+
+NEW 26A0B  OLD 269D1     1 B  users=8006AB8A  
+   old: 0
+   new: 1
+
+NEW 26A18  OLD 269DE     2 B  users=8006AB8A,80073AD8  
+   old: 35121
+   new: 62854
+
+NEW 26A19  OLD 269DF     1 B  users=8006AB8A  
+   old: 137
+   new: 245
+
+NEW 26A1A  OLD 269E0     2 B  users=8006AB8A,80073AD8  
+   old: 35121
+   new: 32988
+
+NEW 26A27  OLD 269ED     1 B  users=8006AB8A  
+   old: 120
+   new: 184
+
+NEW 26A28  OLD 269EE    22 B  users=8006AB8A,80073AD8  KL_inline KL_u16u16 5x1 
+   old: 27392 41216 47224 5 80 160 320 640 1280 65 103
+   new: 5 80 160 320 640 1280 65 103 205 410 820
+
+NEW 26A29  OLD 269EF     1 B  users=8006AB8A  
+   old: 107
+   new: 0
+
+NEW 26A2D  OLD 269F3     1 B  users=8006AB8A  
+   old: 184
+   new: 0
+
+NEW 26A2E  OLD 269F4     1 B  users=8006AB8A  
+   old: 5
+   new: 64
+
+NEW 26A2F  OLD 269F5     1 B  users=8006AB8A  
+   old: 0
+   new: 1
+
+NEW 26A30  OLD 269F6     1 B  users=8006AB8A  
+   old: 80
+   new: 128
+
+NEW 26A31  OLD 269F7     1 B  users=8006AB8A  
+   old: 0
+   new: 2
+
+NEW 26A32  OLD 269F8     1 B  users=8006AB8A  
+   old: 160
+   new: 0
+
+NEW 26A36  OLD 269FC     1 B  users=8006AB8A  
+   old: 128
+   new: 103
+
+NEW 26A37  OLD 269FD     1 B  users=8006AB8A  
+   old: 2
+   new: 0
+
+NEW 26A38  OLD 269FE     1 B  users=8006AB8A  
+   old: 0
+   new: 205
+
+NEW 26A39  OLD 269FF     1 B  users=8006AB8A  
+   old: 5
+   new: 0
+
+NEW 26A3A  OLD 26A00     1 B  users=8006AB8A  
+   old: 65
+   new: 154
+
+NEW 26A3B  OLD 26A01     1 B  users=8006AB8A  
+   old: 0
+   new: 1
+
+NEW 26A3C  OLD 26A02     1 B  users=8006AB8A  
+   old: 103
+   new: 52
+
+NEW 26A3D  OLD 26A03     1 B  users=8006AB8A  
+   old: 0
+   new: 3
+
+NEW 26A3E  OLD 26A04     2 B  users=8006AB8A,80073AD8  
+   old: 205
+   new: 10
+
+NEW 26A40  OLD 26A06     2 B  users=8006AB8A,80073AD8  
+   old: 410
+   new: 655
+
+NEW 26A41  OLD 26A07     1 B  users=8006AB8A  
+   old: 1
+   new: 2
+
+NEW 26A4A  OLD 26A10     2 B  users=8006AB8A,80074B1A  
+   old: 150
+   new: 1707
+
+NEW 26A4B  OLD 26A11     1 B  users=8006AB8A  
+   old: 0
+   new: 6
+
+NEW 26A4D  OLD 26A13     1 B  users=8006AB8A  
+   old: 25
+   new: 0
+
+NEW 26A4E  OLD 26A14     2 B  users=8006AB8A,80074B1A  
+   old: 17219
+   new: 65535
+
+NEW 26A4F  OLD 26A15     1 B  users=8006AB8A  
+   old: 67
+   new: 255
+
+NEW 26A56  OLD 26A1C     2 B  users=8006AB8A,80074B1A  
+   old: 240
+   new: 800
+
+NEW 26A57  OLD 26A1D     1 B  users=8006AB8A  
+   old: 0
+   new: 3
+
+NEW 26A75  OLD 26A3B     1 B  users=8006AB8A,80074FCE  
+   old: 75
+   new: 67
+
+NEW 26A77  OLD 26A3D     1 B  users=8006AB8A  
+   old: 80
+   new: 128
+
+NEW 26A78  OLD 26A3E     2 B  users=8006AB8A,80074B1A  
+   old: 20560
+   new: 32988
+
+NEW 26A79  OLD 26A3F     1 B  users=8006AB8A  
+   old: 80
+   new: 128
+
+NEW 26A7E  OLD 26A44     2 B  users=8006AB8A,80074B1A  
+   old: 32988
+   new: 47921
+
+NEW 26A7F  OLD 26A45     1 B  users=8006AB8A  
+   old: 128
+   new: 187
+
+NEW 26A81  OLD 26A47     1 B  users=8006AB8A  
+   old: 128
+   new: 187
+
+NEW 26A82  OLD 26A48     1 B  users=8006AB8A,80074FCE  
+   old: 49
+   new: 51
+
+NEW 26A83  OLD 26A49     1 B  users=8006AB8A,80074B1A  
+   old: 187
+   new: 5
+
+NEW 277A6  OLD 27772     1 B  users=8007F06A,8007F796  
+   old: 1
+   new: 2
+
+NEW 277A9  OLD 27775     1 B  users=8007F06A  
+   old: 2
+   new: 1
+
+NEW 277AB  OLD 27777    50 B  users=8007F796  KF_inline KF_u8u8u8 6x6 
+   old: 6 6 50 70 90 113 130 145 77 102 128 154 174 192 50 50 61 100 143 200 80 100 133 133 200 200 91 111 182 200 220 250 160 182 230 220 200 190 182 200 167 160 100 133 182 160 154 125 100 111
+   new: 6 6 50 70 90 113 130 145 77 102 128 154 174 192 50 80 110 140 170 200 100 130 160 190 220 250 130 160 190 220 250 250 160 190 220 250 250 250 182 212 242 250 250 250 200 230 250 250 250 250
+
+NEW 27B18  OLD 27AE4     1 B  users=80083D5C,800842FA,800848F6,80084A10  
+   old: 0
+   new: 65
+
+NEW 27B65  OLD 27B31     1 B  users=80083D5C,800848F6,80084A10  
+   old: 0
+   new: 100
+
+NEW 286E1  OLD 286AD    63 B  users=8008714A  map map_dist_u8 9x7 
+   old: 112 112 112 112 112 112 112 96 96 96 96 96 96 96 88 88 88 88 88 88 88 72 72 72 72 72 72 72 72 72 72 76 74 65 65 57 58 58 60 57 57 57 39 39 39 43 41 38 32 31 31 30 28 32 32 32 31 30 29 28 32 32 32
+   new: 112 112 112 112 112 112 112 96 96 96 96 96 96 96 88 88 88 88 88 88 88 72 72 72 72 72 72 72 72 72 72 76 74 65 65 57 58 58 60 57 57 57 39 39 39 43 41 38 32 31 31 30 28 32 32 32 31 30 29 28 32 32 3
+
+NEW 28A2E  OLD 289FA     2 B  users=80088A16  
+   old: 20480
+   new: 19200
+
+NEW 28A36  OLD 28A02     2 B  users=80088A16,8008906A,800890A0  
+   old: 5120
+   new: 4864
+
+NEW 28B46  OLD 28B12     2 B  users=80089030,8008904C,80089088,800890A0,80089256,80089418  
+   old: 19200
+   new: 19201
+
+NEW 28B48  OLD 28B14     2 B  users=80089030,8008906A,80089088,800890A0,80089256,80089488,80089C  
+   old: 5120
+   new: 4864
+
+NEW 28F46  OLD 28F12     2 B  users=800630AC,8008C60E  
+   old: 10240
+   new: 10650
+
+NEW 28F48  OLD 28F14   134 B  users=8008C5B0,8008C60E  KL_inline KL_u16u16 33x1 
+
+NEW 29B3A  OLD 29B06    18 B  users=80094EE2  KL_inline KL_u16u16 4x1 
+   old: 4 1024 3584 6144 8704 32768 32768 32768 32768
+   new: 4 1024 3584 43776 44032 32768 32768 32768 39322
+
+NEW 29C46  OLD 29C12   192 B  users=80094EE2  map map_dist_u8 12x16 Lambda
+
+NEW 29D32  OLD 29CFE     2 B  users=80094EE2  
+   old: 50176
+   new: 44032
+
+NEW 29D34  OLD 29D00     2 B  users=80094E7A  
+   old: 0
+   new: 150
+
+NEW 2A5EA  OLD 2A5B6     2 B  users=8009886E  
+   old: 59
+   new: 200
+
+NEW 2A5F9  OLD 2A5C5     1 B  users=8009886E  
+   old: 18
+   new: 34
+
+NEW 2A60F  OLD 2A5DB     1 B  users=8009886E  
+   old: 17
+   new: 28
+
+NEW 2B1A8  OLD 2B174   176 B  users=8009C6A2  map map_dist_s8 16x11 Spark Advance
+
+NEW 2C9F2  OLD 2C9BE   784 B  users=8009F1A6  KF_inline KF_u8u8u8 26x28 Drag Torque
+
+NEW 2CC30  OLD 2CBFC    20 B  users=8009E96A  curve curve_dist_u16 10x1 
+   old: 9732 6554 5898 5243 4588 4588 4260 3277 2621 1638
+   new: 9732 6554 5898 5243 5243 5243 5243 4915 4260 3277
+
+NEW 2D095  OLD 2D061     1 B  users=8009FAF0  
+   old: 120
+   new: 255
+
+NEW 2D096  OLD 2D062     1 B  users=8009FAF0  
+   old: 120
+   new: 255
+
+NEW 2D097  OLD 2D063     1 B  users=8009FAF0  
+   old: 128
+   new: 255
+
+NEW 2D098  OLD 2D064     1 B  users=8009FAF0  
+   old: 128
+   new: 255
+
+NEW 2D1E8  OLD 2D1B4     2 B  users=800A03D2  
+   old: 200
+   new: 800
+
+NEW 2D20C  OLD 2D1D8     1 B  users=800A03D2  
+   old: 255
+   new: 116
+
+NEW 2D270  OLD 2D23C     2 B  users=800A03AC  
+   old: 0 100
+   new: 112 98
+
+NEW 2D85C  OLD 2D828     1 B  users=80058C94,80060BAE,800687F4,800797EE,8008662C,800A4502,800A4D  
+   old: 0
+   new: 1
+
+NEW 2E130  OLD 2E0FC     8 B  users=800A7830  curve curve_dist_s8 8x1 
+   old: 8 8 8 4 4 0 0 0
+   new: 8 8 8 4 2 0 0 0
+
+NEW 2E180  OLD 2E14C   240 B  users=800A72C8  map map_dist_s8 16x15 Minimum Angle
+
+NEW 3FE74  OLD 3FE74     4 B  users=800BBFCA,800C0074,800C0D88  
+   old: EE84589F
+   new: E69DEE4F
+
+NEW 3FE78  OLD 3FE78     4 B  users=800C0074,800C0D88  
+   old: A0EE5E2A
+   new: DB2FB1EA

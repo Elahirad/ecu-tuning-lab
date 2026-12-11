@@ -1,0 +1,5 @@
+* -text
+*.bin binary
+*.kp binary
+*.pkl binary
+*.pdf binary

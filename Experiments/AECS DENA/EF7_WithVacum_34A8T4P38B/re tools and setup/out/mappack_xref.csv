@@ -1,0 +1,74 @@
+label,start,end,cols,rows,code_refs,pointer_refs,status
+AFR @ normal driving,0x3e97a,0x3ea7e,10,13,,,NONE
+AFR @ Open Loop,0x3ee0e,0x3ef12,10,13,,,NONE
+AFR @ PE,0x3ebc8,0x3ee0a,17,17,,,NONE
+This calibration indicates the percent offset to the power enrichment throttle position th,0x20a66,0x20a88,17,1,0xb487c,,code
+Desired Torque vs. Pedal 2 (Normal),0x30344,0x3060e,21,17,0xf3d12,,code
+Base Boost Limiter 1,0x30870,0x30892,17,1,0xf4690,,code
+Desired Torque vs. Pedal 3 (Snow),0x30b88,0x30e52,21,17,0xf3d04 0xf3d52,,code
+Desired Torque vs. Pedal 4 (Sport),0x30e62,0x3112c,21,17,0xf442e,,code
+Desired Torque vs. Pedal 1 (Neutral),0x27498,0x27762,21,17,0xf3d60 0xfe388,,code
+Volumetric Efficiency 1,0x288a4,0x28a84,20,12,0xa1076,,code
+Volumetric Efficiency 2,0x28c4a,0x28ed0,19,17,0xa0d6a,,code
+Volumetric Efficiency 3,0x28ef8,0x2917e,19,17,0xa0c64,,code
+Pressure Ratios(BaroMAP),0x295a6,0x296f6,12,14,0x94e70,,code
+Wastegate Duty Cycle 1,0x29ddc,0x2a0d4,20,19,0x94ac6,,code
+Wastegate Duty Cycle 2,0x2c324,0x2c61c,20,19,,0x10626c,pointer table
+Wastegate Duty Cycle 3,0x2c620,0x2c918,20,19,,0x106270,pointer table
+Wastegate Duty Cycle 4,0x2c91c,0x2cc14,20,19,,0x106274,pointer table
+Wastegate Duty Cycle 5,0x2cc18,0x2cf10,20,19,,0x106278,pointer table
+Wastegate Duty Cycle 6,0x2cf14,0x2d20c,20,19,,0x10627c,pointer table
+Spark Advance (Minimum),0x359b5,0x35b31,20,19,0x14ee50,,code
+Spark Advance (Minimum),0x3c3eb,0x3c567,20,19,0xb55d8 0xf013c 0xf0448,,code
+Spark Advance (Optimum),0x3c67e,0x3c7fa,20,19,0xb558c 0xf0380,,code
+Spark Advance (Minimum),0x3d746,0x3d8c2,20,19,0xf015c 0xf045a,,code
+Idle 1,0x390d2,0x391c0,17,7,0xd4ad2,,code
+Idle 2,0x391c4,0x392b2,17,7,0xd4aee,,code
+Idle 3,0x392b6,0x393a4,17,7,0xd4ac4,,code
+Injection correction 2,0x3b75f,0x3b8f7,24,17,0xb54e2 0xb5dac,,code
+Injection correction 3,0x3b95b,0x3ba9e,19,17,0xb4ea2 0xb5472,,code
+This table determines the power enrichment throttle position threshold.  If throttle posit,0x20a92,0x20ab4,17,1,0xb5b7c,,code
+AFR @ Open Loop,0x3bf5f,0x3c08b,15,20,0xb5750,,code
+Unknown,0x20a3c,0x20a60,9,2,0xb7aa4,,code
+Cutoff 1,0x22e98,0x22e9c,2,1,0xb3282 0xb3290,,code
+Cutoff 2,0x22ea4,0x22ea8,2,1,0xb2cd8 0xb2cc8,,code
+Cutoff 3,0x36f14,0x36f18,2,1,0xf9c38 0xf9d4c 0xf9c34 0xf9fde 0xfa010,,code
+Cutoff 5,0x371ec,0x371ee,1,1,0xf9cc0 0xf9cf8 0xf9d00 0xf9d22,,code
+Cutoff 4,0x36f1e,0x36f20,1,1,0xf9fb6,,code
+Fan Temp,0x2493e,0x24998,5,9,0x8cc96 0x1532e4 0x15398c,,code
+Boost Limiter,0x251da,0x25200,19,1,0x4fb2a 0xf6836,,code
+Base Boost Limiter 2,0x30894,0x308b6,17,1,0xf4682,,code
+Boost 1 (Wastegate),0x3608e,0x361ba,10,15,0x14ef66,,code
+Boost Limiter (Linear),0x36286,0x36486,16,16,0x14e378,,code
+Speed Limiter 1,0x2c0dc,0x2c0ee,9,1,0x104e56,,code
+Speed Limiter 2,0x2c1fe,0x2c210,9,1,0x1051e6,,code
+Dwell Time,0x3d8ea,0x3db92,20,17,0xeec9c 0xeed80,,code
+Injection Correction 1,0x2a47e,0x2a79c,21,19,0x865b4,,code
+Full Load 1,0x24651,0x2467e,5,9,0xb4526,,code
+Full Load 2,0x24681,0x246ae,5,9,,,NONE
+Boost 2 (Wastegate),0x361ce,0x36282,6,15,0x14ecb0,,code
+Time when the Neutral max engine speed begins to ramp down to the long term limit. After t,0x36f18,0x36f1a,1,1,0xf9fa6,,code
+"Minimum time to use desired torque filtering after ES governor is enabled., Units: seconds",0x36f1a,0x36f1c,1,1,0xfa1a0,,code
+Absolute value of engine speed governor RPM error below which desired torque filter is dis,0x36f1c,0x36f1e,1,1,0xfa1b8,,code
+RPM offset used by the Engine Speed Governor in neutral. Subtracted from normal(hi) and lo,0x36f20,0x36f22,1,1,0xf9fba 0xfa014,,code
+Value subtracted from maximum engine speed each 125ms loop while ramping to long term Neut,0x36f22,0x36f24,1,1,0xf9da0 0xf9f60 0xf9fe8 0xf9fee 0xf9ffc,,code
+"Vehicle speed above which the Engine Speed Governor maximum RPM uses the 'in gear' value, ",0x36f24,0x36f26,1,1,0xf9f24,,code
+The percent of reference torque needed to maintain the maximum engine speed calibration a ,0x36f26,0x36f3c,11,1,0xfa236 0xf9f24,,code
+"Maximum value for engine speed governor., Units: Newton-meter",0x36f3e,0x36f40,1,1,0xfa35c,,code
+"Minimum value for engine speed governor., Units: Newton-meter",0x36f3c,0x36f3e,1,1,0xfa34e,,code
+Engine Speed Governor gain multiplier. Used to apply a scaler conversion to the current in,0x36f40,0x36f42,1,1,0xfa268,,code
+Engine Speed Governor minimum gain multiplier. Used to limit how small the integral / prop,0x36f42,0x36f44,1,1,0xfa276,,code
+Engine Speed Governor integral gain.Engineering Range: 0 to 7.99987793 Resolution: 0.00012,0x36f44,0x36f46,1,1,0xfa284,,code
+Engine Speed Governor proportional gain.Engineering Range: 0 to 7.99987793 Resolution: 0.0,0x36f46,0x36f48,1,1,0xfa2a2,,code
+"Engine speed derivative magnitude below which the governor derivative term = 0 ., Units: r",0x36f48,0x36f4a,1,1,0xfa37a,,code
+Engine speed governor derivative gain when RPM derivative is outside of deadband. Units ar,0x36f4a,0x36f4c,1,1,0xfa38c,,code
+Linear Pedal,0x6b17e,0x6b27e,16,8,0xbd6a2,,code
+Pedal 1,0x3b600,0x3b6aa,17,5,0xb529c,,code
+Pedal 2,0x3b6ae,0x3b758,17,5,0xb528e,,code
+O2 Limiter,0x6ba9e,0x6bb8e,12,10,0xbea94,,code
+Requested Torque,0x67b84,0x67cb6,9,17,0xa2b36,,code
+Spark Advance @ Crank,0x3c56a,0x3c5f1,9,15,0xefdfa,,code
+Spark Advance @ Crank,0x3c5f4,0x3c67b,9,15,0xefdfe,,code
+axis,0x307ac,0x3085c,22,4,0xf4582,,code
+Dwell compenstation for coolant,0x3d148,0x3d38a,17,17,0xeec38 0xeed6c,,code
+DTC Code,0x6500c,0x65c90,3,534,0x87914 0x87a58 0x87ae6 0x87e4e 0x87f78 0x8805c 0x88488 0x884ec 0x886ce 0x88dc0 0x89756 0x8a482 0x8adb4 0x8ade4 0x8ae04 0x8b0be 0xd67c0 0xd68ac 0xd69cc 0xd6aec 0xd6c16 0xd6dc8 0xe2616 0x13ee1e 0x14085e 0x140b8a 0x140bc6,,code

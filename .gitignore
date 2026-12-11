@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# large analysis state, rebuilt in seconds by run_all.py and run_ext.py
+state.pkl
+state_ext.pkl
+# edited dumps saved from the editor
+*_edited.bin

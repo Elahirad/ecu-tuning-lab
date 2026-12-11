@@ -1,0 +1,48 @@
+group,header,data,type,cols,rows,x_axis,y_axis,scaling,role,status
+spark,3C3E8,3C3EB,s8,20,19,load 3CF56,rpm 3CF80,raw*0.5+10 deg (inferred),Base spark A (good fuel / no knock learn),used
+spark,3D743,3D746,s8,20,19,load 3CF56,rpm 3CF80,raw*0.5+10 deg (inferred),Base spark B (knock-learned; blended by 40004528),used
+spark,3C67B,3C67E,s8,20,19,load 3CF56,rpm 3CF80,raw*0.5+10 deg (inferred),Optimum (MBT) spark reference for torque model,used
+spark,3CA40,3CA43,s8,20,15,load 3CF56,coolant 3CF36,raw*0.5 deg (inferred),Coolant spark correction,used
+spark,3C8D9,3C8DC,s8,20,11,load 3CF56,charge temp 3CF12,raw*0.5 deg (inferred),Charge temperature spark correction,used
+spark,3C7FA,3C7FD,s8,20,11,load 3CF56,charge temp 3CF12,raw*0.5 deg (inferred),Charge temperature correction (idle flag),used
+spark,3CBF0,3CBF3,s8,20,19,load 3CF56,rpm 3CF80,raw*0.5 deg (inferred),Spark add in power-enrichment mode,all zero
+spark,3C567,3C56A,s8,9,15,,,raw*0.5 (inferred; offset unverified),Cranking spark 1,used
+spark,3C5F1,3C5F4,s8,9,15,,,raw*0.5 (inferred; offset unverified),Cranking spark 2,used
+spark,3E562,3E565,u8,11,6,retard 3DC22,rpm 3CEF4,raw/128 (inferred),Spark efficiency vs retard,used
+spark,3D8E6,3D8EA,u16,20,17,rpm F10DC,battery-type F0F0E,unverified,Dwell,used
+fuel,3BF5C,3BF5F,u8,15,20,rpm 3C08C,load 3C0AC,raw/128 lambda,High-load / component-protection lambda,used
+fuel,3BDE0,3BDE3,u8,15,20,rpm 3BF10,load 3BF30,raw/128 weight,Weight of retard-based enrichment,used
+fuel,3BD6E,3BD72,s16,8,5,efficiency loss 3BDC2,rpm 3BDD4,raw/32768 lambda,Lambda change vs spark retard,used
+fuel,3B75C,3B75F,u8,24,17,MAP F133C,rpm F10D0,raw/8 AFR,Base open-loop AFR,flat 14.625
+fuel,20B48,20B4B,u8,17,17,coolant 20712,20B24,raw/8 AFR,Start / after-start AFR,flat 14.5
+fuel,246B9,246BC,u8,9,9,throttle F116C,rpm 2463A,raw/8 AFR,Power enrichment AFR,flat 14.625
+fuel,2464E,24651,u8,5,9,coolant 24724,rpm 2463A,raw,Power enrichment throttle threshold,flat 240 (never reached)
+fuel,3B5FC,3B600,u16,17,5,coolant 20712,rpm F1076,raw/2048 AFR,Cranking/warm-up AFR,used
+fuel,3B6AA,3B6AE,u16,17,5,coolant 20712,rpm F1076,raw/2048 AFR,Cranking/warm-up AFR (alternate),used
+fuel,20CDC,20CE0,u16,5,6,coolant 20CC2,rpm 20CCE,raw/2048 AFR,Richest AFR allowed,flat 10.2
+fuel,20C86,20C8A,u16,5,5,load 20C6E,rpm 20C7A,raw/2048 AFR,Alternate AFR cap (flag 40003D61==1),used
+fuel,28EF4,28EF8,u16,19,17,rpm F10D6,load 28ED0,raw/32768 (inferred),VE-type map in the air model,used
+fuel,28C46,28C4A,u16,19,17,rpm F10D6,pressure 28C22,raw/32768 (inferred),Air model correction,used
+fuel,23824,23828,u16,25,15,load 2320C,rpm 231EC,unverified,Injection phasing,used
+fuel,23B16,23B1A,u16,25,15,load 2320C,rpm 231EC,unverified,Injection phasing (flag 40004EAE),used
+fuel,2400C,24010,u16,11,17,pressure diff 23FF4,battery F0F08,unverified,Injector dead time,used
+turbo,3608A,3608E,u16,10,15,charge temp 35694 (raw/128 C),rpm 35674,raw/128 kPa (before pressure offset),Maximum boost target,used
+turbo,361CA,361CE,u16,6,15,baro 35BCE,rpm 35674,raw/8192 pressure ratio,Maximum compressor pressure ratio,used
+turbo,355B0,355B3,u8,6,17,baro 14E11A,rpm 3554A,raw/2 kPa,Altitude boost reduction,used
+turbo,36282,36286,u16,16,16,demand 35B52,pressure difference 35B74,raw/4096 duty,Wastegate base duty,used
+turbo,36486,3648A,u16,6,15,baro 35BB6,rpm 35B96,unverified,Minimum (wastegate open) boost estimate,used
+turbo,359B2,359B5,s8,20,19,load 3CF56,rpm 3CF80,raw*0.5+10 deg (inferred),Spark threshold that triggers boost reduction,used
+turbo,357A0,357A4,s16,11,11,boost error 35788,error rate 35770,raw,Wastegate feedback correction,all zero
+turbo,35FF0,35FF4,s16,5,15,temperature 35BDC,rpm 35674,raw,Pressure ratio temperature correction,all zero
+driveability,30340,30344,u16,21,17,pedal 30308,rpm 250A4,raw/32768 of max torque,"Driver demand, normal",used; differs auto/manual
+driveability,30B84,30B88,u16,21,17,pedal 30308,rpm 250A4,raw/32768 of max torque,"Driver demand, flag 4000485E (sport?)",used; differs auto/manual
+driveability,308B6,308BA,u16,21,17,pedal 30308,rpm 250A4,raw/32768 of max torque,"Driver demand, special mode 40004C98=11",used; differs auto/manual
+driveability,32FBA,32FBE,u16,5,11,rpm 3309E,pedal 330AA,raw/65536 per step,Torque rise filter (active if byte 32FB8=1),used; differs auto/manual
+driveability,3302C,33030,u16,5,11,rpm 3309E,pedal 330AA,raw/65536 per step,Torque rise filter when flag 4000421A set (active if 32FB8=1),used; differs auto/manual
+driveability,378F6,378FA,u16,11,8,rpm 37F94,gear,raw/65536 per step,Torque decay filter after pedal lift,used; differs auto/manual
+driveability,37B6A,37B6E,u16,11,11,rpm 37F94,gear,raw,Torque decay decrement after lift,used; differs auto/manual
+driveability,37E9E,37EA2,u16,11,11,rpm 37F94,gear,steps,Torque hold time after lift,used; differs auto/manual
+driveability,376CC,376CC,s16,11,10,rpm 37F94,"gear (row 0=1st, 8=neutral)",raw/16 Nm (unverified),Max torque kept after pedal lift,used; differs auto/manual
+driveability,330C2,330C2,u16,11,1,gear,,raw/32768,Gear multiplier for torque rise filter,used; differs auto/manual
+driveability,32BA6,32BA6,u16,5,11,pedal 31136,gear,raw/65536 per step,"Torque rise filter, used if byte 32FB8=0 (auto)",used in auto only
+driveability,37E9D,37E9D,u8,1,1,,,0/1,1 = clutch pressed skips lift decay (instant torque drop),used; differs auto/manual

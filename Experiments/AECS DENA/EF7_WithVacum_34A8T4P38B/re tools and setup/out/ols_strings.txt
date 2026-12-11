@@ -1,0 +1,337 @@
+===== ../..\AECS_DENA_EF7_TC_withVacum20220074_MaplistFa2l_Ver1.0.ols_\AECS_DENA_EF7_TC_withVacum(20220074)_MaplistFa2l_Ver1.0.ols 1738275
+0 WinOLS File
+62 AECS_DENA_EF7_TC_withVacum(20220074)_MaplistFa2l_Ver1.0.ols
+A2 OLS 5.0 (Windows)
+BC 0 (AECS_DENA_EF7_TC_withVacum(20220074))
+F5 180000
+23B Passenger car
+24D Engine
+28C satia mobile
+29D satia mobile
+2CF Binary data
+3BA AECS_DENA_EF7_TC_withVacum(20220074)
+40A Hexdump
+5BF Injection Correction constant
+692 Relative Cylinder charge
+6FE RPM
+7A3 Idle Control
+95D Idle Control
+B17 Idle Control
+CD1 Throttle calibration over normalized pedal conversion
+EB4 Warm UP
+1069 CutOff
+121D CutOFF
+13D1 EGT
+1582 Engine Volumetric eff
+1745 Engine Volumetric eff
+1908 Engine Volumetric eff
+1ACB Engine Volumetric eff
+1C8E Engine Volumetric eff
+1E51 Torque Desire
+200C Boost Limitter
+21C8 Torque desire
+2383 Torque Desire
+253E Mass Air  Flow
+26FA Boost Linear
+28B4 Boost Pressure Map
+2A74 CutOff
+2C28 CutOFF
+2DDC Throttle Map table
+2F9C Throttle Map table
+315C Spark advance
+3317 Spark Advance
+34D2 Minimum Ignition angle
+3696 Minimum Ignition angle
+385A Ijnection Constant
+3A1A Ijnection Correction
+3BDC Spark advance
+3D97 Coil Charge
+3E58 Normalized engine speed
+3E74 RPM
+3EBF Battery Voltage
+3F76 Lambda
+412A Lambda Control
+42E6 Lambda Control
+44A2 Ignition Angle Coefficient
+466A Boost Limiter
+4825 Fan Temp
+49E9 Hexdump
+4A12 My maps
+4A3B Air Flow
+4A65 Controllers
+4A92 Engine Volume
+4AC1 Injection
+4AEC Lambda
+4B14 Spark Characteristics
+4B4B Throttle Control
+4B7D Torbo
+4BA4 Torque
+4BC4 *#
+4BCC Potential maps
+4D03 $1
+4D0F $1
+E98DF pe
+===== ../..\AECS_EF7Turbo_fromA2l_RemapguideVer2.0_ols-2.2\AECS_EF7Turbo_fromA2l_RemapguideVer2.0_ols.ols 1738292
+0 WinOLS File
+62 AECS_EF7Turbo_fromA2l_RemapguideVer2.0_ols.ols
+95 OLS 5.0 (Windows)
+AF 0 (AECS_EF7-Turbo)
+D2 180000
+208 Passenger car
+21A Engine
+259 ECUMOEIN
+266 ECUMOEIN
+294 Binary data
+37F AECS_EF7-Turbo
+3B9 Hexdump
+56E Exhaust gas temprature
+5F6 Output flow temmprature modulation table
+661 Output flow temp modulation table
+779 Exhaust gas temprature
+801 Output flow temp modulation table
+95D Engine Volumetric Efficiency
+A7E Filtered engine speed
+A98 RPM
+B3D Injection Correction constant
+C10 Relative cylinder charge
+C76 Filterd engine speed
+C8F RPM
+D34 Engine Volumetric Efficiency
+E55 Filtered engine speed
+E6F RPM
+F14 Engine Volumetric Efficiency
+1035 Filtered engine speed
+104F RPM
+10F4 Engine Volumetric Efficiency
+1215 Filtered engine speed
+122F RPM
+12D4 Engine Volumetric Efficiency
+13F5 Filtered engine speed
+140F RPM
+14B4 Engine Volumetric Efficiency
+15D5 Filtered engine speed
+15EF RPM
+1694 Torque Desire
+1757 Normalized Pedal Position
+17BE Filtered Engine Speed
+17D8 RPM
+187D Torque Desire
+1940 Normalized Pedal Position
+19A7 Filtered Engine Speed
+19C1 RPM
+1A66 Air mass flow over the trottle valve
+1B40 Normalized pedal position
+1BA7 Filtered engine speed
+1BC1 RPM
+1C66 Throttle calibration over normalized pedal conversion
+1D57 Pedal
+1E4D Spark Advance (Optimum value)
+1F6F Filtered Engine Speed
+202C Spark Advance (Optimum values)
+21F8 Spark Advance (Minimum threshold)
+23C7 Torque Desire
+248A Normalized Pedal Position
+24F1 Filtered Engine Speed
+250B RPM
+25B0 Speed Limit
+2769 Spark Advance (Minimum Angle for boost control)
+2946 Spark Advance (Cranking)
+2B0C Spark Advance (Cranking)
+2CD2 Dwell angle for Coils charging period
+2D6F ms
+2DAE Filtered Engine Speed
+2DC8 RPM
+2E13 Battery voltage
+2ECA Boost Limiter due to engine speed
+3099 Base Boost limiter
+3259 Boost Linear
+3413 Air fuel ratio at normal driving
+35E1 Air fuel ration at power enrichment fueling
+37BA Air fuel ratio at openloop condition
+398C Fan Temp
+3B42 Idle Control
+3CFC Idle Control
+3EB6 Idle Control
+4070 WOTdetection to Power enrichment stage
+4108 Threshold for wot detection transition to power enrichment stage
+4291 Hexdump
+42BA My maps
+42E3 AirFlow
+430C Controlers
+4338 Ignition
+4362 Lambda
+438A Torque
+43B2 Turbo
+43D1 *#
+43D9 Potential maps
+4510 $1
+451C $1
+E8198 pe
+===== ../..\AECS_EF7Turbo_fromA2l_Remapguide_ols\AECS_EF7Turbo_fromA2l_Remapguide_ols.ols 1738292
+0 WinOLS File
+62 AECS_EF7Turbo_fromA2l_Remapguide_ols.ols
+8F OLS 5.0 (Windows)
+A9 0 (AECS_EF7-Turbo)
+CC 180000
+202 Passenger car
+214 Engine
+253 ECUMOEIN
+260 ECUMOEIN
+28E Binary data
+379 AECS_EF7-Turbo
+3B3 Hexdump
+568 Exhaust gas temprature
+72C Exhaust gas temprature
+8F0 Engine Volumetric Efficiency
+A11 Filtered engine speed
+A2B RPM
+AD0 Injection Correction constant
+BF2 Filterd engine speed
+C0B RPM
+CB0 Engine Volumetric Efficiency
+DD1 Filtered engine speed
+DEB RPM
+E90 Engine Volumetric Efficiency
+FB1 Filtered engine speed
+FCB RPM
+1070 Engine Volumetric Efficiency
+1191 Filtered engine speed
+11AB RPM
+1250 Engine Volumetric Efficiency
+1371 Filtered engine speed
+138B RPM
+1430 Engine Volumetric Efficiency
+1551 Filtered engine speed
+156B RPM
+1610 Torque Desire
+16D3 Normalized Pedal Position
+173A Filtered Engine Speed
+1754 RPM
+17F9 Torque Desire
+18BC Normalized Pedal Position
+1923 Filtered Engine Speed
+193D RPM
+19E2 Air mass flow over the trottle valve
+1ABC Normalized pedal position
+1B23 Filtered engine speed
+1B3D RPM
+1BE2 Throttle calibration over normalized pedal conversion
+1CD3 Pedal
+1DC9 Spark Advance (Optimum value)
+1EEB Filtered Engine Speed
+1FA8 Spark Advance (Optimum values)
+2174 Spark Advance (Minimum threshold)
+2343 Torque Desire
+2406 Normalized Pedal Position
+246D Filtered Engine Speed
+2487 RPM
+252C Speed Limit
+26E5 Spark Advance (Minimum Angle for boost control)
+28C2 Spark Advance (Cranking)
+2A88 Spark Advance (Cranking)
+2C4E Dwell angle for Coils charging period
+2CEB ms
+2D2A Filtered Engine Speed
+2D44 RPM
+2D8F Battery voltage
+2E46 Boost Limiter due to engine speed
+3015 Base Boost limiter
+31D5 Boost Linear
+338F Air fuel ratio at normal driving
+355D Air fuel ration at power enrichment fueling
+3736 Air fuel ratio at openloop condition
+3908 Fan Temp
+3ABE Idle Control
+3C78 Idle Control
+3E32 Idle Control
+3FEC WOTdetection to Power enrichment stage
+4084 Threshold for wot detection transition to power enrichment stage
+420D Hexdump
+4236 My maps
+425F AirFlow
+4288 Controlers
+42B4 Ignition
+42DE Lambda
+4306 Torque
+432E Turbo
+434D *#
+4355 Potential maps
+448C $1
+4498 $1
+E8198 pe
+===== ../..\AECS_PARS_XUPPlus20220053_FA2l_RemapGuide_Ver2.0.ols_\AECS_PARS_XUPPlus(20220053)_FA2l_RemapGuide_Ver2.0.ols 1724467
+0 WinOLS File
+62 AECS_PARS_XUPPlus(20220053)_FA2l_RemapGuide_Ver2.0.ols
+9D OLS 5.0 (Windows)
+B7 0 (AECS_PARS_XUPPlus(20220053))
+E7 180000
+224 Passenger car
+236 Engine
+275 satia mobile
+286 satia mobile
+2B8 Binary data
+3A3 AECS_PARS_XUPPlus(20220053)
+3EA Hexdump
+59F Spark advance
+75A Sparkadvance Cranking
+91D Sparkadvance Cranking after Cranking
+AEF Spark Advance
+CAA Spark Advance
+E65 Dwell Time
+F25 Filtered Engine Speed
+F3F RPM
+F8A Battery Voltage
+1041 Lambda
+11F5 Lambda
+13A9 WarmUp Factor
+1564 Volumetric Efficiency
+167E Filtered Engine Speed
+1698 RPM
+173D Volumetric Efficiency
+1857 Filtered Engine Speed
+1871 RPM
+1916 Volumetric Efficiency
+1A30 Filtered Engine Speed
+1A4A RPM
+1AEF Volumetric Efficiency
+1C09 Filtered Engine Speed
+1C23 RPM
+1CC8 Volumetric Efficiency
+1DE2 Filtered Engine Speed
+1DFC RPM
+1EA1 Torque Desire
+205C Torque Desire
+2217 Torque Desire
+23D2 Torque Desire
+258D Injection
+2744 Injection
+28FB Throttle
+2AB1 Throttle
+2C67 Idle Control
+2E21 Idle Control
+2EA5 RPM
+2FDD Idle Control
+3197 Exhaust Gas Temprature
+335B Fan Temp
+3511 Rev
+36C2 Injection(Off)
+387E Injection(Off)
+3A3A Minimum Angle
+3BF5 Minimum Angle
+3DB0 Minimum Angle
+3F6B Spark Advance
+4126 Exhaust Gas Temprature
+42F8 Hexdump
+4321 My maps
+434A Air Charge
+4376 Controllers
+43A3 ETC
+43C8 Fueling
+43F1 Ignition Charachteristics
+442C Lambda
+4454 Toruqe
+4474 *#
+447C Potential maps
+45B3 $1
+45BF $1
+E41AF pe

@@ -1,0 +1,601 @@
+Calibration objects discovered from interpolation-library call sites
+addr(file)  kind        lib              dims    w  X-axis(file)  X-input      Y-axis(file)  Y-input      users  mappack-name
+0x225C2     KL_inline   KL_step_u16      5x1     2  -             0xD0000224   -             -            80052B64,80052E3A 
+0x22604     KL_inline   KL_u8u8          6x1     1  -             0xD0001869   -             -            800A7BB2 
+0x2265C     map         map_dist_s16     NonexNone 2  -             -            -             -            80053C44 
+0x226BC     map         map_dist_s16     NonexNone 2  -             -            -             -            80053C44 
+0x22790     KF_inline   KF_u8u8u8        5x9     1  -             0xD00017DF   -             0xD0000255   800541CC 
+0x227CD     KF_inline   KF_u8u8u8        6x3     1  -             0xD0001873   -             0xD00016C0   800541CC 
+0x227EC     KL_inline   KL_u16u16        10x1    2  -             0xD000024C   -             -            80054016 
+0x22816     KL_inline   KL_u8u8          5x1     1  -             0xD0001D98   -             -            80054016 
+0x22847     curve       curve_dist_u8    7x1     1  0x2D5BE       0xD0000F34   -             -            800542D2 
+0x22851     curve       curve_dist_s8    7x1     1  0x2D5BE       0xD0000F34   -             -            800542D2 
+0x22858     curve       curve_dist_s8    7x1     1  0x2D5BE       0xD0000F34   -             -            800542D2 
+0x2285F     map         map_dist_u8      6x5     1  0x22A32       0xD0000FD6   0x22A40       0xD0001E1D   800542D2 
+0x2287D     map         map_dist_u8      6x5     1  0x22A32       0xD0000FD6   0x22A40       0xD0001E1D   800542D2 
+0x2289B     map         map_dist_s8      6x6     1  0x2D5B0       0xD0000F34   0x2D584       0xD0000D22   800542D2 
+0x228BF     map         map_dist_s8      6x6     1  0x2D5B0       0xD0000F34   0x2D549       0xD0001E19   800542D2 
+0x228E3     KF_inline   KF_u8u8u8        8x8     1  -             0xD00017DF   -             0xD0001D51   800542D2 EGT
+0x22936     map         map_dist_u16     7x7     2  0x2D6E5       0xD0001E1C   0x2D719       0xD00015DB   800542D2 
+0x22998     map         map_dist_u16     7x7     2  0x2D6ED       0xD0001E20   0x2D719       0xD00015DB   800542D2 
+0x229FA     curve       curve_dist_u8    6x1     1  0x2D584       0xD0000D22   -             -            800542D2 
+0x22A00     curve       curve_dist_u8    6x1     1  0x2D549       0xD0001E19   -             -            800542D2 
+0x22A06     curve       curve_dist_u8    6x1     1  0x2D584       0xD0000D22   -             -            800542D2 
+0x22A0C     curve       curve_dist_u8    6x1     1  0x2D549       0xD0001E19   -             -            800542D2 
+0x22A12     KL_inline   KL_u16u16        7x1     2  -             0xD0000F34   -             -            800542D2 
+0x22A5C     curve       curve_dist_u16   7x1     2  0x2D5BE       0xD0000F34   -             -            800542D2 
+0x22A6A     curve       curve_dist_u16   7x1     2  0x2D5BE       0xD0000F34   -             -            800542D2 
+0x22A78     curve       curve_dist_u16   7x1     2  0x2D5BE       0xD0000F34   -             -            800542D2 
+0x22A86     curve       curve_dist_u16   7x1     2  0x2D5BE       0xD0000F34   -             -            800542D2 
+0x22AA3     KL_inline   KL_u8u8          14x1    1  -             -            -             -            800553DA 
+0x22AC1     KL_inline   KL_step_u8u16    4x1     2  -             0xD00015DB   -             -            800553DA 
+0x22B08     KL_inline   KL_step_u8u16    8x1     2  -             0xD00015DB   -             -            800557F0 
+0x22B24     KL_inline   KL_u16u16        8x1     2  -             0xD0000260   -             -            8005582E 
+0x22B46     KL_inline   KL_u16u16        8x1     2  -             0xD0000260   -             -            8005582E 
+0x22B8C     KL_inline   KL_u8u8          4x1     1  -             0xD00015D7   -             -            8005582E 
+0x22BA6     KL_inline   KL_step_u8u16    8x1     2  -             0xD00015DB   -             -            800557F0 
+0x22C0C     KL_inline   KL_u16u16        0x1     2  -             0xD0000260   -             -            8005582E 
+0x22C1C     KF_inline   KF_u8u8u8        5x4     1  -             0xD00014A8   -             0xD0002B17   8005582E 
+0x22D1E     KL_inline   KL_u8u8          4x1     1  -             0xD0002B17   -             -            8005582E 
+0x22D76     map         map_dist_s16     16x4    2  0x2934E       0xD00017DF   0x2935F       0xD0001D51   800561F0,800562A8 
+0x22DF6     map         map_dist_s16     16x4    2  0x2934E       0xD00017DF   0x2935F       0xD0001D51   800561F0,800562A8 
+0x22F2D     map         map_dist_u8      5xNone  1  0x2D70C       0xD00015D7   -             -            800569B8 
+0x22F55     map         map_dist_u8      5x8     1  0x2D70C       0xD00015D7   0x2D62F       0xD00017DF   800569B8 
+0x22F80     curve       curve_dist_u8    5x1     1  0x2D70C       0xD00015D7   -             -            8005696E 
+0x22FA8     KL_inline   KL_u8u8          5x1     1  -             0xD00015DB   -             -            8005696E 
+0x22FB6     KL_inline   KL_u8u8          3x1     1  -             0xD00016C0   -             -            80056E66 
+0x22FBD     KL_inline   KL_u8u8          3x1     1  -             0xD00015D7   -             -            80056E66 
+0x22FC7     KL_inline   KL_u8u8          4x1     1  -             0xD00017DF   -             -            80056F34 
+0x2316D     KL_inline   KL_u8u8          6x1     1  -             0xD0001EAF   -             -            8005C48E 
+0x2319A     KF_inline   KF_u16_inline    30x30   2  -             0xD0000B1E   -             0xD0000C62   8005C8A6,8005CDB8 
+0x2391E     KF_inline   KF_u16_inline    30x30   2  -             0xD0000B1E   -             0xD0000C62   8005C8A6,8005CDB8 
+0x247C6     KL_inline   KL_u8u8          16x1    1  -             0xD000150A   -             -            8005CE34 
+0x24880     KL_inline   KL_u16u16        8x1     2  -             0xD00004D6   -             -            8006062C 
+0x248AA     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x248CA     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x248EA     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x2490A     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x2492A     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x2494A     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x2496A     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x2498A     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x249AA     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x249CA     curve       curve_dist_s16   16x1    2  0x24B7E       0xD00015A4   -             -            8006133E 
+0x249EA     curve       curve_dist_s16   16x1    2  0x24B8F       0xD00015A4   -             -            8006133E 
+0x24A0A     curve       curve_dist_s16   16x1    2  0x24B8F       0xD00015A4   -             -            8006133E 
+0x24A2A     curve       curve_dist_s16   16x1    2  0x24B8F       0xD00015A4   -             -            8006133E 
+0x24A4A     curve       curve_dist_s16   16x1    2  0x24B8F       0xD00015A4   -             -            8006133E 
+0x24A6A     curve       curve_dist_s16   16x1    2  0x24B8F       0xD00015A4   -             -            8006133E 
+0x24A8A     curve       curve_dist_s16   16x1    2  0x24B8F       0xD00015A4   -             -            8006133E 
+0x24AAA     curve       curve_dist_s16   16x1    2  0x24B8F       0xD00015A4   -             -            8006133E 
+0x24ACA     curve       curve_dist_s16   16x1    2  0x24B8F       0xD00015A4   -             -            8006133E 
+0x24AEA     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24AF4     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24AFE     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24B08     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24B12     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24B1C     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24B26     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24B30     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24B3A     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24B44     curve       curve_dist_u8    10x1    1  0x24B68       0xD00024AC   -             -            8006133E 
+0x24D92     KF_inline   KF_u16_inline    16x8    2  -             0xD0000688   -             0xD00006A0   80063C18,80066C60 Throttle
+0x252D2     KF_inline   KF_u16_inline    16x8    2  -             -            -             0xD00006A0   800686E6,8008A272,8008A6C0 Fuel at Pedal
+0x2543E     KF_inline   KF_u16_inline    8x8     2  -             0xD000124A   -             0xD0000678   80064236 
+0x25510     KL_inline   KL_u16u16        5x1     2  -             0xD0000678   -             -            8006505E 
+0x2553A     KL_inline   KL_u16u16        14x1    2  -             0xD0000B1E   -             -            80065130,80065684 
+0x25574     KL_inline   KL_u16u16        10x1    2  -             0xD0000B1E   -             -            80065130 
+0x255A0     KL_inline   KL_u16u16        16x1    2  -             0xD000070C   -             -            80065130 
+0x255E6     KL_inline   KL_u16u16        20x1    2  -             0xD0000710   -             -            80065130,80065684 
+0x257AE     KL_inline   KL_s16s16        10x1    2  -             -            -             -            80065130,80065684 
+0x257E0     KL_inline   KL_u16u16        8x1     2  -             0xD0000F34   -             -            80065E32 
+0x25804     KL_inline   KL_u16u16        8x1     2  -             0xD00024AA   -             -            80065E32 
+0x2582C     KL_inline   KL_u8u8          8x1     1  -             0xD0001EAF   -             -            80065E32 
+0x25A88     KL_inline   KL_u8u8          6x1     1  -             0xD00017DF   -             -            80065E32 
+0x25A95     KL_inline   KL_u8u8          6x1     1  -             0xD00017DF   -             -            80065E32 
+0x25AA2     KL_inline   KL_u8u8          12x1    1  -             0xD00017DF   -             -            80065E32 
+0x25ABB     KL_inline   KL_u8u8          12x1    1  -             0xD00017DF   -             -            80065E32 
+0x25AF2     KL_inline   KL_u16u16        5x1     2  -             0xD00024B0   -             -            80066B98 
+0x25B08     KL_inline   KL_u16u16        5x1     2  -             0xD00015D7   -             -            80066B98 
+0x25B1E     KL_inline   KL_u16u16        12x1    2  -             0xD0000B1E   -             -            80066B98 
+0x25B50     KL_inline   KL_u16u16        12x1    2  -             0xD0000B1E   -             -            80066B98 
+0x25BB4     KL_inline   KL_u16u16        6x1     2  -             0xD0001070   -             -            80066C1E 
+0x25BFA     KL_inline   KL_u16u16        12x1    2  -             -            -             -            800670EA,80067258 
+0x25C8C     KL_inline   KL_u8u8          4x1     1  -             0xD00015DE   -             -            8006773A 
+0x25C9A     KF_inline   KF_u8u8u8        10x10   1  -             0xD00017DF   -             0xD000182C   8006773A Canister
+0x25D14     KL_inline   KL_u16u16        14x1    2  -             -            -             -            8006773A 
+0x25D50     KL_inline   KL_u16u16        10x1    2  -             0xD0000250   -             -            8006773A 
+0x25DB0     KL_inline   KL_u16u16        16x1    2  -             0xD0001070   -             -            80067A7C 
+0x25E5E     KF_inline   KF_u8u8u8        10x12   1  -             0xD0001D50   -             0xD00017DF   800679EA,80067A7C 
+0x25EEE     KL_inline   KL_u16u16        6x1     2  -             -            -             -            80067A7C 
+0x25F08     KL_inline   KL_u8u8          12x1    1  -             0xD00017DF   -             -            80067A7C 
+0x26196     KL_inline   KL_u8u8          8x1     1  -             0xD000149F   -             -            80068858,800689DE 
+0x261A7     KL_inline   KL_u8u8          8x1     1  -             0xD000149F   -             -            80068858,800689DE 
+0x261B8     KL_inline   KL_u16u16        16x1    2  -             0xD0000B82   -             -            80068858 
+0x26974     KL_inline   KL_u16u16        5x1     2  -             0xD00010B0   -             -            8007375C 
+0x269A6     KL_inline   KL_u16u16        5x1     2  -             0xD0000674   -             -            80073448 
+0x269F4     KL_inline   KL_u16u16        5x1     2  -             0xD00010B8   -             -            80073E0C 
+0x26A28     KL_inline   KL_u16u16        5x1     2  -             0xD000066E   -             -            80073AD8 
+0x26A5E     KL_inline   KL_u8u8          5x1     1  -             0xD00017DF   -             -            80074FCE 
+0x26A6A     KL_inline   KL_u8u8          5x1     1  -             0xD00017DF   -             -            80074FCE 
+0x26A94     KL_inline   KL_u16u16        4x1     2  -             0xD00010CE   -             -            80074B1A 
+0x26ABA     KF_inline   KF_u16_inline    8x8     2  -             0xD000124A   -             0xD0000678   8007412E 
+0x26BD6     KL_inline   KL_u8u8          4x1     1  -             0xD00016C0   -             -            80075A00 
+0x26BDF     KL_inline   KL_u8u8          4x1     1  -             0xD00016C0   -             -            80075A00 
+0x26C0A     KL_inline   KL_u16u16        3x1     2  -             0xD0000EB8   -             -            80076A6A,80076F0E 
+0x26C94     KL_inline   KL_u8u8          6x1     1  -             0xD00017DF   -             -            80077698 
+0x26CA1     KF_inline   KF_u8u8u8        8x7     1  -             0xD00017DF   -             0xD0001D51   80077892,800797EE 
+0x26E18     curve       curve_dist_s16   8x1     2  0x2D7C7       0xD00017DF   -             -            8007C454 
+0x26EAA     map         map_dist_s16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007C454 
+0x26EBC     map         map_dist_s16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007C454 
+0x26F2A     map         map_dist_s16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007C454 
+0x271B4     map         map_dist_u16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E5EE 
+0x271B6     map         map_dist_u16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E5EE 
+0x27234     map         map_dist_u16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E5EE 
+0x273B4     KL_inline   KL_u16u16        4x1     2  -             0xD0000F46   -             -            8007E5EE 
+0x2740C     map         map_dist_u8      8x8     1  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E24C 
+0x27412     map         map_dist_u8      8x8     1  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E24C 
+0x2744C     map         map_dist_u8      8x8     1  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E24C 
+0x2750C     map         map_dist_s16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E24C 
+0x2758C     map         map_dist_s16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E24C 
+0x275D2     map         map_dist_s16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E24C 
+0x2768C     map         map_dist_s16     8x8     2  0x2D78D       0xD0000E12   0x2D7C7       0xD00017DF   8007E24C 
+0x2771E     KL_inline   KL_s16s16        8x1     2  -             0xD00015D7   -             -            8007E1F2 
+0x27740     curve       curve_dist_s16   8x1     2  0x2D7C7       0xD00017DF   -             -            8007E210 
+0x27750     curve       curve_dist_s16   8x1     2  0x2D7C7       0xD00017DF   -             -            8007E210 
+0x27760     curve       curve_dist_s16   8x1     2  0x2D7C7       0xD00017DF   -             -            8007E210 
+0x27770     KL_inline   KL_u16u16        6x1     2  -             0xD0000296   -             -            8007E24C 
+0x277AB     KF_inline   KF_u8u8u8        6x6     1  -             0xD00017DF   -             0xD0001D53   8007F796 
+0x277E6     curve       curve_dist_u16   8x1     2  0x2D78D       0xD0000E12   -             -            8008010A 
+0x277F8     curve       curve_dist_u8    8x1     1  0x2D7C7       0xD00017DF   -             -            8008010A 
+0x2780E     curve       curve_dist_u8    8x1     1  0x2D7C7       0xD00017DF   -             -            8008010A 
+0x27816     curve       curve_dist_u16   8x1     2  0x2D7C7       0xD00017DF   -             -            80080022 
+0x2787A     KF_inline   KF_u16_inline    4x4     2  -             0xD0001791   -             0xD0001EAF   80080FB6,80081070 
+0x278AE     KF_inline   KF_u16_inline    5x4     2  -             0xD00015D4   -             0xD000179A   80080FB6,80081070 
+0x278EC     KF_inline   KF_u16_inline    5x4     2  -             0xD00015D4   -             0xD000179A   80080FB6,80081070 
+0x2792A     KF_inline   KF_u16_inline    5x4     2  -             0xD00015D4   -             0xD0001794   80080FB6,80081070 
+0x27968     KL_inline   KL_u8u8          8x1     1  -             0xD00015DA   -             -            80080FB6,80081070 
+0x27979     KL_inline   KL_u8u8          4x1     1  -             0xD0001794   -             -            80080FB6,80081070 
+0x27982     KL_inline   KL_u8u8          5x1     1  -             0xD0001EAF   -             -            80080FB6 
+0x2798D     KL_inline   KL_u8u8          5x1     1  -             0xD0001EAF   -             -            80080FB6,80081070 
+0x27998     KL_inline   KL_u8u8          5x1     1  -             0xD0001EAF   -             -            80080FB6 
+0x279A3     KL_inline   KL_u8u8          5x1     1  -             0xD0001EAF   -             -            80080FB6,80081070 
+0x279C1     KL_inline   KL_u8u8          3x1     1  -             0xD00015DC   -             -            8008170C 
+0x279C8     KL_inline   KL_u8u8          3x1     1  -             0xD00015D7   -             -            8008170C 
+0x279E6     KL_inline   KL_u8u8          8x1     1  -             0xD00017DF   -             -            800821C4 
+0x279F7     KL_inline   KL_u8u8          8x1     1  -             0xD00017DF   -             -            800821C4 
+0x27A08     KL_inline   KL_u8u8          8x1     1  -             0xD00017DF   -             -            800821C4 
+0x27A19     KL_inline   KL_u8u8          8x1     1  -             0xD0001EAF   -             -            800821C4 
+0x27A2A     KL_inline   KL_u8u8          8x1     1  -             0xD00017DF   -             -            800821C4 
+0x27A73     KF_inline   KF_u8u8u8        4x6     1  -             0xD0001CAD   -             #0x0         800824EA 
+0x27A97     KF_inline   KF_u8u8u8        4x3     1  -             0xD0001E8A   -             0xD0001D4F   800824EA 
+0x27ACA     KL_inline   KL_u8u8          14x1    1  -             0xD0001E82   -             -            800824EA 
+0x27B1A     KL_inline   KL_u16u16        6x1     2  -             0xD0000C80   -             -            80083D5C 
+0x27B84     KL_inline   KL_u8u8          3x1     1  -             0xD00015D7   -             -            800519FE 
+0x27D2C     KF_inline   KF_u8u8u8        10x6    1  -             0xD00015DB   -             0xD0001D65   80085774 
+0x27D7A     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            800856FE 
+0x27D87     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            80085774 
+0x27D94     KL_inline   KL_u8u8          6x1     1  -             0xD0002B17   -             -            80085774 
+0x27DA1     KL_inline   KL_u8u8          8x1     1  -             0xD00017DF   -             -            80085C3E 
+0x27DB2     KL_inline   KL_u8u8          8x1     1  -             0xD00015D7   -             -            80085774 
+0x27DC3     KL_inline   KL_u8u8          8x1     1  -             0xD00017DF   -             -            80085C3E 
+0x27DD4     KL_inline   KL_u8u8          6x1     1  -             0xD0001D65   -             -            80085774 
+0x27DF0     KL_inline   KL_u16u16        2x1     2  -             0xD0000B1E   -             -            8008631A,8008643E 
+0x27E02     curve       curve_dist_u8    16x1    1  0x2D898       0xD00017DF   -             -            8008662C 
+0x27E12     curve       curve_dist_u8    16x1    1  0x2D898       0xD00017DF   -             -            8008662C 
+0x27E22     curve       curve_dist_u8    16x1    1  0x2D898       0xD00017DF   -             -            8008662C 
+0x27E32     curve       curve_dist_u8    16x1    1  0x2D898       0xD00017DF   -             -            8008662C 
+0x27E43     KF_inline   KF_u8u8u8        12x16   1  -             0xD00017DF   -             0xD0001D51   80086690 
+0x27F22     KL_inline   KL_u8u8          4x1     1  -             0xD0002B17   -             -            80086862 
+0x27F2B     curve       curve_dist_u8    12x1    1  0x2D75E       0xD00015DB   -             -            80086862 
+0x27F43     curve       curve_dist_u8    6x1     1  0x2D57C       0xD0001D61   -             -            800867FC 
+0x27F49     curve       curve_dist_u8    6x1     1  0x2D57C       0xD0001D61   -             -            800867FC 
+0x27F4F     curve       curve_dist_u8    6x1     1  0x2D57C       0xD0001D61   -             -            800867FC 
+0x27F55     curve       curve_dist_u8    6x1     1  0x2D57C       0xD0001D61   -             -            800867FC 
+0x27F5B     curve       curve_dist_u8    6x1     1  0x2D57C       0xD0001D61   -             -            800867FC 
+0x27F61     curve       curve_dist_u8    6x1     1  0x2D57C       0xD0001D61   -             -            800867FC 
+0x27F67     curve       curve_dist_u8    6x1     1  0x2D700       0xD00016C0   -             -            80086862 
+0x27F6D     curve       curve_dist_u8    6x1     1  0x2D700       0xD00016C0   -             -            80086862 
+0x27F73     curve       curve_dist_u8    12x1    1  0x2D75E       0xD00015DB   -             -            80086862 
+0x27F7F     curve       curve_dist_u8    12x1    1  0x2D75E       0xD00015DB   -             -            80086862 
+0x27F8B     curve       curve_dist_u8    12x1    1  0x2D75E       0xD00015DB   -             -            80086862 
+0x27FE6     map         map_dist_u8      12x12   1  0x2D748       0xD00015D7   0x2D75E       0xD00015DB   80086862 
+0x28076     map         map_dist_u8      8x6     1  0x2D755       0xD00015DB   0x2D6DE       0xD00015CD   800866E8 
+0x280A6     map         map_dist_u8      6x6     1  0x2D5E4       0xD00017DF   0x2D6DE       0xD00015CD   800866E8 
+0x280CA     KF_inline   KF_u8u8u8        6x3     1  -             0xD00016C0   -             0xD00015D7   80086862 
+0x280E7     map         map_dist_u8      8x6     1  0x2D755       0xD00015DB   0x2D6DE       0xD00015CD   800866E8 
+0x28117     KL_inline   KL_u8u8          5x1     1  -             0xD0002B20   -             -            800866E8 
+0x28122     KL_inline   KL_u8u8          5x1     1  -             0xD00015DB   -             -            800866E8 
+0x2812D     map         map_dist_u8      6x8     1  0x2D56E       0xD0000FDC   0x2D755       0xD00015DB   80086862 
+0x2815D     map         map_dist_u8      6x8     1  0x2D56E       0xD0000FDC   0x2D755       0xD00015DB   800866E8 
+0x28206     curve       curve_dist_u8    12x1    1  0x2D75E       0xD00015DB   -             -            80086862 
+0x28212     curve       curve_dist_u8    12x1    1  0x2D75E       0xD00015DB   -             -            80086862 
+0x2823C     KF_inline   KF_u16_inline    7x8     2  -             0xD0000B1E   -             0xD0000F44   80086BBE 
+0x282CE     KF_inline   KF_u16_inline    7x8     2  -             0xD0000B1E   -             0xD0000F44   80086BBE 
+0x28360     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            80086BA8 
+0x28396     KL_inline   KL_u8u8          4x1     1  -             0xD0002B17   -             -            80086CFC 
+0x283A0     KF_inline   KF_u8u8u8        6x3     1  -             0xD00016C0   -             0xD00015DB   80086CFC 
+0x2846A     KF_inline   KF_u8u8u8        4x4     1  -             0xD00015DB   -             0xD00017DF   80086CFC 
+0x2852E     KL_inline   KL_u8u8          6x1     1  -             0xD0002B1D   -             -            80086C10,80086CFC 
+0x2853B     KL_inline   KL_u8u8          8x1     1  -             0xD0002B20   -             -            80086C10,80086CFC 
+0x28550     KL_inline   KL_u8u8          3x1     1  -             0xD0002B1D   -             -            80086C10,80086CFC 
+0x2855A     KL_inline   KL_u16u16        12x1    2  -             0xD0002B1D   -             -            80086C10,80086FB6 
+0x285B9     KF_inline   KF_u8u8u8        6x8     1  -             0xD00015D7   -             0xD0001E96   800880C0 
+0x28600     KL_inline   KL_u8u8          6x1     1  -             0xD0002B17   -             -            8008714A 
+0x2860D     KL_inline   KL_u8u8          9x1     1  -             0xD00015DB   -             -            8008714A 
+0x28624     map         map_dist_u8      9x7     1  0x2D733       0xD00015D7   0x2D616       0xD00017DF   8008714A 
+0x28663     map         map_dist_u8      9x7     1  0x2D733       0xD00015D7   0x2D616       0xD00017DF   8008714A 
+0x286A2     map         map_dist_u8      9x7     1  0x2D733       0xD00015D7   0x2D616       0xD00017DF   8008714A 
+0x286E1     map         map_dist_u8      9x7     1  0x2D733       0xD00015D7   0x2D616       0xD00017DF   8008714A 
+0x28720     KF_inline   KF_u8u8u8        3x4     1  -             0xD00015D7   -             -            80087308 
+0x28735     curve       curve_dist_u8    9x1     1  0x2D733       0xD00015D7   -             -            80087308 
+0x2873E     curve       curve_dist_s16   9x1     2  0x2D733       0xD00015D7   -             -            800870EC 
+0x28752     curve       curve_dist_s16   9x1     2  0x2D733       0xD00015D7   -             -            800870EC 
+0x28768     KL_inline   KL_u16u16        31x1    2  -             0xD000084A   -             -            8008707A,80087456 
+0x287E6     curve       curve_dist_u8    9x1     1  0x2D733       0xD00015D7   -             -            800870EC 
+0x287EF     curve       curve_dist_u8    9x1     1  0x2D733       0xD00015D7   -             -            800870EC 
+0x287FC     curve       curve_dist_u8    9x1     1  0x2D733       0xD00015D7   -             -            800870EC 
+0x28805     curve       curve_dist_u8    9x1     1  0x2D733       0xD00015D7   -             -            800870EC 
+0x28810     KL_inline   KL_u8u8          4x1     1  -             0xD0002B17   -             -            80088444 
+0x28819     KL_inline   KL_u8u8          5x1     1  -             0xD00015D7   -             -            80088444 
+0x28864     map         map_dist_u8      8x8     1  0x28958       0xD0000B1E   0x2896A       0xD0001D51   800881BE,80088302 
+0x288A4     KF_inline   KF_u8u8u8        8x8     1  -             0xD00015D7   -             0xD00018A0   80088302 
+0x28936     KL_inline   KL_u16u16        4x1     2  -             0xD0000B1E   -             -            80088302 
+0x28948     curve       curve_dist_u16   8x1     2  0x28958       0xD0000B1E   -             -            800881BE 
+0x28973     curve       curve_dist_u8    8x1     1  0x28958       0xD0000B1E   -             -            800881BE 
+0x2897B     curve       curve_dist_u8    8x1     1  0x28958       0xD0000B1E   -             -            800881BE 
+0x28984     KL_inline   KL_u16u16        8x1     2  -             0xD00015DB   -             -            800882C0 
+0x289C6     KL_inline   KL_u8u8          9x1     1  -             0xD00015D7   -             -            800885EA 
+0x289EE     KL_inline   KL_u8u8          9x1     1  -             0xD00015D7   -             -            800885EA 
+0x28A4C     KL_inline   KL_u16u16        8x1     2  -             0xD0000C86   -             -            800890A0,80089172,80089216,80089256,8008 
+0x28B56     KL_inline   KL_s16s16        4x1     2  -             -            -             -            80089CF6 
+0x28B68     KF_inline   KF_u16_inline    6x8     2  -             0xD0000C86   -             0xD000149F   80089CF6 
+0x28BE8     KL_inline   KL_u16u16        8x1     2  -             0xD0000B7A   -             -            80089CF6 
+0x28C0A     KL_inline   KL_u16u16        8x1     2  -             0xD0000B7A   -             -            80089CF6 
+0x28C2C     KL_inline   KL_u8u8          6x1     1  -             0xD00017DF   -             -            80089CF6 
+0x28C44     KL_inline   KL_u16u16        8x1     2  -             0xD0000B7A   -             -            80089CF6 
+0x28C88     KL_inline   KL_u16u16        8x1     2  -             0xD0000B7A   -             -            80089CF6 
+0x28CAA     KL_inline   KL_u16u16        6x1     2  -             0xD0000B68   -             -            80089CF6 
+0x28CE6     KL_inline   KL_u16u16        16x1    2  -             0xD0000C62   -             -            8008A272 Throttle = F(Pedal)
+0x28D2A     KF_inline   KF_u16_inline    12x8    2  -             0xD0000B1E   -             0xD0001156   8008A684 
+0x28E1C     KL_inline   KL_u16u16        4x1     2  -             0xD00004D6   -             -            8008A272 
+0x28E2E     KL_inline   KL_u16u16        5x1     2  -             0xD0000B1E   -             -            8008A272 
+0x28E4A     KL_inline   KL_s16s16        8x1     2  -             0xD0000BD4   -             -            8008A990 
+0x28E6C     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            8008AA4A 
+0x28E7A     KL_inline   KL_u16u16        4x1     2  -             0xD00004D6   -             -            8008A990 
+0x28EA6     KL_inline   KL_u16u16        5x1     2  -             0xD0000BDE   -             -            8008AC54 
+0x28EC9     KL_inline   KL_u8u8          6x1     1  -             0xD00017DF   -             -            8008AF0C,8008B6EC 
+0x28EF8     KL_inline   KL_u8u8          8x1     1  -             0xD00017DF   -             -            8008B7B4 
+0x28F48     KL_inline   KL_u16u16        33x1    2  -             0xD0001178   -             -            8008C5B0,8008C60E,8008CB80 
+0x28FDE     KF_inline   KF_u16_inline    5x5     2  -             0xD0000C88   -             -            8008C60E,8008CB80 
+0x29028     KF_inline   KF_u16_inline    5x5     2  -             0xD0000C88   -             0xD0001168   8008C60E,8008CB80 
+0x29094     KL_inline   KL_u16u16        6x1     2  -             0xD00015DB   -             -            8008CD8E 
+0x290B7     curve       curve_dist_u8    16x1    1  0x2934E       0xD00017DF   -             -            8008D2CC 
+0x290E1     map         map_dist_u8      16x4    1  0x2934E       0xD00017DF   0x29364       0xD0001D51   8008D2CC 
+0x29276     KL_inline   KL_u16u16        8x1     2  -             0xD000123E   -             -            8008FF50 
+0x29298     KL_inline   KL_u16u16        8x1     2  -             0xD0001244   -             -            8008FF50,80090000,80090068 
+0x2936C     KL_inline   KL_u16u16        4x1     2  -             0xD00024AC   -             -            80092A92 
+0x2937E     KL_inline   KL_u8u8          8x1     1  -             0xD00015DB   -             -            80092A92 
+0x29390     KF_inline   KF_u16_inline    4x4     2  -             0xD0000B1E   -             0xD0001196   80092950 
+0x293C4     KF_inline   KF_u16_inline    4x4     2  -             0xD0001196   -             0xD0000B1E   80092950 
+0x2942C     KF_inline   KF_u16_inline    8x8     2  -             0xD0000B1E   -             0xD0001196   80092950 
+0x29452     KF_inline   KF_u16_inline    0x0     2  -             0xD0000B1E   -             0xD0001196   80092950 
+0x2957F     curve       curve_dist_s8    16x1    1  0x2934E       0xD00017DF   -             -            80093E6A 
+0x29598     map         map_dist_u8      16x4    1  0x2934E       0xD00017DF   0x29364       0xD0001D51   800940C0,800941CA 
+0x295D8     map         map_dist_u8      16x4    1  0x2934E       0xD00017DF   0x29364       0xD0001D51   800940C0,800941CA 
+0x29618     map         map_dist_u8      16x4    1  0x2934E       0xD00017DF   0x29364       0xD0001D51   800940C0,800941CA 
+0x29658     map         map_dist_u8      16x4    1  0x2934E       0xD00017DF   0x29364       0xD0001D51   800940C0,800941CA 
+0x2975C     KF_inline   KF_s16           16x4    2  -             0xD00017DF   -             -            800948C8,800949B0 
+0x29828     KL_inline   KL_step_u8u16    16x1    2  -             0xD00017DF   -             -            800949B0 
+0x299A8     KF_inline   KF_u16_inline    8x8     2  -             0xD0000B1E   -             0xD0000F44   80094DBE 
+0x29AF0     KL_inline   KL_u16u16        4x1     2  -             0xD00024AC   -             -            80094DBE 
+0x29B1D     KL_inline   KL_u8u8          4x1     1  -             0xD00015D7   -             -            80094DBE 
+0x29B3A     KL_inline   KL_u16u16        4x1     2  -             0xD00011BA   -             -            80094EE2 
+0x29B86     map         map_dist_u8      12x16   1  0x29D18       0xD0000F44   0x29D06       0xD00017DF   80094EE2 
+0x29C46     map         map_dist_u8      12x16   1  0x29D18       0xD0000F44   0x29D06       0xD00017DF   80094EE2 Lambda
+0x29D4E     map         map_dist_s8      8x6     1  0x29E5A       0xD00015D7   0x29E53       0xD0001D51   8009540C,800954E2,80095560 
+0x29D7E     map         map_dist_u8      6x6     1  0x29E4C       0xD00017DF   0x29E53       0xD0001D51   8009540C 
+0x29DA2     map         map_dist_u8      6x6     1  0x29E45       0xD0001ECF   0x29E53       0xD0001D51   8009540C 
+0x29E3F     curve       curve_dist_u8    6x1     1  0x29E4C       0xD00017DF   -             -            8009540C,800954E2,80095560 
+0x29E69     KL_inline   KL_u8u8          6x1     1  -             0xD0001E1A   -             -            80095914 
+0x29E77     curve       curve_dist_u8    12x1    1  0x2D748       0xD00015D7   -             -            80095914 
+0x29E84     curve       curve_dist_u8    12x1    1  0x2D748       0xD00015D7   -             -            80095914 
+0x29E92     curve       curve_dist_u16   12x1    2  0x2D75E       0xD00015DB   -             -            80095BA2 
+0x29EAA     curve       curve_dist_u16   12x1    2  0x2D75E       0xD00015DB   -             -            80095BA2 
+0x2A00A     map         map_dist_u8      12x12   1  0x2D748       0xD00015D7   0x2D75E       0xD00015DB   80095BA2 
+0x2A09A     curve       curve_dist_s8    12x1    1  0x2D748       0xD00015D7   -             -            80095BA2 
+0x2A0AA     KL_inline   KL_u8u8          10x1    1  -             0xD00015DB   -             -            80095C68,80095CA6 
+0x2A0C2     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            80095C68,80095CA6 
+0x2A0CF     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            80095CA6 
+0x2A116     map         map_dist_u8      6x4     1  0x2D5F2       0xD00017DF   0x2D592       0xD0000E60   80095F34 
+0x2A12E     map         map_dist_u8      6x4     1  0x2D5F2       0xD00017DF   0x2D592       0xD0000E60   80095F34 
+0x2A136     map         map_dist_u8      6x4     1  0x2D5F2       0xD00017DF   0x2D592       0xD0000E60   80095F34 
+0x2A146     map         map_dist_u8      6x4     1  0x2D5F2       0xD00017DF   0x2D592       0xD0000E60   80095F34 
+0x2A15E     map         map_dist_u8      6x4     1  0x2D5F2       0xD00017DF   0x2D592       0xD0000E60   80095F34 
+0x2A176     map         map_dist_u8      6x4     1  0x2D5F2       0xD00017DF   0x2D592       0xD0000E60   80095F34 
+0x2A18E     map         map_dist_u8      4x4     1  0x2D6F6       0xD00016C0   0x2D592       0xD0000E60   80095F34 
+0x2A19E     KL_inline   KL_u8s8          6x1     1  -             0xD0001924   -             -            80095F34 
+0x2A1AB     curve       curve_dist_u8    10x1    1  0x2D73D       0xD00015D7   -             -            80095F34 
+0x2A1B5     KL_inline   KL_u8u8          10x1    1  -             0xD00015D7   -             -            80095F34 
+0x2A1CA     KL_inline   KL_u8u8          10x1    1  -             0xD0002B17   -             -            80095F34 
+0x2A211     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            800969A8 
+0x2A250     KL_inline   KL_u8u8          6x1     1  -             0xD0002B17   -             -            800963C2,800969A8 
+0x2A25D     KL_inline   KL_u8u8          6x1     1  -             0xD0002B17   -             -            800969A8 
+0x2A26B     KF_inline   KF_u8u8u8        9x6     1  -             0xD00015D7   -             0xD0002B17   800963C2 
+0x2A2FA     KF_inline   KF_u8u8u8        9x6     1  -             0xD00015D7   -             0xD0002B17   800963C2 
+0x2A348     KL_inline   KL_u8u8          6x1     1  -             0xD0002B17   -             -            800969A8 
+0x2A387     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A3A5     KF_inline   KF_u8u8u8        0x0     1  -             0xD00015D7   -             0xD0002B17   800963C2 
+0x2A41F     curve       curve_dist_s8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A426     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A43E     curve       curve_dist_s8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A444     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A44A     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A459     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A45F     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A465     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A46C     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A47C     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A490     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A49E     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A4AA     curve       curve_dist_u8    6x1     1  0x2D712       0xD00015D7   -             -            80096F6C 
+0x2A4AC     curve       curve_dist_s8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A4B4     curve       curve_dist_u8    Nonex1  1  -             -            -             -            80096E74 
+0x2A4E4     curve       curve_dist_s8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A4EC     curve       curve_dist_u8    Nonex1  1  -             -            -             -            80096E74 
+0x2A4F6     map         map_dist_u8      Nonex4  1  -             -            0x2A584       0xD0001CCF   80096F6C 
+0x2A526     curve       curve_dist_u8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A53F     curve       curve_dist_s8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A546     map         map_dist_u8      Nonex4  1  -             -            0x2A584       0xD0001CCF   80096F6C 
+0x2A596     curve       curve_dist_s8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A5A4     KL_inline   KL_u8u8          10x1    1  -             0xD00017DF   -             -            800991D4 
+0x2A5BB     KL_inline   KL_u8u8          5x1     1  -             0xD0002B0C   -             -            8009886E 
+0x2A61A     KL_inline   KL_u16u16        3x1     2  -             0xD0002B0C   -             -            8009886E 
+0x2A628     KL_inline   KL_u16u16        3x1     2  -             0xD0002B0C   -             -            8009886E 
+0x2A636     KL_inline   KL_u16u16        3x1     2  -             0xD0002B0C   -             -            8009886E 
+0x2A642     curve       curve_dist_s8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A644     KL_inline   KL_u16u16        3x1     2  -             0xD0002B0C   -             -            8009886E 
+0x2A648     curve       curve_dist_s8    6x1     1  0x2D5F2       0xD00017DF   -             -            80096F6C 
+0x2A658     KL_inline   KL_u8u8          8x1     1  -             0xD00015D7   -             -            8009935C 
+0x2A669     KL_inline   KL_u8u8          8x1     1  -             0xD00017DF   -             -            8009935C 
+0x2A67E     curve       curve_dist_u16   8x1     2  0x2D721       0xD00015D7   -             -            800994AE 
+0x2A6A0     curve       curve_dist_u16   8x1     2  0x2D721       0xD00015D7   -             -            800994AE 
+0x2A6E8     KL_inline   KL_s16s16        10x1    2  -             0xD0000DB4   -             -            80099AEA 
+0x2A712     KL_inline   KL_s16s16        10x1    2  -             0xD0000DAA   -             -            80099AEA 
+0x2A73C     map         map_dist_u8      6x6     1  0x2D5EB       0xD00017DF   0x2D696       0xD0001D51   80099AEA 
+0x2A760     map         map_dist_u8      6x6     1  0x2D5EB       0xD00017DF   0x2D696       0xD0001D51   80099AEA 
+0x2A796     KL_inline   KL_u16u16        10x1    2  -             0xD0000C28   -             -            800998EE 
+0x2A7E6     KL_inline   KL_u8u8          8x1     1  -             0xD0002BA3   -             -            80099AEA 
+0x2A7F7     curve       curve_dist_s8    8x1     1  0x2D5CE       0xD0001D4F   -             -            80099AEA 
+0x2A7FF     curve       curve_dist_u8    8x1     1  0x2D626       0xD00017DF   -             -            80099AEA 
+0x2A807     curve       curve_dist_u8    8x1     1  0x2D626       0xD00017DF   -             -            80099AEA 
+0x2A820     KL_inline   KL_u16u16        8x1     2  -             0xD0000F34   -             -            800998EE 
+0x2A842     curve       curve_dist_u8    8x1     1  0x2D5CE       0xD0001D4F   -             -            80099AEA 
+0x2A857     curve       curve_dist_s8    Nonex1  1  -             -            -             -            8009A568 
+0x2A862     KL_inline   KL_u8u8          5x1     1  -             0xD0002BA3   -             -            8009A568 
+0x2A870     KL_inline   KL_u16u16        5x1     2  -             0xD00011EC   -             -            8009A568 
+0x2A888     KL_inline   KL_u16u16        5x1     2  -             0xD00011EC   -             -            8009A568 
+0x2A89E     curve       curve_dist_u16   5x1     2  0x2D5A2       0xD0001D4F   -             -            8009A568 
+0x2A8C2     KL_inline   KL_u8u8          4x1     1  -             0xD00015DB   -             -            80097862 
+0x2A8D8     KL_inline   KL_u8u8          5x1     1  -             0xD00015D7   -             -            80097862 
+0x2A930     map         map_dist_u8      7x6     1  0x2D61E       0xD00017DF   0x2D69D       0xD0001D51   80097914 
+0x2A95A     map         map_dist_u8      7x6     1  0x2D61E       0xD00017DF   0x2D69D       0xD0001D51   80097914 
+0x2A984     map         map_dist_s8      7x6     1  0x2D61E       0xD00017DF   0x2D69D       0xD0001D51   80097914 
+0x2A9B3     KL_inline   KL_u8u8          7x1     1  -             0xD00017DF   -             -            8009797E 
+0x2A9D6     KL_inline   KL_s16s16        5x1     2  -             0xD0000DDC   -             -            8009B1D0 
+0x2AA52     KF_inline   KF_u16_inline    16x11   2  -             0xD00002CE   -             0xD0000F44   8009B1D0 
+0x2ABEC     KF_inline   KF_u16_inline    16x11   2  -             0xD00002CE   -             0xD0000F44   8009B1D0 
+0x2AE7A     KL_inline   KL_s16s16        6x1     2  -             0xD0000DE2   -             -            8009B1D0,8009BC7C 
+0x2AE94     KL_inline   KL_s16s16        6x1     2  -             0xD0000DE2   -             -            8009B1D0,8009BC7C 
+0x2AEAE     KL_inline   KL_s16s16        6x1     2  -             0xD0000DE0   -             -            8009B1D0 
+0x2AEE2     KL_inline   KL_u16u16        4x1     2  -             0xD00015D7   -             -            8009B1D0 
+0x2AF7E     KL_inline   KL_u16u16        10x1    2  -             0xD0000D1E   -             -            8009C6A2 
+0x2AFA8     KF_inline   KF_u16_inline    16x14   2  -             0xD0000B1E   -             0xD0000820   8009C6A2,8009E2E2 Torque
+0x2B1A8     map         map_dist_s8      16x11   1  0x2D64C       0xD0000B1E   0x2B258       0xD0000F44   8009C6A2 Spark Advance
+0x2B291     KF_inline   KF_u8u8u8        6x8     1  -             0xD00017DF   -             0xD000149E   8009C85E 
+0x2B2D2     KF_inline   KF_u16_inline    4x7     2  -             0xD00017DF   -             0xD000149E   8009C85E 
+0x2B2D6     KL_inline   KL_s16s16        0x1     2  -             0xD0000DE2   -             -            8009B1D0,8009BC7C 
+0x2B324     KL_inline   KL_step_u8u16    4x1     2  -             0xD0001EEA   -             -            8009B1D0,8009BC7C,8009C85E 
+0x2B32E     KL_inline   KL_u16u16        6x1     2  -             0xD00017DF   -             -            8009C85E 
+0x2B348     KL_inline   KL_u16u16        8x1     2  -             0xD0000C62   -             -            8009C85E 
+0x2B3D0     KL_inline   KL_u16u16        4x1     2  -             0xD0000B1E   -             -            8009DA48 
+0x2B3FC     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            8009DB06 
+0x2B40A     map         map_dist_u16     Nonex6  2  -             -            0x2D5FA       0xD0000B1E   8009DA48 
+0x2B55E     map         map_dist_u16     Nonex6  2  -             -            0x2D5FA       0xD0000B1E   8009CB10 
+0x2B79A     KF_inline   KF_u16_inline    6x8     2  -             0xD0000E62   -             0xD0000B1E   8009CB10 
+0x2B81A     KF_inline   KF_u8u8u8        4x4     1  -             0xD0001869   -             0xD00017DF   8009CB10 
+0x2B834     KF_inline   KF_u8u8u8        4x4     1  -             0xD0001869   -             0xD00017DF   8009CB10 
+0x2B84E     KF_inline   KF_u8u8u8        4x4     1  -             0xD0001869   -             0xD00017DF   8009D860 
+0x2B868     map         map_dist_u16     Nonex6  2  -             -            0x2D5FA       0xD0000B1E   8009DA48 
+0x2B8C8     map         map_dist_u16     Nonex6  2  -             -            0x2D5FA       0xD0000B1E   8009DA48 
+0x2B928     map         map_dist_u16     Nonex6  2  -             -            0x2D5FA       0xD0000B1E   8009DA48 
+0x2B994     curve       curve_dist_s8    6x1     1  0x2D5FA       0xD0000B1E   -             -            8009DA48 
+0x2B9A0     KL_inline   KL_u16u16        14x1    2  -             0xD0000B1E   -             -            8009DA48 
+0x2B9F2     KL_inline   KL_u16u16        8x1     2  -             0xD0000E62   -             -            8009CB10 
+0x2BA16     KL_inline   KL_u16u16        4x1     2  -             0xD0000B1E   -             -            8009CB10 
+0x2BA32     KF_inline   KF_u16_inline    16x12   2  -             0xD0000B1E   -             -            8009DB88 Engine Load
+0x2BBF4     KL_inline   KL_u16u16        16x1    2  -             0xD0000B1E   -             -            8009E2E2 
+0x2BC5E     KL_inline   KL_s16s16        0x1     2  -             0xD0000DE2   -             -            8009B1D0,8009BC7C 
+0x2BD62     KL_inline   KL_u16u16        10x1    2  -             0xD00015D7   -             -            8009E3C2 
+0x2BD8C     KL_inline   KL_u8u8          2x1     1  -             0xD0001EAF   -             -            8009E562 
+0x2BD92     map         map_dist_u16     16x12   2  0x2C82C       0xD0000C62   0x2C812       0xD0000B1E   8009E488 Pedal Characteristic
+0x2BFB0     curve       curve_dist_s8    6x1     1  0x2D5FA       0xD0000B1E   -             -            8009DA48 
+0x2C512     map         map_dist_u16     16x12   2  0x2C82C       0xD0000C62   0x2C812       0xD0000B1E   8009E488 Pedal Characteristic
+0x2C692     map         map_dist_u16     16x12   2  0x2C82C       0xD0000C62   0x2C812       0xD0000B1E   8009E488 Pedal Characteristic
+0x2C85F     KL_inline   KL_u8u8          5x1     1  -             0xD00015D7   -             -            8009E590 
+0x2C86A     KL_inline   KL_u8u8          5x1     1  -             0xD00015D7   -             -            8009E590 
+0x2C8A2     KL_inline   KL_u8u8          6x1     1  -             0xD00017DF   -             -            8009F1D6 
+0x2C8B0     KL_inline   KL_u8u8          6x1     1  -             0xD00016C0   -             -            8009F1D6,8009F4D0 
+0x2C8BD     KF_inline   KF_u8u8u8        5x6     1  -             0xD00017DF   -             0xD0001840   8009F1D6,8009F4D0 
+0x2C968     KF_inline   KF_u8u8u8        6x8     1  -             0xD00017DF   -             0xD00015ED   8009F1A6 
+0x2C9E8     KF_inline   KF_u8u8u8        6x8     1  -             0xD00017DF   -             0xD0001CAA   8009F1D6,8009F4D0 
+0x2C9F2     KF_inline   KF_u8u8u8        26x28   1  -             0xD00017DF   -             0xD00016C0   8009F1A6 Drag Torque
+0x2CA28     curve       curve_dist_u8    6x1     1  0x2CA5F       0xD00017DF   -             -            8009F1D6 
+0x2CA2E     curve       curve_dist_u8    6x1     1  0x2CA5F       0xD00017DF   -             -            8009F1D6 
+0x2CA34     KL_inline   KL_u8u8          6x1     1  -             0xD0001EF5   -             -            8009F15A,8009F1D6 
+0x2CA41     KL_inline   KL_u8u8          8x1     1  -             0xD00015D7   -             -            8009F1D6 
+0x2CAC0     map         map_dist_u16     16x11   2  0x2D64C       0xD0000B1E   0x2B258       0xD0000F44   8009E9C2 Drag Torque
+0x2CC30     curve       curve_dist_u16   10x1    2  0x2D73D       0xD00015D7   -             -            8009E96A 
+0x2CD0C     KF_inline   KF_u8u8u8        5x5     1  -             0xD00016C0   -             0xD00015D7   8009F6FE 
+0x2CD31     KL_inline   KL_u8u8          8x1     1  -             0xD00015D7   -             -            8009F6FE 
+0x2CDE7     KL_inline   KL_u8u8          5x1     1  -             0xD00017DF   -             -            8009F6FE 
+0x2CDF3     map         map_dist_u8      8x8     1  0x2CF7D       0xD0001869   0x2CF6B       0xD00017DF   800A8444 
+0x2CE33     map         map_dist_u8      8x8     1  0x2CF74       0xD0001DF3   0x2CF6B       0xD00017DF   800A8444 
+0x2CE73     map         map_dist_u8      8x8     1  0x2CF74       0xD0001DF3   0x2CF6B       0xD00017DF   800A8444 
+0x2CEB3     map         map_dist_u8      8x8     1  0x2CF62       -            0x2CF6B       0xD00017DF   800A8444 
+0x2CEF3     map         map_dist_u8      8x8     1  0x2CF7D       0xD0001869   0x2CF6B       0xD00017DF   800A8444 
+0x2CF33     curve       curve_dist_u8    8x1     1  0x2CF6B       0xD00017DF   -             -            800A8444 
+0x2CF3B     curve       curve_dist_u8    8x1     1  0x2CF6B       0xD00017DF   -             -            800A8444 
+0x2CF43     curve       curve_dist_u8    8x1     1  0x2CF6B       0xD00017DF   -             -            800A8444 
+0x2CF4B     curve       curve_dist_u8    8x1     1  0x2CF6B       0xD00017DF   -             -            800A8444 
+0x2CF53     curve       curve_dist_u8    8x1     1  0x2CF6B       0xD00017DF   -             -            800A8444 
+0x2CF90     KL_inline   KL_u16u16        8x1     2  -             0xD0000B1E   -             -            8009F934 
+0x2D110     KL_inline   KL_u8u8          6x1     1  -             0xD0002B17   -             -            800A013E 
+0x2D1C0     KL_inline   KL_u8u8          6x1     1  -             0xD00015DB   -             -            800A032C 
+0x2D210     map         map_dist_u8      4xNone  1  0x2D2A6       0xD0000EEF   -             -            800A0680 
+0x2D230     map         map_dist_u8      4xNone  1  0x2D2A6       0xD0000EEF   -             -            800A0680 
+0x2D294     KL_inline   KL_u16u16        4x1     2  -             0xD0001072   -             -            800A06D0 Cutoff at high oil temperature
+0x2D51A     KL_inline   KL_u16u16        4x1     2  -             0xD0001225   -             -            800A09F6 
+0x2D7E6     KL_inline   KL_step_u8u16    3x1     2  -             0xD0001D5B   -             -            800A4014 
+0x2D7ED     KL_inline   KL_u8u8          12x1    1  -             0xD00017DF   -             -            800A4014 
+0x2D806     KL_inline   KL_step_u8u16    3x1     2  -             0xD0001D5B   -             -            800A4014 
+0x2D80D     KL_inline   KL_step_u8u16    12x1    2  -             0xD00015DB   -             -            800A4014 
+0x2D829     KL_inline   KL_u8u8          16x1    1  -             0xD0002B17   -             -            800A3FF8 
+0x2D8EE     KL_inline   KL_u16u16        6x1     2  -             0xD0000F94   -             -            800A5D96 
+0x2D90A     KL_inline   KL_u8u8          6x1     1  -             0xD0001EFF   -             -            800A64C2 
+0x2D917     KL_inline   KL_u8u8          6x1     1  -             0xD0001D92   -             -            800A64C2 
+0x2D924     KL_inline   KL_u8u8          5x1     1  -             0xD0002B0C   -             -            800A64C2 
+0x2D92F     KL_inline   KL_u8u8          5x1     1  -             0xD00017DF   -             -            800A64C2 
+0x2D93A     KL_inline   KL_u8u8          5x1     1  -             0xD0001D93   -             -            800A64C2 
+0x2D945     KL_inline   KL_u8u8          5x1     1  -             0xD0001D8C   -             -            800A64C2 
+0x2D962     KL_inline   KL_u8u8          6x1     1  -             0xD0001D92   -             -            800A64C2 
+0x2D975     KL_inline   KL_u8u8          5x1     1  -             -            -             -            800A64C2 
+0x2D981     KL_inline   KL_u8u8          6x1     1  -             0xD00017DF   -             -            800A5D96 
+0x2D98E     curve       curve_dist_u16   5x1     2  0x2D690       0xD0001D99   -             -            800A5D96 
+0x2D998     curve       curve_dist_u8    5x1     1  0x2D690       0xD0001D99   -             -            800A5D96 
+0x2D9CE     map         map_dist_u8      10x10   1  0x2D641       0xD00017DF   0x2D53E       0xD000182C   800A64C2 
+0x2DA32     KF_inline   KF_u8u8u8        5x4     1  -             0xD0001D4F   -             0xD00016C0   800A64C2 
+0x2DA51     map         map_dist_u8      6x5     1  0x2D5A8       0xD0001D4F   0x2D550       0xD0001D96   800A64C2 
+0x2DA90     KF_inline   KF_u8u8u8        10x6    1  -             0xD00017DF   -             0xD0001D98   800A5D96 
+0x2DB13     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            800A5D96 
+0x2DB20     curve       curve_dist_u8    6x1     1  0x2D5A8       0xD0001D4F   -             -            800A64C2 
+0x2DB2F     map         map_dist_u8      Nonex3  1  -             -            0x2DB3A       0xD0000F44   800A6C3E 
+0x2DB5C     curve       curve_dist_u16   8x1     2  0x2DCFE       0xD0001874   -             -            800A6F8C 
+0x2DB86     map         map_dist_u8      16x16   1  0x2DD07       0xD0001874   0x2DCED       0xD00015D7   800A7064 
+0x2DC89     KF_inline   KF_u8u8u8        8x8     1  -             0xD00015D7   -             0xD00017DF   800A6F8C 
+0x2DD1A     map         map_dist_u16     16x16   2  0x2DD07       0xD0001874   0x2DCDC       0xD00017DF   800A6F8C,800A7064 Dwell Time
+0x2E018     map         map_dist_s8      16x15   1  0x2D66E       0xD0000B1E   0x2D6BE       0xD0000F44   800A7298 Spark Advance
+0x2E128     curve       curve_dist_s8    8x1     1  0x2D72A       0xD00015D7   -             -            800A7830 
+0x2E130     curve       curve_dist_s8    8x1     1  0x2D72A       0xD00015D7   -             -            800A7830 
+0x2E180     map         map_dist_s8      16x15   1  0x2D66E       0xD0000B1E   0x2D6BE       0xD0000F44   800A72C8 Minimum Angle
+0x2E270     map         map_dist_s8      16x12   1  0x2D66E       0xD0000B1E   0x2D6A4       0xD0000F44   800A72C8 Minimum Angle
+0x2E330     map         map_dist_s8      16x12   1  0x2D66E       0xD0000B1E   0x2D6A4       0xD0000F44   800A72C8 Minimum Angle
+0x2E3F0     map         map_dist_s8      16x15   1  0x2D66E       0xD0000B1E   0x2D6BE       0xD0000F44   800A72C8 Minimum Angle
+0x2E561     KF_inline   KF_u8u8u8        10x10   1  -             0xD00017DF   -             0xD0001D51   800A7ADC 
+0x2E6D4     KL_inline   KL_u8u8          6x1     1  -             0xD00015D7   -             -            800919FE 
+0x2E938     KL_inline   KL_u8u8          10x1    1  -             0xD00017DF   -             -            8009317C,80093C5A 
+0x2E95E     KL_inline   KL_u16u16        6x1     2  -             0xD00024B0   -             -            80093588 
+0x2E99C     curve       curve_dist_u8    8x1     1  0x2E94F       0xD00017DF   -             -            80093588 
+
+Axes (shared breakpoint vectors)
+0x22A32 n=6  w=2 inputs=0xD0000FD6 pts=[10, 270, 600, 1000, 1400, 3500]
+0x22A40 n=5  w=1 inputs=0xD0001E1D pts=[11, 44, 64, 84, 118]
+0x24B68 n=10 w=2 inputs=0xD00024AC pts=[6554, 7782, 9011, 10240, 11469, 12698, 13926, 15139, 16384, 17613]
+0x24B7E n=16 w=1 inputs=0xD00015A4 pts=[0, 16, 32, 48, 64, 80, 96, 112, 128, 143, 159, 175, 191, 207, 230, 255]
+0x24B8F n=16 w=1 inputs=0xD00015A4 pts=[0, 16, 32, 48, 64, 80, 96, 112, 128, 143, 159, 175, 191, 207, 230, 255]
+0x24D3E n=16 w=1 inputs=- pts=[0, 16, 32, 48, 64, 80, 96, 112, 128, 143, 159, 175, 191, 207, 230, 255]
+0x28958 n=8  w=2 inputs=0xD0000B1E pts=[3200, 4000, 6000, 8000, 12000, 16000, 20000, 24000]
+0x2896A n=8  w=1 inputs=0xD0001D51 pts=[27, 40, 53, 67, 80, 93, 107, 120]
+0x2934E n=16 w=1 inputs=0xD00017DF pts=[20, 25, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160]
+0x2935F n=4  w=1 inputs=0xD0001D51 pts=[40, 60, 80, 100]
+0x29364 n=4  w=1 inputs=0xD0001D51 pts=[60, 80, 100, 120]
+0x29D06 n=16 w=1 inputs=0xD00017DF pts=[60, 71, 83, 88, 94, 100, 106, 110, 118, 125, 133, 138, 144, 150, 158, 163]
+0x29D18 n=12 w=2 inputs=0xD0000F44 pts=[853, 1280, 1707, 2133, 2347, 2560, 2773, 2987, 3200, 3413, 3840, 4267]
+0x29E45 n=6  w=1 inputs=0xD0001ECF pts=[0, 7, 13, 20, 27, 40]
+0x29E4C n=6  w=1 inputs=0xD00017DF pts=[19, 38, 64, 88, 114, 138]
+0x29E53 n=6  w=1 inputs=0xD0001D51 pts=[13, 27, 53, 80, 107, 120]
+0x29E5A n=8  w=1 inputs=0xD00015D7 pts=[23, 37, 51, 67, 91, 117, 157, 191]
+0x2A584 n=4  w=1 inputs=0xD0001CCF pts=[20, 100, 180, 200]
+0x2B258 n=11 w=2 inputs=0xD0000F44 pts=[427, 640, 853, 1067, 1280, 1707, 2133, 2560, 2987, 3413, 4267]
+0x2B270 n=14 w=2 inputs=0xD0000F44 pts=[213, 427, 640, 853, 1280, 1707, 2133, 2560, 2987, 3413, 4267, 5547, 6827, 8533]
+0x2C812 n=12 w=2 inputs=0xD0000B1E pts=[2400, 3120, 4000, 5000, 6000, 8000, 10000, 12000, 16000, 20000, 24000, 28000]
+0x2C82C n=16 w=2 inputs=0xD0000C62 pts=[0, 328, 5243, 7209, 9830, 13107, 16384, 19661, 22937, 26214, 32768, 39321, 45875, 52428, 58982, 65535]
+0x2CA5F n=6  w=1 inputs=0xD00017DF pts=[15, 20, 22, 25, 50, 100]
+0x2CF62 n=8  w=1 inputs=- pts=[36, 51, 69, 87, 105, 123, 141, 159]
+0x2CF6B n=8  w=1 inputs=0xD00017DF pts=[25, 31, 37, 50, 75, 100, 125, 158]
+0x2CF74 n=8  w=1 inputs=0xD0001DF3 pts=[24, 51, 64, 85, 109, 131, 157, 184]
+0x2CF7D n=8  w=1 inputs=0xD0001869 pts=[0, 13, 43, 71, 99, 128, 158, 168]
+0x2D2A6 n=4  w=1 inputs=0xD0000EEF pts=[19, 55, 78, 97]
+0x2D53E n=10 w=1 inputs=0xD000182C pts=[10, 23, 41, 64, 84, 107, 128, 163, 204, 254]
+0x2D549 n=6  w=1 inputs=0xD0001E19 pts=[140, 160, 180, 190, 196, 200]
+0x2D550 n=5  w=1 inputs=0xD0001D96 pts=[89, 115, 128, 140, 167]
+0x2D56E n=6  w=2 inputs=0xD0000FDC pts=[0, 10000, 20000, 30000, 45000, 65000]
+0x2D57C n=6  w=1 inputs=0xD0001D61 pts=[128, 141, 166, 192, 218, 255]
+0x2D584 n=6  w=2 inputs=0xD0000D22 pts=[2867, 3277, 3645, 3891, 4096, 4669]
+0x2D592 n=4  w=2 inputs=0xD0000E60 pts=[3277, 6554, 16384, 22938]
+0x2D59C n=5  w=1 inputs=0xD0001D4F pts=[7, 9, 10, 13, 15]
+0x2D5A2 n=5  w=1 inputs=0xD0001D4F pts=[3, 8, 15, 25, 38]
+0x2D5A8 n=6  w=1 inputs=0xD0001D4F pts=[3, 6, 13, 25, 50, 125]
+0x2D5B0 n=6  w=2 inputs=0xD0000F34 pts=[100, 400, 800, 1200, 2000, 2800]
+0x2D5BE n=7  w=2 inputs=0xD0000F34 pts=[100, 400, 800, 1200, 1600, 2200, 2800]
+0x2D5CE n=8  w=1 inputs=0xD0001D4F pts=[2, 5, 8, 18, 20, 30, 40, 50]
+0x2D5DE n=5  w=1 inputs=0xD00017DF pts=[50, 55, 60, 65, 75]
+0x2D5E4 n=6  w=1 inputs=0xD00017DF pts=[20, 38, 50, 75, 100, 150]
+0x2D5EB n=6  w=1 inputs=0xD00017DF pts=[35, 45, 55, 65, 80, 95]
+0x2D5F2 n=6  w=1 inputs=0xD00017DF pts=[16, 19, 21, 23, 33, 43]
+0x2D5FA n=6  w=2 inputs=0xD0000B1E pts=[3200, 4000, 8800, 14000, 18000, 24000]
+0x2D608 n=6  w=2 inputs=0xD0000B1E pts=[4000, 8000, 12000, 16000, 20000, 24000]
+0x2D616 n=7  w=1 inputs=0xD00017DF pts=[20, 30, 40, 50, 65, 80, 105]
+0x2D61E n=7  w=1 inputs=0xD00017DF pts=[20, 35, 45, 55, 65, 80, 95]
+0x2D626 n=8  w=1 inputs=0xD00017DF pts=[20, 38, 45, 50, 60, 70, 88, 100]
+0x2D62F n=8  w=1 inputs=0xD00017DF pts=[20, 25, 30, 38, 45, 50, 75, 155]
+0x2D638 n=8  w=1 inputs=0xD00017DF pts=[10, 20, 25, 38, 50, 75, 100, 125]
+0x2D641 n=10 w=1 inputs=0xD00017DF pts=[15, 20, 25, 35, 45, 60, 75, 88, 100, 125]
+0x2D64C n=16 w=2 inputs=0xD0000B1E pts=[2400, 3200, 4000, 4800, 6400, 8000, 9600, 11200, 12800, 14400, 16000, 17600, 19200, 20800, 22400, 24000]
+0x2D66E n=16 w=2 inputs=0xD0000B1E pts=[2400, 3120, 3600, 4000, 5000, 6080, 7000, 8000, 10080, 12000, 14080, 16000, 18080, 20000, 22080, 24000]
+0x2D690 n=5  w=1 inputs=0xD0001D99 pts=[0, 6, 16, 32, 160]
+0x2D696 n=6  w=1 inputs=0xD0001D51 pts=[20, 27, 40, 53, 67, 87]
+0x2D69D n=6  w=1 inputs=0xD0001D51 pts=[20, 27, 40, 53, 67, 87]
+0x2D6A4 n=12 w=2 inputs=0xD0000F44 pts=[427, 640, 853, 1067, 1280, 1707, 2133, 2560, 2987, 3413, 3627, 4267]
+0x2D6BE n=15 w=2 inputs=0xD0000F44 pts=[427, 640, 853, 1067, 1280, 1707, 2133, 2560, 2987, 3413, 3627, 3840, 4267, 4907, 5547]
+0x2D6DE n=6  w=1 inputs=0xD00015CD pts=[20, 40, 60, 93, 107, 133]
+0x2D6E5 n=7  w=1 inputs=0xD0001E1C pts=[4, 8, 10, 12, 14, 17, 26]
+0x2D6ED n=7  w=1 inputs=0xD0001E20 pts=[4, 8, 10, 12, 14, 22, 26]
+0x2D6F6 n=4  w=2 inputs=0xD00016C0 pts=[37, 64, 91, 117]
+0x2D700 n=6  w=1 inputs=0xD00016C0 pts=[131, 144, 157, 171, 184, 224]
+0x2D707 n=4  w=1 inputs=0xD00015D7 pts=[24, 51, 84, 184]
+0x2D70C n=5  w=1 inputs=0xD00015D7 pts=[24, 51, 64, 91, 171]
+0x2D712 n=6  w=1 inputs=0xD00015D7 pts=[24, 64, 91, 117, 157, 184]
+0x2D719 n=7  w=1 inputs=0xD00015DB pts=[24, 51, 64, 77, 91, 108, 171]
+0x2D721 n=8  w=1 inputs=0xD00015D7 pts=[24, 51, 64, 91, 117, 144, 171, 184]
+0x2D72A n=8  w=1 inputs=0xD00015D7 pts=[24, 37, 64, 91, 117, 157, 184, 255]
+0x2D733 n=9  w=1 inputs=0xD00015D7 pts=[24, 44, 64, 77, 91, 117, 144, 171, 184]
+0x2D73D n=10 w=1 inputs=0xD00015D7 pts=[37, 44, 51, 64, 77, 91, 117, 144, 197, 217]
+0x2D748 n=12 w=1 inputs=0xD00015D7 pts=[24, 31, 37, 44, 54, 64, 77, 91, 104, 144, 171, 184]
+0x2D755 n=8  w=1 inputs=0xD00015DB pts=[24, 31, 37, 51, 64, 89, 117, 171]
+0x2D75E n=12 w=1 inputs=0xD00015DB pts=[24, 31, 37, 44, 51, 64, 77, 91, 104, 118, 144, 184]
+0x2D76B n=6  w=1 inputs=0xD0001533 pts=[10, 50, 100, 150, 200, 250]
+0x2D772 n=3  w=1 inputs=- pts=[60, 115, 179]
+0x2D776 n=3  w=1 inputs=0xD0001D53 pts=[60, 115, 179]
+0x2D77A n=4  w=1 inputs=0xD0001D53 pts=[36, 84, 146, 212]
+0x2D77F n=4  w=1 inputs=0xD0001D53 pts=[36, 84, 146, 212]
+0x2D784 n=8  w=1 inputs=0xD0001D53 pts=[26, 36, 59, 82, 108, 136, 166, 197]
+0x2D78D n=8  w=1 inputs=0xD0000E12 pts=[26, 36, 59, 82, 108, 136, 166, 197]
+0x2D796 n=4  w=1 inputs=0xD00017DF pts=[63, 88, 113, 138]
+0x2D79B n=4  w=1 inputs=0xD00017DF pts=[63, 88, 113, 138]
+0x2D7A0 n=5  w=1 inputs=0xD00017DF pts=[50, 75, 100, 125, 150]
+0x2D7A6 n=5  w=1 inputs=0xD00017DF pts=[50, 75, 100, 125, 150]
+0x2D7AC n=8  w=1 inputs=#0x1,0xD00017DF pts=[53, 68, 81, 94, 105, 115, 125, 135]
+0x2D7B5 n=8  w=1 inputs=#0x1,0xD00017DF pts=[53, 68, 81, 94, 105, 115, 125, 135]
+0x2D7BE n=8  w=1 inputs=0xD00017DF pts=[20, 30, 45, 60, 75, 95, 115, 140]
+0x2D7C7 n=8  w=1 inputs=0xD00017DF pts=[20, 30, 45, 60, 75, 95, 115, 140]
+0x2D7D0 n=9  w=1 inputs=0xD00017DF pts=[45, 60, 75, 88, 100, 110, 120, 130, 140]
+0x2D7DA n=9  w=1 inputs=0xD00017DF pts=[45, 60, 75, 88, 100, 110, 120, 130, 140]
+0x2D898 n=16 w=1 inputs=0xD00017DF pts=[10, 20, 30, 50, 70, 80, 100, 120, 130, 150, 180, 200, 210, 220, 230, 250]
+0x2DB3A n=3  w=2 inputs=0xD0000F44 pts=[0, 20, 40]
+0x2DCDC n=16 w=1 inputs=0xD00017DF pts=[10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160]
+0x2DCED n=16 w=1 inputs=0xD00015D7 pts=[11, 27, 43, 59, 75, 91, 107, 123, 139, 155, 171, 187, 203, 219, 235, 251]
+0x2DCFE n=8  w=1 inputs=0xD0001874 pts=[55, 75, 89, 109, 125, 135, 160, 178]
+0x2DD07 n=16 w=1 inputs=0xD0001874 pts=[60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200, 210]
+0x2E50A n=4  w=2 inputs=0xD0000B1E pts=[4000, 5200, 6400, 7200]
+0x2E94F n=8  w=1 inputs=0xD00017DF pts=[20, 25, 35, 50, 75, 100, 125, 150]

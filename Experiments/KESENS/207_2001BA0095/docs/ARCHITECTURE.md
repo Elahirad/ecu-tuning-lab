@@ -1,0 +1,153 @@
+# KESENS 207 2001BA0095: hardware, memory map and lookup library
+
+
+## 1. Architecture: confirmed TriCore
+
+| Evidence | Finding |
+|---|---|
+| Instruction stream | Decodes cleanly as **TriCore TC1.3.1** (capstone `CS_MODE_TRICORE_131`): `MFCR/MTCR`, `ISYNC`, `BISR`, `CALL`, `LOOP`, `DVSTEP`, 16/32-bit mixed encoding |
+| Boot ID string @ `0xBE50` | `ME1788 SB_V00.12.01    /1728`: Bosch **ME17.8.8** start-up block for an Infineon **TC1728** |
+| Flash size | 1.5 MB (0x180000), which matches the TC1728's 1.5 MB PFlash |
+| SFR accesses | `0xF00005F0/F4` = WDT_CON0/1 (ENDINIT sequence), `0xF0000210` = STM, i.e. AUDO-family SCU/STM |
+| Memories used | DSPR (data RAM) `0xD000xxxx`, PSPR (code RAM) `0xD400xxxx`, PFlash `0x8000xxxx` (cached) / `0xA000xxxx` (uncached) |
+| OS string @ `0x450A1` | `ERCOSEK V4.3.7 TriCore_g (c)ETAS Sep 2 2005`, the ETAS ERCOSek OSEK RTOS used in Bosch EDC/ME17 |
+| Vehicle ID @ `0x292D8` | `TU5JP4IK010250802001BA0095`: PSA **TU5JP4** 1.6 16V engine, IK part no. `IK01025080`, SW `2001BA0095` (Peugeot 207, Iran Khodro) |
+
+The attached TC1.3 architecture overview is the correct core manual. The TC1728 uses
+TC1.3.1, a minor revision of the TC1.3 core. For peripheral addresses, use the
+**TC1728 / TC1724 User's Manual (AUDO Future family)**.
+
+## 2. Flash memory map (file offset = address - 0x80000000)
+
+| File range | Address | Content |
+|---|---|---|
+| `0x00000-0x0BFFF` | `0x80000000` | **Boot block** (Bosch "SB" = start-up block): reset code, CAN/flash loader, CRC check of the other segments. Code for flashing runs from PSPR at `0xD4000000`. |
+| `0x0C000-0x1FFFF` | | erased (0xFF) |
+| `0x20000-0x3FFFF` | `0x80020000` | **Calibration (data) segment**. All maps live here, mainly `0x22000-0x2F000`. |
+| `0x40000-0xFFFFF` | `0x80040000` | **Application software** (ASW + BSW + ERCOSek) |
+| `0x100000-0x17FFFF` | | all 0x00 (not used / not read) |
+
+### Segment header (at the start of each segment)
+```
++0x00  header size (0x10/0x40/0x60)      +0x08  segment start / entry info
++0x30  descriptors, 0x20 bytes each:
+       +0x00 value (CRC compensation word for the first descriptor)
+       +0x04 type   (bit 0x40000 = range not CRC protected)
+       +0x08 start  +0x0C end (inclusive)
+       +0x10 0xFADECAFE  +0x14 0xCAFEAFFE  (markers)
+segment end: <compensation word> 0xDEADBEEF
+```
+The application header at `0x80040010` holds a pointer to `0x800435A0`, and the word stored
+there is the **application entry `0x8009AD24`**.
+
+### Checksum (fully solved, see `checksum.py` in the tools)
+The boot block routine `0x800016BE` is a reflected CRC-32 (poly `0xEDB88320`) seeded with
+`0xFADECAFE`. A block is valid when `CRC == 0xCAFEAFFE`. Each block contains a
+**compensation word** that forces this result. That word is at header+0x30 for headers
+and in the last 4 bytes of the range (just before `DEADBEEF`) for data ranges.
+
+```
+zlib.crc32(block, ~0xFADECAFE & 0xFFFFFFFF) == 0xCAFEAFFE
+```
+
+Result for this dump:
+
+| Range | Status |
+|---|---|
+| boot `0x00000-0x0BEFB` | OK |
+| boot info `0x0BF00-0x0BFDF` | OK |
+| all three headers | OK |
+| application `0x40000-0xFFEFF` | OK |
+| **calibration `0x20000-0x3FEFF`** | **BAD** |
+
+The calibration data in this file was changed after the checksum was set (a tuned or edited file?).
+`python checksum.py in.bin out.bin --fix` writes a corrected copy. It never overwrites the input.
+
+The application also runs a background CRC monitor (`0x800C7B90` → `crc32_update`
+`0x800C7D38`, table at `0x80041974`), but in this build it covers only small ranges.
+
+## 3. Start-up and run-time structure
+
+* **Boot reset code** at `0x80000078`: reads the PC, relocates, builds the CSA list (FCX/LCX),
+  sets BTV=`0x80000200`. It later moves BIV/BTV to PSPR (`0xD4000000` / `0xD4005B00`) for the
+  flash loader.
+* **Application `_start`** at `0x8009AD24` sets the global address registers:
+
+  | Register | Value | Use |
+  |---|---|---|
+  | A0 | `0xD0002BA8` | small-data RAM base |
+  | A1 | `0x8004F100` | small constant data |
+  | A8 | `0` | |
+  | A9 | `0x800C9EA0` | **calibration pointer table** (288 pointers into `0x8002xxxx`). Code reads calibrations as `ld.a aX,[a9]#n*4` and then offsets from that pointer. |
+
+  It then builds the CSA, sets **BIV = `0x80050000`**, copies `.data`, and copies the
+  interpolation library to PSPR.
+* **Interrupt vector table** at `0x80050000`: 32-byte slots, `bisr #prio; j isr_body`,
+  priorities 1..63.
+* **PSPR code image**: flash `0x80047AA0` (0xEF4 bytes) is copied to `0xD4000000`. Stubs at
+  `0x800B81C4..` jump into it (`movh.a a2,#0xd400; lea; ji a2`).
+* **OS**: ERCOSek. About 1,600 of the ~2,900 functions found have no direct caller. They
+  are processes/tasks started through OS configuration tables.
+
+## 4. Interpolation / map library (Bosch-style "shared axes")
+
+| Address | Name | Arguments |
+|---|---|---|
+| `0x800B8A0E` / `0x800B8A88` | axis search u8 / u16 | a4=`[n][pts]`, d4=input, d5=last result → d2=`idx<<16 \| frac` |
+| `0x800B8C18/C36/C58/C7A` | curve from axis result (u8/u16/s8/s16) | a4=values, d4=axis result |
+| `0x800B8C98/CE8/D48/DA0` | map from 2 axis results (u8/u16/s8/s16) | a4=values, d4=nX, d5=X result, d6=Y result |
+| `0x800B81F4/81E8/823C/826C` | full curve (KL) u8/u16/s16/s8 | a4=`[n][axis][values]`, d4=input |
+| `0x800B8200`, `0x800B8260`, `0x800B886A` | full map (KF) u8 / s16 / u16 | a4=`[nx][ny][xaxis][yaxis][values]`, d4,d5 = inputs |
+| `0x800B848C..84E0` | division helpers | |
+| `0x800B8574/85C4` | PT1 low-pass filter | |
+
+Map data layout for u16 maps: `u16 nx, u16 ny, u16 X[nx], u16 Y[ny], Z[nx*ny]`, with cell (ix, iy) at `Z[ix*ny + iy]`: the Y axis runs fastest.
+Example: **Throttle** at `0x24D92` = `16, 8, X@0x24D96, Y@0x24DB6, Z@0x24DC6`.
+
+## 5. Calibration catalogue (`../re tools and setup/out/calibration_catalog.txt`)
+
+Following every library call site found **496 calibration objects** and **101 shared axes**,
+each with its element type, dimensions, axes, RAM input variables and the functions that use it.
+All 31 mappack entries are referenced by code. Fourteen mappack map names are matched
+directly to a library call. The rest are read by custom code; see `map_xref.py` for exact
+reference sites.
+
+| Mappack map | Data (file) | Used in | Inputs |
+|---|---|---|---|
+| Pedal Characteristic ×7 | `0x2BD92..0x2C692` | `0x8009E488` | X = pedal `D0000C62`, Y = rpm `D0000B1E`, selector `D000149E` |
+| Throttle | `0x24DC6` | `0x80063C18`, `0x80066C60` | |
+| Torque | `0x2AFE8` | `0x8009C6A2`, `0x8009E2E2` | rpm, `D0000820` |
+| Spark Advance | `0x2E018` (the real spark map) | `0x800A7298` | rpm × load |
+| Spark Advance | `0x2B1A8` (torque model's optimum angle; does not move the spark) | `0x8009C6A2` | rpm × load |
+| Minimum Angle ×4 | `0x2E180..0x2E3F0` | `0x800A72C8` | rpm × load |
+| Lambda (component protection) | `0x29C46` | `0x80094EE2` | load × rpm/40 |
+| Dwell Time | `0x2DD1A` | `0x800A6F8C` | ubatt × rpm/40 |
+| Engine Load | `0x2BA6E` | `0x8009DB88` | rpm |
+| Drag Torque | `0x2CAC0` | `0x8009E9C2` | rpm × load |
+
+### RAM variables identified from axis breakpoints (scales are inferred)
+
+| Address | Meaning | Scale |
+|---|---|---|
+| `0xD0000B1E` | engine speed | 0.25 rpm/bit |
+| `0xD0000F44` | load / relative air charge | ≈ 42.67 bits per % |
+| `0xD0000C62` | pedal position | 0..65535 = 0..100 % |
+| `0xD00017DF` | engine speed byte, rpm/40 (= nmot_raw/160, 0x80086346) | verified |
+| `0xD0001874` | battery voltage (probable) | 0.1 V/bit |
+
+## 6. Files and tools
+
+See [../re tools and setup/README.md](../re%20tools%20and%20setup/README.md).
+
+## 7. Limits / open points
+
+* Function discovery uses recursive descent plus a pointer-table scan, so a few false
+  positives or missed functions are possible.
+* RAM variable names and scales come from axis breakpoints. Confirm them with a live data log.
+* The ERCOSek task table (task IDs, periods 1/10/100 ms etc.) has not been decoded yet.
+* The boot reset entry assumes `0x80000078`. The exact TC1728 BootROM start-address header was not checked.
+
+## 8. Version comparison (old build 2001B30083)
+See [REV_LIMITER.md](REV_LIMITER.md). Tools: `KBIN=..\KESENS_207_2001B30083.bin python run_all.py`,
+`fdiff.py` (function matching), `caldiff.py` (semantic calibration diff → `../re tools and setup/out/cal_diff.txt`),
+`fshow.py` (diff one function), `nscan.py` (engine-speed vs calibration compares).

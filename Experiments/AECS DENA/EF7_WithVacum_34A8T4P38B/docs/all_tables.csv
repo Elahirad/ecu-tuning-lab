@@ -1,0 +1,1222 @@
+﻿address,old_build_address,type,nx,ny,x_input,y_input,x_axis_address,y_axis_address,area,name,scale,confidence,size_uncertain,layout_guessed,read_by
+0x2005D,,u8,7,1,?,,,,sens,,raw,unknown,,,10FC06
+0x200BE,,s16,27,1,RAM 4000D786,,0x20066,,sens,Coolant sensor curve,×0.0078125 °C,probable,,,10C70C 10C84C
+0x200F6,,s16,27,1,?,,0x20066,,sens,Coolant sensor curve 2,×0.0078125 °C,probable,,,10C84C
+0x2012E,,u16,17,1,Engine speed,,0xF1434,,sens,,raw,unknown,,,10D278
+0x20154,,u16,17,1,Coolant temp 2,,,,sens,,raw,unknown,,,1122A0
+0x2018A,,u16,7,1,Coolant temp 2,,0x2017A,,sens,,raw,unknown,,,10D43C
+0x2019A,,u16,7,1,?,,,,sens,,raw,unknown,,1,10D59C
+0x201AA,,s16,21,1,?,,,,sens,Intake air sensor curve,×0.0078125 °C,probable,,,10F190 10F254
+0x201D6,,u16,17,1,?,,,,sens,,raw,unknown,,1,10F190 10F254
+0x20200,,s16,21,1,?,,,,sens,Temperature sensor curve 1,×0.0078125 °C,probable,,,10BEB0 10BF78
+0x2022C,,u16,17,1,?,,,,sens,,raw,unknown,,1,10BEB0 10BF78
+0x20250,,u16,17,1,?,,,,sens,,raw,unknown,,1,10BEB0 10BF78
+0x20274,,s16,21,1,?,,,,sens,Temperature sensor curve 2,×0.0078125 °C,probable,,,10BEB0 10BF78
+0x202A3,,s8,5,6,Time since start,Intake air temp,,,sens,,raw,unknown,,,10C76A
+0x202C4,,u16,9,1,Pedal or throttle,,,,sens,,raw,unknown,,,113FF0
+0x202EE,,u16,6,1,Barometric pressure,,0x202E0,,sens,,raw,unknown,,,10C33C
+0x2034A,,s16,9,1,RAM 4000547C,,,,sens,,raw,unknown,,,113070
+0x203C4,,u16,33,1,RAM 4000527E,,0x20380,,sens,,raw,unknown,,,AF6DE 10EAD8
+0x20408,,u16,17,1,RAM 400052DC,,,,sens,,raw,unknown,,,10FD28
+0x2042C,,u16,11,1,Battery voltage,,,,sens,,raw,unknown,,,10EAD8 10EBD8
+0x20468,,u16,17,1,Coolant temp,,0x2048C,,sens,,raw,unknown,,,10FDBE
+0x204BC,,u16,12,1,Barometric pressure,,,,sens,,raw,unknown,,,110A9C 110B18
+0x204F0,,u16,6,4,Engine speed,Pedal or throttle,0x204D6,0x204E4,sens,,raw,unknown,,,11091C
+0x2053C,,u16,17,1,Coolant temp,,,,sens,,raw,unknown,,,1122A0
+0x20560,,u16,17,1,Coolant temp,,,,sens,,raw,unknown,,,1122A0
+0x20584,,s16,17,1,Coolant temp 2,,,,sens,,raw,unknown,,,1122A0
+0x20676,,s16,21,1,RAM 40005202,,0x2064A,,sens,Temperature sensor curve 4,×0.0078125 °C,probable,,,158394 1583E8
+0x206C4,,s16,17,1,?,,,,sens,Temperature sensor curve 3,×0.0078125 °C,probable,,,10B952
+0x20738,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,B5C68
+0x2075C,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,B4BD0 BC5FC BCFB8
+0x20784,,u16,9,17,Cam position,Coolant temp,,0x24810,fuel,,raw,unknown,,,BD02C
+0x208DE,,u16,17,1,?,,,,fuel,,raw,unknown,,1,B4C68
+0x20902,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,B4C68
+0x2092D,,u8,7,9,Barometric pressure,Coolant temp,,,fuel,Altitude fuel factor,×0.0078125 ×,probable,,,B5498
+0x2096E,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,B52B8
+0x20992,,u16,9,1,?,,,,fuel,,raw,unknown,,,BCBF8
+0x209A6,,u16,9,1,?,,,,fuel,,raw,unknown,,,BCBF8
+0x209C8,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,BC7EA
+0x209EC,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,BC7EA
+0x20A10,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,BC7EA
+0x20A3C,,u16,2,9,?,RAM 40003FA4,,0xB24A6,fuel,,raw,unknown,,,B7A5C
+0x20A66,,u16,17,1,Coolant temp 2,,,,fuel,Power enrichment pedal offset (mappack),raw,probable,,,B4824
+0x20A92,,u16,17,1,Engine speed,,,,fuel,Hot-engine AFR,×0.000488281 AFR,traced,,,B5ADC
+0x20AB8,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,BC8E6
+0x20ADC,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,BC8E6
+0x20B00,,u16,17,1,Coolant temp,,0x24810,,fuel,,raw,unknown,,,BC8E6
+0x20B4B,,u8,17,17,RAM 40003FDC,Coolant temp,0x20B26,0x20712,fuel,After-start AFR,×0.125 AFR,traced,,,BC5FC BC784
+0x20C8A,,u16,5,5,Engine speed,Load,0x20C7C,0x20C70,fuel,Alternate AFR cap,×0.000488281 AFR,traced,,,B5ADC
+0x20CE0,,u16,6,5,Engine speed,Coolant temp,0x20CD0,0x20CC4,fuel,Richest AFR allowed,×0.000488281 AFR,traced,,,BCE94 14EBB4
+0x20D5C,,u16,17,1,RAM 40003E86,,,,fuel,,raw,unknown,,,B6826
+0x20F2C,,u16,17,1,Battery voltage,,,,fuel,,raw,unknown,,,B4FBC
+0x215FC,,u16,25,1,RAM 40003E1C,,,,fuel,,raw,unknown,,,B74C6
+0x21630,,u16,7,1,Barometric pressure,,,,fuel,,raw,unknown,,,B74C6
+0x21640,,u16,25,1,RAM 40003E1C,,,,fuel,,raw,unknown,,,B74C6
+0x21674,,u16,9,1,Manifold pressure,,,,fuel,,raw,unknown,,,B74C6
+0x2168A,,u16,15,5,Coolant temp,Time since start,,,fuel,,raw,unknown,,,B74C6
+0x21835,,u8,26,4,?,?,,,fuel,,raw,unknown,,1,B7110
+0x218A2,,s16,9,7,Engine speed,Coolant temp,,,fuel,,raw,unknown,,,B9E3C
+0x21924,,s16,9,7,Engine speed,Coolant temp,,,fuel,,raw,unknown,,,B9E3C
+0x219A6,,u16,9,1,Engine speed,,,,fuel,,raw,unknown,,,B9E3C
+0x219BA,,u16,9,1,Engine speed,,,,fuel,,raw,unknown,,,B9E3C
+0x219CE,,u16,9,1,?,,,,fuel,,raw,unknown,,1,B9E3C
+0x219E2,,u16,9,1,?,,,,fuel,,raw,unknown,,,B9E3C
+0x219F6,,u16,9,1,Engine speed,,,,fuel,,raw,unknown,,,B9E3C
+0x21A0A,,u16,9,1,Engine speed,,,,fuel,,raw,unknown,,,B9E3C
+0x21A3B,,u8,3,6,Coolant temp 2,Intake air temp,0x21A32,0x21A24,trans,,raw,unknown,,,BA3BC
+0x21A71,,u8,8,6,RAM 4000540C,Intake air temp,0x21A5E,0x21A50,trans,,raw,unknown,,,BA3BC
+0x21AA4,,u8,4,7,Coolant temp 2,RAM 40004562,0x21AD2,0x21AC2,trans,,raw,unknown,,,BA3BC
+0x21AF6,,u16,12,1,Coolant temp 2,,0x21ADC,,trans,,raw,unknown,,,BA3BC
+0x21B11,,u8,24,12,RAM 4000540C,Coolant temp 2,0x21C34,0x21ADC,trans,,raw,unknown,,,BA3BC
+0x21C70,,u8,4,1,Barometric pressure,,0x21C66,,trans,,raw,unknown,,,BA3BC
+0x21C76,,u8,6,1,RAM 40004C44,,0x21C7E,,trans,,raw,unknown,,,BA628
+0x21C8C,,u8,9,1,Coolant temp,,0x21C98,,trans,,raw,unknown,,,BA8DC
+0x21CAC,,u8,9,1,Coolant temp,,0x21C98,,trans,,raw,unknown,,,BA8DC
+0x21CF9,,u8,12,12,Coolant temp,Coolant temp 2,0x21D8C,0x21DA6,trans,,raw,unknown,,,BA6E8
+0x21DC1,,u8,6,6,RAM 40003010,Engine speed,0x21DF6,0x21DE8,trans,,raw,unknown,,,BA628
+0x21E05,,u8,6,8,RAM 40003010,Coolant temp 2,0x21DF6,0x21E38,trans,,raw,unknown,,,BA628
+0x21E4A,,u8,4,1,Barometric pressure,,0x21C66,,trans,,raw,unknown,,,BA6E8
+0x21E51,,u8,8,8,Coolant temp 2,RAM 40004562,0x21E38,0x21E94,trans,,raw,unknown,,,BA6E8
+0x21EA6,,u8,12,1,Coolant temp 2,,0x21DA6,,trans,,raw,unknown,,,BA6E8
+0x21EB5,,u8,3,6,Coolant temp,Intake air temp,0x21ED8,0x21ECA,trans,,raw,unknown,,,BA6E8
+0x21EE0,,u8,12,1,Coolant temp 2,,0x21DA6,,trans,,raw,unknown,,,BA6E8
+0x21EEE,,u8,12,1,Coolant temp 2,,0x21DA6,,trans,,raw,unknown,,,BA6E8
+0x21EFC,,u16,12,1,Coolant temp 2,,0x21DA6,,trans,,raw,unknown,,,BA6E8
+0x21F16,,u16,12,1,Coolant temp 2,,0x21DA6,,trans,,raw,unknown,,,BA6E8
+0x21F30,,u16,12,1,Coolant temp 2,,0x21DA6,,trans,,raw,unknown,,,BA6E8
+0x21F4A,,u16,6,1,Intake air temp,,0x21F66,,trans,,raw,unknown,,,BA6E8
+0x21F58,,u16,6,1,Intake air temp,,0x21F66,,trans,,raw,unknown,,,BA6E8
+0x21F7E,,s16,8,1,RAM 40001AA8,,0x21F90,,trans,,raw,unknown,,,BA3BC
+0x21FA2,,s16,3,1,Coolant temp,,0x21FAA,,trans,,raw,unknown,,,BA3BC
+0x21FD0,,u8,12,1,Coolant temp,,0x21FB6,,trans,,raw,unknown,,,BA6E8
+0x21FDE,,u8,12,1,Coolant temp,,0x21FB6,,trans,,raw,unknown,,,BA6E8
+0x21FEC,,u8,12,1,Coolant temp,,0x21FB6,,trans,,raw,unknown,,,BA6E8
+0x21FFC,,s16,17,1,Coolant temp,,,,trans,,raw,unknown,,,B27EE 14F52C 14F93C
+0x2214C,,u16,17,1,Engine speed,,,,trans,,raw,unknown,,,B88CE
+0x22178,,u16,8,8,Engine speed,RAM 4000303C,0x22136,0x22124,trans,,raw,unknown,,,B7B80
+0x22200,,u16,8,8,Engine speed,RAM 4000303C,0x22056,0x22032,trans,,raw,unknown,,,B80F0
+0x22284,,u16,8,8,Engine speed,RAM 4000303C,0x22044,0x22020,trans,,raw,unknown,,,B813E
+0x22308,,u16,8,8,Engine speed,RAM 4000303C,0x22056,0x22032,trans,,raw,unknown,,,B818C
+0x2238C,,u16,8,8,Engine speed,RAM 4000303C,0x22044,0x22020,trans,,raw,unknown,,,B81DA
+0x22410,,u16,8,8,?,?,,,trans,,raw,unknown,,1,B7CB2
+0x22494,,u16,8,8,?,?,,,trans,,raw,unknown,,1,B7E04
+0x22518,,u16,8,8,Engine speed,RAM 4000303C,0x22056,0x22032,trans,,raw,unknown,,,B7D42
+0x2259C,,u16,8,8,Engine speed,RAM 4000303C,0x22056,0x22032,trans,,raw,unknown,,,B7E94
+0x22620,,u16,8,8,?,RAM 4000303C,0x22044,0x22020,trans,,raw,unknown,,,B7CB2
+0x226A4,,u16,8,8,?,RAM 4000303C,0x22044,0x22020,trans,,raw,unknown,,,B7E04
+0x22728,,u16,8,8,?,RAM 4000303C,0x22044,0x22020,trans,,raw,unknown,,,B7D42
+0x227AC,,u16,8,8,?,RAM 4000303C,0x22044,0x22020,trans,,raw,unknown,,,B7E94
+0x2282E,,u16,11,1,Coolant temp,,0x22068,,trans,,raw,unknown,,,B802E
+0x22846,,u16,11,1,Coolant temp,,0x22068,,trans,,raw,unknown,,,B802E
+0x22864,,u16,6,1,RAM 40003E90,,0x22080,,trans,,raw,unknown,,,B876C
+0x22872,,u16,6,1,Pressure 3428,,0x2208E,,trans,,raw,unknown,,,B876C
+0x228A0,,u16,4,4,Engine speed,RAM 4000303C,0x220A6,0x2209C,trans,,raw,unknown,,,B8D1C
+0x228CA,,s16,12,1,RAM 40003EB8,,0x220B0,,trans,,raw,unknown,,,B8D1C
+0x228E4,,u16,6,1,RAM 4000303C,,0x220CA,,trans,,raw,unknown,,,B8D1C
+0x228F6,,u16,6,1,RAM 4000303C,,0x220D8,,trans,,raw,unknown,,,B8D1C
+0x22904,,s16,12,1,RAM 40003EB8,,0x220E6,,trans,,raw,unknown,,,B8D1C
+0x22924,,u16,8,8,Engine speed,RAM 4000303C,0x22112,0x22100,trans,,raw,unknown,,,B8D1C
+0x229A6,,u16,9,1,RAM 40003E56,,0x22A6A,,fuel,,raw,unknown,,,B82A8
+0x229BA,,u16,9,1,?,,,,fuel,,raw,unknown,,1,B82A8
+0x229CE,,u16,9,1,?,,,,fuel,,raw,unknown,,,B82A8
+0x229E2,,u16,9,1,RAM 40003E56,,0x22A6A,,fuel,,raw,unknown,,,B82A8
+0x22A42,,u16,9,1,Coolant temp,,,,fuel,,raw,unknown,,,B7D42 B7E94
+0x22A56,,u16,9,1,?,,,,fuel,,raw,unknown,,1,B7D42 B7E94
+0x22A92,,u16,17,1,Coolant temp 2,,,,fuel,,raw,unknown,,,B2A64
+0x22AE4,,u16,9,19,?,Manifold pressure,,,fuel,,raw,unknown,,,B89E4
+0x22C3E,,u16,9,19,?,Manifold pressure,,,fuel,,raw,unknown,,,B89E4
+0x22DA4,,u16,6,1,Coolant temp,,0x22D96,,fuel,,raw,unknown,,,B89E4
+0x22DB2,,u16,6,1,Coolant temp,,0x22D96,,fuel,,raw,unknown,,,B89E4
+0x22DC6,,u8,5,1,?,,,,fuel,,raw,unknown,,,B32E6
+0x22DCD,,u8,5,1,?,,,,fuel,,raw,unknown,,,B32E6
+0x22DD4,,u8,5,1,Coolant temp,,0x22EDE,,fuel,,raw,unknown,,,B32E6
+0x22DE2,,u16,17,1,Engine speed,,,,fuel,,raw,unknown,,,B3250
+0x22E1C,,u16,5,1,Engine speed,,0x22E10,,fuel,,raw,unknown,,,B3B8A
+0x22EBE,,u16,7,1,RAM 40003CAA,,0x22ECE,,fuel,,raw,unknown,,,B4074
+0x22EFA,,u16,15,1,RAM 400053CC,,0x22F1A,,fuel,,raw,unknown,,,B4074
+0x22F4F,,u8,8,7,?,?,,,fuel,,raw,unknown,,1,B34C4
+0x22F8A,,u8,8,7,?,?,,,fuel,,raw,unknown,,1,B33C2
+0x22FC5,,u8,8,7,?,?,,,fuel,,raw,unknown,,1,B33C2
+0x2300A,,u16,4,1,Coolant temp,,0x23000,,fuel,,raw,unknown,,,B3A2E
+0x23024,,u16,7,1,Coolant temp,,0x22EEA,,fuel,Overrun speed threshold A,×0.125 rpm,probable,,,B33C2
+0x23034,,u16,7,1,?,,,,fuel,Overrun speed threshold B,×0.125 rpm,probable,,,B33C2
+0x23050,,u8,8,7,?,?,,,fuel,,raw,unknown,,1,B34C4
+0x2308D,,u8,8,7,?,?,,,fuel,,raw,unknown,,1,B33C2
+0x230DC,,u16,6,1,Coolant temp 2,,0x230CE,,fuel,,raw,unknown,,,B36F6
+0x230EC,,u8,17,1,Coolant temp,,0x241D8,,fuel,,raw,unknown,,,B9648
+0x23100,,u8,17,6,Coolant temp,Engine speed,0x241D8,,fuel,,raw,unknown,,,B9648
+0x23182,,u8,2,4,?,?,,,fuel,,raw,unknown,,1,B7320
+0x2319E,,u16,9,1,Coolant temp,,,,fuel,,raw,unknown,,,BBB58 BC0FC
+0x231B2,,u16,9,1,Coolant temp,,,,fuel,,raw,unknown,,,BBB58 BC0FC
+0x231C6,,s16,9,1,Coolant temp,,,,fuel,,raw,unknown,,,BBB58 BC2C4
+0x231DA,,s16,9,1,Coolant temp,,,,fuel,,raw,unknown,,,BBB58 BC2C4
+0x23244,,u16,15,25,Engine speed,?,0x231EE,0x2320E,fuel,Injection timing offset 1,raw,probable,,,BBB58 BC2C4
+0x23536,,u16,15,25,Engine speed,?,0x231EE,0x2320E,fuel,Injection timing offset 2,raw,probable,,,BBB58
+0x23828,,u16,15,25,Engine speed,?,0x231EE,0x2320E,fuel,Injection timing,raw,traced,,,BBB58 BC2C4
+0x23B1A,,u16,15,25,Engine speed,?,0x231EE,0x2320E,fuel,Injection timing (alternate),raw,traced,,,BBB58
+0x23E0C,,u16,9,1,Coolant temp,,,,fuel,,raw,unknown,,,BBB58 BC2C4
+0x23E2E,,u16,10,1,Coolant temp,,,,fuel,,raw,unknown,,,BBB58
+0x23E44,,u16,10,1,?,,,,fuel,,raw,unknown,,1,BBB58
+0x23E62,,u16,17,1,Coolant temp,,,,fuel,,raw,unknown,,,BAB4E
+0x23E86,,u16,13,1,Intake air temp,,,,fuel,,raw,unknown,,,BABB8
+0x23EA2,,u16,17,1,?,,,,fuel,,raw,unknown,,,BABB8
+0x23ECC,,u16,17,1,?,,,,fuel,,raw,unknown,,,BB6EC
+0x23EF0,,u16,7,1,Barometric pressure,,,,fuel,,raw,unknown,,,B9648 BB792
+0x23F0E,,u16,2,9,?,RAM 40003FA4,,0xB24A6,fuel,,raw,unknown,,,B5378
+0x23F4A,,u16,7,1,RAM 40001ACE,,0x23F6A,,fuel,,raw,unknown,,,BBF66
+0x23F5A,,u16,7,1,Coolant temp 2,,,,fuel,,raw,unknown,,,B9B2A
+0x23F7C,,u16,7,1,Coolant temp 2,,,,fuel,,raw,unknown,,,B9B2A
+0x23F8E,,u8,17,6,Coolant temp,?,0x241D8,,fuel,,raw,unknown,,,B9648
+0x24010,,u16,17,11,Battery voltage,?,,0x23FF6,fuel,Injector dead time,raw,traced,,,B4AE0 B4D0C
+0x241AC,,u16,17,1,?,,0x24188,,fuel,Injector flow against pressure,raw,traced,,,B4B38 B4D60
+0x241D0,,u16,3,1,Coolant temp,,0x24732,,fuel,,raw,unknown,,,BC0B4
+0x2420C,,u16,17,1,Coolant temp 2,,,,fuel,,raw,unknown,,,B9E3C
+0x24234,,u16,9,1,?,,,,fuel,,raw,unknown,,,BD1F0
+0x2424A,,u16,9,19,?,Manifold pressure,,,fuel,,raw,unknown,,,BD140
+0x243A2,,u16,17,1,RAM 40003528,,,,fuel,,raw,unknown,,,BD1F0 BD2E0
+0x243CA,,u16,9,19,?,Manifold pressure,,,fuel,,raw,unknown,,,BD09C
+0x24524,,u16,9,6,?,RAM 4000303A,,0x24592,fuel,,raw,unknown,,,BD09C
+0x245AE,,u16,6,1,RAM 4000303A,,0x245A0,,fuel,,raw,unknown,,,B9E3C
+0x245CE,,u8,8,1,Coolant temp 2,,,,fuel,,raw,unknown,,,BB074
+0x245D8,,u8,8,1,Coolant temp 2,,,,fuel,,raw,unknown,,,BB074
+0x245E2,,u16,8,1,Coolant temp 2,,,,fuel,,raw,unknown,,,BB074
+0x2460A,,u8,8,1,Coolant temp 2,,,,fuel,,raw,unknown,,,BB074
+0x24614,,u8,8,1,Coolant temp 2,,,,fuel,,raw,unknown,,,BB074
+0x2462C,,u8,8,1,Coolant temp 2,,,,fuel,,raw,unknown,,,BAE1E
+0x24651,,u8,9,5,Engine speed,Coolant temp,0x2463C,0x24726,fuel,Power enrichment threshold,raw,traced,,,B44BC
+0x246B0,,u8,9,1,Engine speed,,0x2463C,,fuel,,raw,unknown,,,B4426
+0x246BC,,u8,9,9,Engine speed,Pedal or throttle,0x2463C,,fuel,Power enrichment AFR,×0.125 AFR,traced,,,B4388
+0x24710,,u16,7,1,Barometric pressure,,,,fuel,,raw,unknown,,,B44BC
+0x2473A,,u16,3,1,Coolant temp,,0x24732,,fuel,,raw,unknown,,,B268C B2710
+0x24761,,u8,7,6,Barometric pressure,Coolant temp,0x24750,0x24742,fuel,,raw,unknown,,,B2608
+0x2479C,,u16,6,1,Coolant temp,,0x2478E,,fuel,,raw,unknown,,,B25BC
+0x247BC,,u16,5,1,RAM 4000351E,,0x247DC,,fuel,,raw,unknown,,,B5ADC
+0x247C8,,u8,5,1,RAM 40003010,,0x247D0,,fuel,,raw,unknown,,,B5ADC
+0x24843,,u8,9,1,Engine speed,,0x2463C,,fuel,,raw,unknown,,,B44BC
+0x24850,,u16,9,7,Engine speed,Knock learning,0x2463C,0x248D0,fuel,,raw,unknown,,,B44BC
+0x24A10,,u16,10,1,RAM 400032F8,,0x24A26,,cool,Fan request 1,×0.00305176 %,probable,,,8D826
+0x24A3C,,u16,10,1,RAM 4000330C,,0x24A26,,cool,Fan request 2,×0.00305176 %,probable,,,8D826
+0x24A52,,u16,10,1,?,,,,cool,Fan request 3,×0.00305176 %,probable,,,8D826
+0x24A68,,u16,10,1,RAM 40003300,,0x24A26,,cool,Fan request 4,×0.00305176 %,probable,,,8D826
+0x24A7E,,u16,10,1,RAM 40003306,,0x24A26,,cool,Fan request 5,×0.00305176 %,probable,,,8D826
+0x24A94,,u16,10,1,RAM 4000330A,,0x24A26,,cool,Fan request 6,×0.00305176 %,probable,,,8D826
+0x24AAA,,u16,10,1,RAM 400032FE,,0x24A26,,cool,Fan request 7,×0.00305176 %,probable,,,8D826
+0x24AC0,,u16,10,1,RAM 40003304,,0x24A26,,cool,Fan request 8,×0.00305176 %,probable,,,8D826
+0x24AD6,,u16,10,1,RAM 40003308,,0x24A26,,cool,Fan request 9,×0.00305176 %,probable,,,8D826
+0x24AEC,,u16,10,1,RAM 40003302,,0x24A26,,cool,Fan request 10,×0.00305176 %,probable,,,8D826
+0x24B0C,,u16,10,1,RAM 400032FA,,0x24A26,,cool,Fan request 11,×0.00305176 %,probable,,,8D826
+0x24B9E,,u16,8,1,Coolant temp 2,,0x24B8C,,cool,,raw,unknown,,,8E5C8
+0x24BB2,,u16,8,1,?,,,,cool,,raw,unknown,,,8E6B8
+0x24BE4,,u16,8,1,Coolant temp,,,,cool,,raw,unknown,,,C68DE D41BC
+0x24C32,,s16,5,1,RAM 40004250,,,,cool,,raw,unknown,,,C6392
+0x24C42,,u16,11,1,Intake air temp,,,,cool,,raw,unknown,,,C6D88
+0x24C5A,,u16,11,1,Intake air temp,,,,cool,,raw,unknown,,,C6D88
+0x24C72,,u16,11,1,?,,,,cool,,raw,unknown,,,C6D88
+0x24C8A,,u16,11,1,Engine speed,,,,cool,,raw,unknown,,,C6D88
+0x24CE8,,s16,9,9,Engine speed,Pedal or throttle,,,cool,,raw,unknown,,,C6FA2
+0x24DCC,,s16,17,1,?,,,,etc,,raw,unknown,,,C6028
+0x24E42,,s16,33,1,?,,,,etc,,raw,unknown,,,9B91C
+0x24EBE,,u16,17,1,?,,,,etc,,raw,unknown,,,9B0BA
+0x24EE6,,u16,17,1,Vehicle speed,,,,etc,,raw,unknown,,,9B00E
+0x250CA,,u16,19,1,Speed error,,0x2F75A,,torque,,raw,unknown,,,F7B2E
+0x2515E,,u16,17,1,?,,0x2513A,,torque,,raw,unknown,,,F92A8
+0x25192,,u16,13,1,?,,,,torque,,raw,unknown,,,F92A8
+0x251AE,,u16,13,1,Coolant temp,,,,torque,,raw,unknown,,,F92A8
+0x251CA,,s16,5,1,RAM 4000010E,,0x3A514,,torque,,raw,unknown,,,F945C
+0x251DA,,u16,19,1,Engine speed,,0x24F7C,,turbo,Maximum load against rpm,×0.00390625 %,probable,,,4FAE8 F67DE
+0x2522A,,u16,11,15,?,Coolant temp,,,torque,,raw,unknown,,,F6146
+0x25378,,u16,11,15,Engine speed,Coolant temp,,,torque,,raw,unknown,,,F6146
+0x2553E,,u16,7,11,RAM 40004A7A,Torque fraction,0x25096,0x25524,torque,,raw,unknown,,,F7A5A
+0x255DA,,u16,19,1,Speed error,,0x24FA4,,torque,,raw,unknown,,,F7A5A
+0x25616,,s16,8,1,Idle target,,0x25604,,torque,,raw,unknown,,,FA750
+0x2563C,,u8,17,1,Engine speed,,,,torque,,raw,unknown,,,F6B96
+0x25652,,u8,17,1,Engine speed,,,,torque,,raw,unknown,,,F6B24
+0x25678,,u16,7,1,RAM 40005462,,0x25668,,torque,,raw,unknown,,,F7F70
+0x2568A,,u16,15,1,Engine speed,,0x25036,,torque,,raw,unknown,,,F722A
+0x256AA,,u16,11,1,RAM 4000D606,,0x25056,,torque,,raw,unknown,,,F722A
+0x256C2,,u16,5,1,Engine speed,,0xF6A06,,torque,,raw,unknown,,,F722A
+0x2573E,,u16,7,7,Speed error,RAM 40004A7A,0x25086,0x25096,torque,,raw,unknown,,,F7C14
+0x257A4,,u16,19,7,Speed error,RAM 40004A7A,0x24FA4,0x25096,torque,,raw,unknown,,,F7A5A
+0x258B1,,s8,17,20,Engine speed,RAM 40002F0C,0x24F2E,0x24FCC,torque,,raw,unknown,,,F7034
+0x25A07,,u8,11,1,RAM 40003084,,0x24FF6,,torque,,raw,unknown,,,F7034
+0x25A15,,u8,17,11,Engine speed,Intake air temp,0x24F2E,0x2500E,torque,,raw,unknown,,,F7034
+0x25AD3,,u8,17,7,Engine speed,Barometric pressure,0x24F2E,0x25026,torque,,raw,unknown,,,F7034
+0x27498,,u16,17,21,Engine speed,Pedal,0x250A6,0x3030A,torque,Driver demand 4,×0.00305176 %,probable,,,F3D24 FE35C
+0x2777A,,u8,17,1,Coolant temp,,,,torque,,raw,unknown,,,F9492
+0x27793,,u8,11,7,?,Coolant temp,,,torque,,raw,unknown,,,F6CCE
+0x277FA,,u16,7,1,RAM 40004B70,,0x277EA,,torque,,raw,unknown,,,F98B6
+0x2783E,,u16,7,1,Vehicle speed,,0x2782E,,torque,,raw,unknown,,,F6A46
+0x27F96,,u16,11,13,Pedal or throttle,Engine speed,0x2506E,0x24F12,torque,,raw,unknown,,,F630E
+0x280D0,,s16,9,1,Charge temp,,0x280F8,,torque,,raw,unknown,,,F5BDA
+0x280E4,,s16,9,1,Charge temp,,0x280F8,,torque,,raw,unknown,,,FC5FC
+0x28110,,u16,9,1,Charge temp,,0x280F8,,torque,,raw,unknown,,,F5BDA
+0x28146,,s16,9,5,Speed error,Speed threshold,0x28130,0x28124,torque,,raw,unknown,,,F5BDA
+0x281A4,,s16,9,5,Speed error,Speed threshold,0x28130,0x28124,torque,,raw,unknown,,,F5BDA
+0x28208,,s16,9,5,Speed error,Speed threshold,0x28130,0x28124,torque,,raw,unknown,,,F5BDA
+0x28266,,u16,6,1,?,,0x28274,,torque,,raw,unknown,,,F92A8
+0x28288,,u16,19,1,?,,,,air,,raw,unknown,,1,F67DE
+0x282D2,,u16,8,1,RAM 4000303A,,0xF147C,,air,,raw,unknown,,,A24B4
+0x282E4,,u16,8,1,RAM 4000303A,,0xF147C,,air,,raw,unknown,,,A1BD8 A24B4
+0x2830C,,u16,11,1,Intake air temp,,,,air,,raw,unknown,,,A24B4
+0x28338,,u16,17,1,RAM 4000303A,,,,air,,raw,unknown,,,A1D0E A1E5C A24B4
+0x2835C,,u16,17,1,RAM 4000303A,,,,air,,raw,unknown,,,A1AD8 A1D0E A1E5C
+0x28422,,u16,17,1,Engine speed,,,,air,,raw,unknown,,,A3514
+0x28466,,u16,9,1,RAM 4000391C,,,,air,,raw,unknown,,,A24B4
+0x2847A,,u16,11,1,Intake air temp,,,,air,,raw,unknown,,,A24B4
+0x28492,,u16,26,1,?,,,,air,,raw,unknown,,1,A1D0E
+0x284E0,,u16,5,1,RAM 4000303A,,0x284D4,,air,,raw,unknown,,,A20B8 A24B4
+0x2851C,,u16,5,1,RAM 40003908,,0x28510,,air,,raw,unknown,,,A17B4
+0x2852A,,u16,7,7,Intake air temp,Coolant temp,0x2858E,0x2859E,air,,raw,unknown,,,A1B8C
+0x285FE,,u16,5,5,Charge temp,RAM 40004260,0x285E4,0x285F0,air,,raw,unknown,,,A24B4
+0x2863E,,u8,9,1,Engine speed,,0x2864A,,air,,raw,unknown,,,A1D0E A1E5C
+0x28666,,u16,17,1,RAM 40003E86,,,,air,,raw,unknown,,,B6826
+0x286C0,,s16,17,1,RAM 40005AD2,,,,air,,raw,unknown,,,A82B0
+0x286E4,,s16,17,1,?,,,,air,,raw,unknown,,,A82B0
+0x2871C,,u16,9,1,RAM 40005A86,,,,air,,raw,unknown,,,A3D14
+0x287A0,,s16,5,5,Pressure 3436,Engine speed,0x28764,0x28758,air,,raw,unknown,,,A0916
+0x287D4,,u16,12,1,Pressure 3436,,0x28784,,air,,raw,unknown,,,A0916
+0x2880A,,u16,10,1,Coolant temp,,0x287F4,,air,,raw,unknown,,,A0CA4
+0x2883A,,u16,12,1,Pressure 342C,,0x28820,,air,,raw,unknown,,,A0CA4
+0x28854,,u16,12,1,Pressure 342C,,0x28820,,air,,raw,unknown,,,A0CA4
+0x28888,,u16,12,1,Pressure 3436,,0x2886E,,air,,raw,unknown,,,A0CA4
+0x288A4,,s16,12,20,Engine speed,Load,0x2924C,,air,Volumetric efficiency 1 (mappack),×3.05176e-05 ×,probable,,,A0CA4
+0x28A90,,u16,15,1,Coolant temp 2,,,,air,,raw,unknown,,,A0CA4
+0x28AB4,,u16,5,9,Pressure 3436,RAM 40004792,0x28764,0x28770,air,,raw,unknown,,,A0A88
+0x28B12,,s16,17,8,Vehicle speed,Intake air temp,,0x2939E,air,,raw,unknown,,,A0A88
+0x28C4A,,u16,17,19,Pressure 3436,Engine speed,0x28C24,,air,Air model correction,×3.05176e-05 ×,traced,,,A0CA4
+0x28EF8,,u16,17,19,Load,Engine speed,0x28ED2,,air,Volumetric efficiency (rpm × load),×3.05176e-05 ×,traced,,,A0A88
+0x291A2,,u16,12,1,Pressure 3436,,0x29188,,air,,raw,unknown,,,A13F2
+0x291D6,,u16,12,1,Vehicle speed,,0x291BC,,air,,raw,unknown,,,A13F2
+0x29200,,u16,5,6,Vehicle speed,Charge temp,,,air,,raw,unknown,,,A0916
+0x2923E,,s16,5,1,Engine speed,,0x28758,,air,,raw,unknown,,,A0916
+0x29296,,s16,12,9,Pressure 3436,Cam position,0x2927A,0x29266,air,,raw,unknown,,,A0CA4
+0x2937A,,u16,17,1,Coolant temp,,,,air,,raw,unknown,,,A1744
+0x293B0,,s16,17,1,RAM 40003E26,,,,air,,raw,unknown,,,A0A88
+0x293E8,,s16,8,12,RAM 4000352C,Pressure 342C,0x293D4,0x28820,air,,raw,unknown,,,A0CA4
+0x294AC,,u16,12,1,?,,,,air,,raw,unknown,,,A0CA4
+0x294E6,,u16,21,1,RAM 40002FDE,,0x29512,,air,,raw,unknown,,,860F8 96280 96F30
+0x29512,,u16,21,1,RAM 40002FBA,,0x294E6,,air,,raw,unknown,,,85DE6 95A12 96120
+0x29554,,u16,22,1,Pressure 3428,,,,air,,raw,unknown,,,970FC
+0x295A6,,u16,14,12,RAM 400033E2,RAM 400033E4,0xF0E8A,0xF0E70,air,Throttle flow by pressure ratio,×1.52588e-05 ×,probable,,,94B34
+0x296FA,,u16,11,1,Pedal or throttle,,,,air,,raw,unknown,,,94B34
+0x29712,,u16,21,1,?,,,,air,,raw,unknown,,1,95AC4
+0x297BE,,u16,21,1,?,,0x29792,,air,,raw,unknown,,,96D78
+0x297EA,,u16,15,1,?,,0x29D7A,,air,,raw,unknown,,,95C30
+0x2980A,,u16,12,1,RAM 40003520,,,,air,,raw,unknown,,,94B34
+0x2982A,,u16,6,6,?,RAM 40003E26,0x953B2,0x953A4,air,,raw,unknown,,,95F08
+0x29874,,u16,3,1,RAM 40003E26,,0x9539C,,air,,raw,unknown,,,95F08
+0x2987D,,u8,19,21,Engine speed,?,,,air,,raw,unknown,,,860F8 96280
+0x29A46,,u16,9,15,Engine speed,RAM 4000303A,0x29A10,0x29A24,air,,raw,unknown,,,95AC4
+0x29BCA,,u16,16,1,Engine speed,,,,air,,raw,unknown,,,96B44
+0x29BEC,,u16,16,1,Engine speed,,,,air,,raw,unknown,,,96B44
+0x29C22,,u16,17,1,RAM 40003442,,,,air,,raw,unknown,,,95F08
+0x29C56,,u16,7,1,Coolant temp,,0x29C46,,air,,raw,unknown,,,9737E
+0x29CAA,,u16,9,1,Pedal or throttle,,,,air,,raw,unknown,,,973C4
+0x29D22,,u16,21,1,?,,,,air,,raw,unknown,,1,96E80
+0x29D4E,,s16,21,1,?,,,,air,,raw,unknown,,1,96E80
+0x29DBA,,u16,15,1,?,,0x29D9A,,air,,raw,unknown,,,95C60
+0x29DDC,,u16,19,20,Engine speed,?,0x29740,0x29768,air,"Volumetric efficiency, set 1",×3.05176e-05 ×,probable,,,94AA8
+0x2A0F4,,u16,11,1,?,,,,air,,raw,unknown,,,9F21C
+0x2A138,,u16,17,1,Time 1CB8,,,,air,,raw,unknown,,,110BC8
+0x2A19A,,u16,9,11,Coolant temp,Engine speed,0x2A184,0x2A16C,air,,raw,unknown,,,85DE6
+0x2A284,,u16,5,9,Barometric pressure,Coolant temp,,,air,,raw,unknown,,,85DE6
+0x2A2E2,,u16,11,9,Engine speed,RAM 40003016,0x2A16C,0x2A262,air,,raw,unknown,,,85DE6
+0x2A3AA,,u16,5,1,Barometric pressure,,0x2A276,,air,,raw,unknown,,,85DE6
+0x2A3B6,,u16,9,1,Coolant temp,,0x2A184,,air,,raw,unknown,,,85DE6
+0x2A3EE,,u16,7,8,Barometric pressure,Coolant temp,,0x2A3DA,air,,raw,unknown,,,860B0
+0x2A462,,u16,11,1,?,,,,air,,raw,unknown,,,860F8
+0x2A47E,,u16,19,21,Engine speed,Pedal,,,air,Injection correction 1 (mappack),×3.05176e-05 ×,probable,,,860F8
+0x2A7DA,,u16,12,1,?,,,,air,,raw,unknown,,,85CE4
+0x2A7F4,,u16,6,1,?,,,,air,,raw,unknown,,,85BBC
+0x2A810,,u16,12,1,?,,,,air,,raw,unknown,,1,85CE4
+0x2A832,,u16,3,1,?,,0x2A82A,,air,,raw,unknown,,,85CE4
+0x2A846,,u16,12,4,Coolant temp 2,Engine speed,0x2A7C0,0x2A83A,air,,raw,unknown,,,85CE4
+0x2A8B8,,u16,6,1,Barometric pressure,,0x2A8AA,,air,,raw,unknown,,,85CE4
+0x2A8C8,,u16,6,1,Coolant temp 2,,0x2A802,,air,,raw,unknown,,,85BBC
+0x2A9FA,,u16,17,1,Coolant temp,,,,air,,raw,unknown,,,EDD30
+0x2AA1E,,u16,17,1,?,,,,air,,raw,unknown,,,EDD30
+0x2AA42,,u16,17,1,?,,,,spark,,raw,unknown,,1,EDD30
+0x2AA96,,u16,5,1,Coolant temp,,0x2AA8A,,spark,,raw,unknown,,,EDD30
+0x2AAC0,,u16,5,1,Coolant temp,,0x2A9E6,,spark,,raw,unknown,,,EDD30
+0x2AB00,,u16,9,1,Coolant temp,,,,cam,,raw,unknown,,,102AFC
+0x2AB16,,s8,9,1,Engine speed,,,,cam,,raw,unknown,,,1028C4
+0x2AB21,,s8,9,1,Engine speed,,,,cam,,raw,unknown,,,1028C4
+0x2AB30,,u8,9,1,Coolant temp,,,,cam,,raw,unknown,,,1028C4
+0x2AB3B,,u8,9,1,Coolant temp,,,,cam,,raw,unknown,,,1028C4
+0x2AB4A,,u8,9,1,Coolant temp,,,,cam,,raw,unknown,,,102AFC
+0x2AB55,,u8,9,1,Coolant temp,,,,cam,,raw,unknown,,,102AFC
+0x2ABD2,,u16,15,1,?,,,,cam,,raw,unknown,,1,1034C0
+0x2ABF4,,u16,15,25,?,?,,,cam,,raw,unknown,,1,1034C0
+0x2B1D8,,u16,9,1,?,,,,cam,,raw,unknown,,1,1034C0
+0x2B1EC,,u16,9,1,?,,,,cam,,raw,unknown,,1,1034C0
+0x2B202,,s8,9,5,?,?,,,cam,,raw,unknown,,1,1034C0
+0x2B232,,u8,9,5,?,?,,,cam,,raw,unknown,,1,1034C0
+0x2B272,,u16,15,1,?,,,,cam,,raw,unknown,,1,103810
+0x2B294,,u16,15,25,?,?,,,cam,,raw,unknown,,1,103810
+0x2B878,,u16,9,1,?,,,,cam,,raw,unknown,,1,103810
+0x2B88C,,u16,9,1,?,,,,cam,,raw,unknown,,1,103810
+0x2B8A2,,s8,9,5,?,?,,,cam,,raw,unknown,,1,103810
+0x2B8D2,,u8,9,5,?,?,,,cam,,raw,unknown,,1,103810
+0x2B92A,,u16,9,9,RAM 40004FF4,RAM 40004FFE,,,cam,,raw,unknown,,,1057EA
+0x2B9D0,,u16,11,11,RAM 40004FF8,RAM 40005002,0x101E98,0x101E98,cam,,raw,unknown,,,105888
+0x2BB03,,s8,15,25,Engine speed,Load,0x2AB94,0x2BACE,cam,,raw,unknown,,,B555C 105582
+0x2BDF7,,s8,15,25,Engine speed,Load,0x2AB94,,cam,,raw,unknown,,,105582
+0x2BF72,,s8,6,6,RAM 40004EBA,RAM 40004EC4,,,cam,,raw,unknown,,,105582
+0x2BF98,,s16,9,1,Engine speed,,,,cam,,raw,unknown,,,10443C
+0x2BFAC,,s16,9,1,Engine speed,,,,cam,,raw,unknown,,,10443C
+0x2BFC0,,s16,9,1,Engine speed,,,,cam,,raw,unknown,,,10443C
+0x2BFD4,,s16,9,1,Engine speed,,,,cam,,raw,unknown,,,10443C
+0x2C000,,s16,9,1,Coolant temp,,,,cam,,raw,unknown,,,1045DC
+0x2C01A,,s16,5,5,Engine speed,Coolant temp,0x2F002,0x2EFF6,cam,,raw,unknown,,,1044AC
+0x2C050,,s16,5,5,Engine speed,Coolant temp,0x2F002,0x2EFF6,cam,,raw,unknown,,,1044AC
+0x2C086,,s16,3,3,Engine speed,Coolant temp,0x101ECA,0x101EC2,cam,,raw,unknown,,,1044AC
+0x2C09C,,s16,3,3,Engine speed,Coolant temp,0x101ECA,0x101EC2,cam,,raw,unknown,,,1044AC
+0x2C0B2,,s16,3,3,Engine speed,Coolant temp,0x101ECA,0x101EC2,cam,,raw,unknown,,,1044AC
+0x2C0C8,,s16,3,3,Engine speed,Coolant temp,0x101ECA,0x101EC2,cam,,raw,unknown,,,1044AC
+0x2C0DC,,u16,9,1,?,,,,cam,,raw,unknown,,1,104E38
+0x2C0FF,,u8,3,9,?,?,,,cam,,raw,unknown,,1,104E60
+0x2C122,,s16,9,1,Coolant temp,,,,cam,,raw,unknown,,,1045DC
+0x2C13C,,s16,5,5,Engine speed,Coolant temp,0x2F002,0x2EFF6,cam,,raw,unknown,,,1044AC
+0x2C172,,s16,5,5,Engine speed,Coolant temp,0x2F002,0x2EFF6,cam,,raw,unknown,,,1044AC
+0x2C1A8,,s16,3,3,Engine speed,Coolant temp,0x101ECA,0x101EC2,cam,,raw,unknown,,,1044AC
+0x2C1BE,,s16,3,3,Engine speed,Coolant temp,0x101ECA,0x101EC2,cam,,raw,unknown,,,1044AC
+0x2C1D4,,s16,3,3,Engine speed,Coolant temp,0x101ECA,0x101EC2,cam,,raw,unknown,,,1044AC
+0x2C1EA,,s16,3,3,Engine speed,Coolant temp,0x101ECA,0x101EC2,cam,,raw,unknown,,,1044AC
+0x2C1FE,,u16,9,1,?,,,,cam,,raw,unknown,,1,1051C8
+0x2C221,,u8,3,9,?,?,,,cam,,raw,unknown,,1,1051F0
+0x2C244,,u16,9,1,RAM 40004F50,,,,cam,,raw,unknown,,,1045DC
+0x2C26F,,u8,5,5,?,?,,,cam,,raw,unknown,,1,104D98
+0x2C28B,,s8,5,5,?,?,,,cam,,raw,unknown,,1,104D98
+0x2C2A7,,u8,5,5,?,?,,,cam,,raw,unknown,,1,104D98
+0x2C2C3,,u8,5,5,?,?,,,cam,,raw,unknown,,1,105140
+0x2C2DF,,s8,5,5,?,?,,,cam,,raw,unknown,,1,105140
+0x2C2FB,,u8,5,5,?,?,,,cam,,raw,unknown,,1,105140
+0x2C324,,u16,19,20,Engine speed,?,0x29740,0x29768,air,"Volumetric efficiency, set 2",×3.05176e-05 ×,probable,,,94AA8
+0x2C620,,u16,19,20,Engine speed,?,0x29740,0x29768,air,"Volumetric efficiency, set 3",×3.05176e-05 ×,probable,,,94AA8
+0x2C91C,,u16,19,20,Engine speed,?,0x29740,0x29768,air,"Volumetric efficiency, set 4",×3.05176e-05 ×,probable,,,94AA8
+0x2CC18,,u16,19,20,Engine speed,?,0x29740,0x29768,air,"Volumetric efficiency, set 5",×3.05176e-05 ×,probable,,,94AA8
+0x2CF14,,u16,19,20,Engine speed,?,0x29740,0x29768,air,"Volumetric efficiency, set 6",×3.05176e-05 ×,probable,,,94AA8
+0x2F01A,,u16,5,1,?,,,,cam,,raw,unknown,,1,104100
+0x2F028,,u16,5,1,?,,,,cam,,raw,unknown,,1,104100
+0x2F04B,,s8,3,15,?,?,,,cam,,raw,unknown,,1,102074
+0x2F0A4,,u16,11,1,?,,,,cam,,raw,unknown,,1,102454
+0x2F0BD,,u8,15,25,?,?,,,cam,,raw,unknown,,1,102454
+0x2F236,,u16,11,1,?,,,,cam,,raw,unknown,,1,102454
+0x2F24F,,u8,15,25,?,?,,,cam,,raw,unknown,,1,102454
+0x2F3F4,,u16,10,1,Coolant temp 2,,0x2F3DE,,torque,,raw,unknown,,,102AFC
+0x2F40A,,u16,10,1,Coolant temp 2,,0x2F3DE,,torque,,raw,unknown,,,102AFC
+0x2F468,,u16,5,5,?,?,,,torque,,raw,unknown,,1,103810
+0x2F4EC,,u16,5,5,?,?,,,torque,,raw,unknown,,1,103810
+0x2F53A,,u16,5,5,?,?,,,torque,,raw,unknown,,1,1034C0
+0x2F5BE,,u16,5,5,?,?,,,torque,,raw,unknown,,1,1034C0
+0x2F608,,u8,6,1,?,,,,torque,,raw,unknown,,,102AFC
+0x2F788,,s16,5,1,?,,,,torque,,raw,unknown,,,FBB2C
+0x2F794,,s16,5,1,RAM 400053EE,,0x3A13C,,torque,,raw,unknown,,,FBB2C
+0x2F7A6,,u16,7,11,Coolant temp,Torque fraction,0x25514,0x25524,torque,,raw,unknown,,,FBC20
+0x2F842,,u8,19,1,Speed error,,0x24FA4,,torque,,raw,unknown,,,FBC20
+0x2F857,,u8,19,1,Speed error,,0x24FA4,,torque,,raw,unknown,,,FBFC0
+0x2F881,,u8,19,1,Speed error,,0x24FA4,,torque,,raw,unknown,,,FBFC0
+0x2F896,,s8,19,1,Speed error,,0x2F75A,,torque,,raw,unknown,,,FC38C
+0x2F8AB,,s8,19,1,Speed error,,0x2F75A,,torque,,raw,unknown,,,FC38C
+0x2F8EB,,u8,17,20,Load,Engine speed,0x3315A,0x24F52,torque,,raw,unknown,,,FC38C
+0x2FA44,,s16,11,1,Torque fraction,,0x25524,,torque,,raw,unknown,,,FC4C4
+0x2FA6C,,u16,11,1,?,,0xFBFAA,,torque,,raw,unknown,,,FC4C4
+0x2FA86,,u8,11,1,Charge temp,,0x2F71E,,torque,,raw,unknown,,,FBFC0
+0x2FA9C,,s16,5,1,Barometric pressure,,0x2F736,,torque,,raw,unknown,,,FBFC0
+0x2FAAA,,u8,5,1,Coolant temp,,0x2F742,,torque,,raw,unknown,,,FB942
+0x2FAB1,,u8,5,1,?,,0x2F74E,,torque,,raw,unknown,,,FBDB0
+0x2FAB8,,s16,5,1,RAM 400032E8,,0x2FAC4,,torque,,raw,unknown,,,FBFC0
+0x2FB30,,s8,19,1,Speed error,,0x2F75A,,torque,,raw,unknown,,,FC5FC
+0x2FB46,,u16,19,1,Speed error,,0x2F75A,,torque,,raw,unknown,,,FC5FC
+0x2FB6E,,u16,17,1,Coolant temp,,,,torque,,raw,unknown,,,FC5FC
+0x2FB96,,u8,17,20,Load,Engine speed,0x3315A,0x24F52,torque,,raw,unknown,,,FBFC0
+0x2FCEC,,u16,10,1,Coolant temp 2,,0x2FD02,,torque,,raw,unknown,,,FC5FC
+0x2FD24,,u16,5,1,Barometric pressure,,0x2FD18,,torque,,raw,unknown,,,FC5FC
+0x2FE8C,,u16,10,1,Time since start,,0x2FE76,,torque,,raw,unknown,,,FBFC0
+0x2FECD,,u8,7,9,?,?,0x2FEA2,0x2FEB2,torque,,raw,unknown,,,FBFC0
+0x2FF0E,,u8,15,1,Coolant temp,,,,torque,,raw,unknown,,,FBFC0
+0x2FF26,,u8,11,1,?,,,,torque,,raw,unknown,,,FBA98
+0x2FF6C,,u16,8,8,RAM 4000514E,Engine speed,0xF5350,0x2FF36,torque,Torque losses,×0.0625 Nm,probable,,,F5632
+0x2FFF0,,u16,6,8,Battery voltage,Engine speed,0x2FF48,0x2FF36,torque,,raw,unknown,,,F5632
+0x30052,,u16,9,1,Engine speed,,0x2FF56,,torque,,raw,unknown,,,F5632
+0x30068,,u16,13,1,Coolant temp,,,,torque,,raw,unknown,,,F5632
+0x30084,,u16,17,1,Battery voltage,,,,torque,,raw,unknown,,,F5632
+0x300A8,,u16,6,1,?,,,,torque,,raw,unknown,,,F5454
+0x300E2,,u16,17,1,?,,,,torque,,raw,unknown,,1,F4C7E
+0x30106,,u16,17,1,?,,,,torque,,raw,unknown,,1,F4E18
+0x3012A,,u16,7,1,?,,,,torque,,raw,unknown,,1,F4E18
+0x3013A,,u16,7,1,?,,,,torque,,raw,unknown,,1,F4E18
+0x3014A,,u16,7,1,?,,,,torque,,raw,unknown,,1,F4E18
+0x3015A,,u16,7,1,?,,,,torque,,raw,unknown,,1,F4E18
+0x30272,,u16,7,1,Coolant temp 2,,0x30262,,torque,,raw,unknown,,,F59AE
+0x30282,,u16,7,1,Time 1CB8,,0x30252,,torque,,raw,unknown,,,F59AE
+0x30292,,s16,7,1,Coolant temp 2,,0x30262,,torque,,raw,unknown,,,F59AE
+0x302A2,,u16,7,1,Coolant temp 2,,0x30262,,torque,,raw,unknown,,,F59AE
+0x302BC,,u8,7,1,Coolant temp 2,,0x30262,,torque,,raw,unknown,,,F59AE
+0x302CA,,u16,11,1,RAM 40004966,,,,torque,,raw,unknown,,,F558C
+0x30344,,u16,17,21,Engine speed,Pedal,0x250A6,0x3030A,pedal,Driver demand (pedal map),×0.00305176 %,traced,,,F3CBC
+0x307AC,,u16,4,22,?,?,,,pedal,Pedal shape,×0.00195312 %,probable,,,F454C
+0x3085E,,u16,5,1,RAM 40004A26,,0x30336,,pedal,,raw,unknown,,,F4266
+0x30870,,u16,17,1,Engine speed,,0x24F2E,,torque,Maximum torque against rpm,×0.0625 Nm,traced,,,F4644
+0x30894,,u16,17,1,Engine speed,,0x250A6,,torque,Maximum torque against rpm 2,×0.0625 Nm,probable,,,F4644
+0x308BA,,u16,17,21,Engine speed,Pedal,0x250A6,0x3030A,pedal,Driver demand (special mode),×0.00305176 %,traced,,,F3CBC F3D24
+0x30B88,,u16,17,21,Engine speed,Pedal,0x250A6,0x3030A,pedal,Driver demand (sport flag),×0.00305176 %,traced,,,F3CBC F3D24
+0x30E62,,u16,17,21,Engine speed,Pedal,0x250A6,0x3030A,pedal,Driver demand 5 (mappack: sport),×0.00305176 %,probable,,,F4418
+0x31196,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x311E0,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x3122A,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x31274,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x312BE,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x31308,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x31352,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x3139C,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x313E6,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x31430,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x3147A,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x314C4,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x3150E,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x31558,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x315A2,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x315EC,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x31636,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x31680,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x316CA,,s16,7,5,Engine speed,Pedal,0x31144,0x31138,pedal,,raw,unknown,,,FCB8C
+0x31736,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x3182C,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x31922,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x31A18,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x31B0E,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x31C04,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x31CFA,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x31DF0,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x31EE6,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x31FDC,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x320D2,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x321C8,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x322BE,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x323B4,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x324AA,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x325A0,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x32696,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x3278C,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x32882,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x32978,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x32A70,,u16,9,1,RAM 400049D0,,,,pedal,,raw,unknown,,,FCE4A
+0x32B5A,,u16,5,1,Pedal,,0x31138,,pedal,,raw,unknown,,,FCA94
+0x32B66,,u16,5,1,Pedal or throttle,,0x31188,,pedal,,raw,unknown,,,FCA94
+0x32B74,,u16,5,5,Pedal or throttle,Pedal,0x31188,0x31138,pedal,,raw,unknown,,,FD272
+0x32BA6,,u16,11,5,Gear row (0 = 1st),Pedal,,0x31138,pedal,Torque rise filter (automatic),×0.00152588 %,traced,,,FD028
+0x32C16,,u16,5,1,Pedal,,0x31138,,pedal,,raw,unknown,,,FD028
+0x32CB9,,u8,8,7,?,Intake air temp,,0x32CA8,pedal,,raw,unknown,,,FCB8C
+0x32D24,,s16,11,11,RAM 40004ACC,Engine speed,0x31154,,pedal,,raw,unknown,,,FCE4A
+0x32E16,,u16,11,5,Gear row (0 = 1st),Pedal,,0x31138,pedal,Torque rise filter 2 (automatic),×0.00152588 %,probable,,,FD028
+0x32FBE,,u16,11,5,Pedal,Engine speed,0x330AC,0x330A0,pedal,Torque rise filter,×0.00152588 %,traced,,,FD028
+0x33030,,u16,11,5,Pedal,Engine speed,0x330AC,0x330A0,pedal,Torque rise filter (flag set),×0.00152588 %,traced,,,FD028
+0x330C2,,u16,11,1,Gear row (0 = 1st),,,,pedal,Rise filter gear factor 1,×3.05176e-05 ×,traced,,,FD028
+0x330D8,,u16,11,1,Gear row (0 = 1st),,,,pedal,Rise filter gear factor 2,×3.05176e-05 ×,traced,,,FD028
+0x331AC,,s16,9,15,Idle target,Coolant temp,0x3370E,,torque,,raw,unknown,,,F39FE
+0x332BC,,s16,25,1,?,,,,torque,,raw,unknown,,1,F3926
+0x332F2,,u16,25,21,?,?,,,torque,,raw,unknown,,1,F3926
+0x33724,,s16,9,17,Idle target,Load,0x3370E,0x3315A,torque,,raw,unknown,,,F39FE
+0x3385E,,u16,9,1,Engine speed,,,,torque,,raw,unknown,,,F36EC
+0x33872,,u16,9,1,Engine speed,,,,torque,,raw,unknown,,,F36EC F9226
+0x33896,,u16,7,1,Barometric pressure,,0x33886,,torque,,raw,unknown,,,F36EC
+0x338A8,,u16,15,12,Engine speed,RAM 40003010,0x3310C,0x330F2,torque,,raw,unknown,,,F3800
+0x33A12,,u16,27,1,?,,,,torque,,raw,unknown,,,F3800
+0x33A90,,u16,9,13,Temperature 5158,Engine speed,0x33A7A,0x33A4A,torque,,raw,unknown,,,156B38
+0x33B7C,,s16,13,1,Engine speed,,0x33A4A,,torque,,raw,unknown,,,156B38
+0x33B9A,,s16,9,13,Knock learning,Engine speed,0x33A66,0x33A4A,torque,,raw,unknown,,,156B38
+0x33C86,,s16,13,1,Engine speed,,0x33A4A,,torque,,raw,unknown,,,1566F2
+0x33CB8,,u8,5,1,Engine speed,,,,torque,,raw,unknown,,,156B38
+0x33CDA,,u16,7,1,RAM 400048A4,,0x33CCA,,torque,,raw,unknown,,,156500
+0x33D10,,s16,7,9,Engine speed,Coolant temp,0x33CEA,0x33CFA,torque,,raw,unknown,,,15601A
+0x33D92,,s16,7,9,Engine speed,Coolant temp,0x33CEA,0x33CFA,torque,,raw,unknown,,,4FC88 15601A
+0x33E14,,s16,7,9,Engine speed,Coolant temp,0x33CEA,0x33CFA,torque,,raw,unknown,,,15601A
+0x33E96,,s16,7,9,Engine speed,Coolant temp,0x33CEA,0x33CFA,torque,,raw,unknown,,,15601A
+0x33F18,,s16,7,9,Engine speed,Coolant temp,0x33CEA,0x33CFA,torque,,raw,unknown,,,15601A
+0x33F9A,,s16,7,9,Engine speed,Coolant temp,0x33CEA,0x33CFA,torque,,raw,unknown,,,15601A
+0x34038,,u16,5,7,Barometric pressure,Engine speed,0x3402A,0x3401A,torque,,raw,unknown,,,156B38
+0x34080,,s16,13,1,Engine speed,,0x33A4A,,torque,,raw,unknown,,,156B38
+0x340A4,,s16,13,1,Engine speed,,0x33A4A,,torque,,raw,unknown,,,156B38
+0x340E2,,s16,7,7,?,RAM 40003E26,0x340C0,0x340D0,torque,,raw,unknown,,,15674E
+0x3416A,,s16,7,7,?,Coolant temp,,0x34148,torque,,raw,unknown,,,1569EE
+0x341D0,,s16,7,7,Engine speed,Coolant temp,0x34158,0x34148,torque,,raw,unknown,,,1569EE
+0x34242,,u16,6,1,?,,,,torque,,raw,unknown,,,1569EE
+0x34250,,u16,6,1,?,,,,torque,,raw,unknown,,,1569EE
+0x34272,,s16,7,7,Coolant temp,Engine speed,0x342E6,0x342D6,torque,,raw,unknown,,,15689E
+0x342F6,,u16,5,1,Barometric pressure,,0x3402A,,torque,,raw,unknown,,,15689E
+0x34331,,u8,5,5,Vehicle speed,Pedal,0x3430E,0x34302,torque,,raw,unknown,,,F7EC8
+0x3434C,,u16,10,1,Gearbox or oil temp,,0x3431A,,torque,,raw,unknown,,,1561CE
+0x34380,,s16,11,15,Engine speed,Gearbox or oil temp,0x34366,,torque,Drag torque 1 (automatic),×0.0625 Nm,probable,,,1560D2
+0x344CE,,s16,11,15,Engine speed,Gearbox or oil temp,0x34366,,torque,Drag torque 2 (automatic),×0.0625 Nm,probable,,,1560D2
+0x3461C,,s16,11,15,Engine speed,Gearbox or oil temp,0x34366,,torque,Drag torque 3 (automatic),×0.0625 Nm,probable,,,1560D2
+0x347B8,,u8,15,1,?,,0x34932,,torque,,raw,unknown,,,156230
+0x347CC,,s16,15,10,?,Temperature 48AC,0x3476A,0x3478A,torque,,raw,unknown,,,156230
+0x348FA,,u8,11,1,Gearbox or oil temp,,0x347A0,,torque,,raw,unknown,,,156230
+0x34908,,s16,8,1,Idle target,,0xF69F4,,torque,,raw,unknown,,,F7EC8
+0x34956,,u16,15,4,?,Gearbox or oil temp,0x3476A,,torque,,raw,unknown,,,156300
+0x349D2,,u16,15,4,?,Gearbox or oil temp,0x3476A,,torque,,raw,unknown,,,156300
+0x34A52,,s16,13,1,Engine speed,,0x33A4A,,torque,,raw,unknown,,,156B38
+0x34A6E,,s16,13,1,Engine speed,,,,torque,,raw,unknown,,,1566B0
+0x34AA8,,s16,11,1,Coolant temp,,,,torque,,raw,unknown,,,F3B80
+0x34AC0,,u16,11,1,Coolant temp,,,,torque,,raw,unknown,,,F3B80
+0x34AD8,,s16,5,1,Barometric pressure,,0x34AE4,,torque,,raw,unknown,,,F39FE
+0x34AF0,,u16,11,1,Coolant temp,,,,torque,,raw,unknown,,,F3B80
+0x34BF8,,u16,14,23,RAM 40002F44,?,0x34B3E,0x34B0E,air,Air flow map (23 × 14),raw,probable,,,945CC
+0x34E80,,u16,21,23,RAM 40002F0C,?,0x34B5C,0x34B0E,air,Air flow map (23 × 21),raw,probable,,,944D4
+0x35248,,u16,10,1,RAM 40002F36,,0x34B88,,air,,raw,unknown,,,94770
+0x3525E,,u16,15,1,RAM 40002F38,,0x34B9E,,air,,raw,unknown,,,946F0
+0x3527E,,u16,9,1,RAM 400030E6,,0x34BBE,,air,,raw,unknown,,,944D4 14D4AC 14EBB4
+0x35292,,u16,17,1,RAM 40002F34,,0x34BD2,,air,,raw,unknown,,,943F8
+0x35314,,u16,11,1,RAM 40002F32,,0x352B8,,air,,raw,unknown,,,94628
+0x3532C,,u16,7,1,Pressure 3436,,0x352D0,,air,,raw,unknown,,,94850
+0x3533C,,u16,7,1,Pressure 3436,,0x352E0,,air,,raw,unknown,,,94850
+0x3534C,,u16,17,1,RAM 40003514,,0x352F0,,air,,raw,unknown,,,9465C
+0x35380,,u16,7,1,Pressure 3428,,0x35370,,air,,raw,unknown,,,94850
+0x353A0,,u16,7,1,Pressure 342C,,0x35390,,air,,raw,unknown,,,94850
+0x353F2,,u16,11,1,Pressure 342A,,0x353B6,,air,,raw,unknown,,,A06FC
+0x3540A,,u16,17,1,RAM 40002EF6,,0x353CE,,air,,raw,unknown,,,A06FC
+0x35480,,u16,10,1,RAM 40002F0C,,0x3543A,,turbo,,raw,unknown,,,14D4AC
+0x35496,,u16,10,1,RAM 40002F0C,,0x3543A,,turbo,,raw,unknown,,,14D4AC
+0x354AC,,s16,5,1,Barometric pressure,,0x35450,,turbo,,raw,unknown,,,14D404
+0x354B8,,s16,5,1,Barometric pressure,,0x3545C,,turbo,,raw,unknown,,,14D404
+0x354C4,,u16,5,1,Barometric pressure,,0x35468,,turbo,,raw,unknown,,,14D404
+0x354D0,,u16,5,1,Barometric pressure,,0x35474,,turbo,,raw,unknown,,,14D404
+0x3559C,,u16,10,1,RAM 40002F0A,,0x35536,,turbo,,raw,unknown,,,14EBB4
+0x355B3,,u8,17,6,Engine speed,Barometric pressure,0x3554C,,turbo,Altitude boost reduction,×0.5 kPa,traced,,,14EBB4
+0x356AE,,u16,6,16,?,?,,,turbo,,raw,unknown,,1,14EBB4
+0x357A4,,s16,11,11,RAM 4000309E,Boost error,0x35772,0x3578A,turbo,Wastegate feedback,raw,traced,,,14E318
+0x3589C,,u16,6,16,?,?,,,turbo,,raw,unknown,,1,14EBB4
+0x35974,,u16,10,1,RAM 400030DE,,0x3595E,,turbo,Pressure ratio ceiling 1,×0.00012207 ratio,traced,,,14EBB4
+0x3599A,,u16,7,1,Charge temp,,0x3598A,,turbo,Pressure ratio ceiling 2,×0.00012207 ratio,traced,,,14EBB4
+0x359B5,,s8,19,20,Engine speed,Load,0x3CF82,0x3CF58,turbo,Spark level that reduces boost,×0.5 +10 °,traced,,,14EBB4
+0x35B44,,s16,7,1,Engine speed,,0x35B34,,turbo,,raw,unknown,,,14E78E
+0x35BEC,,u16,15,14,?,?,,,turbo,,raw,unknown,,1,14EAA8
+0x35D94,,u16,15,14,?,?,,,turbo,,raw,unknown,,1,14EAA8
+0x35F3C,,s16,15,6,Engine speed,Barometric pressure,0x35B98,0x35BB8,turbo,,raw,unknown,,,14EAA8
+0x35FF4,,s16,15,5,Engine speed,Intake air temp,0x35676,0x35BDE,turbo,Pressure ratio temperature correction,raw,traced,,,14EBB4
+0x3608E,,u16,15,10,Engine speed,Charge temp,0x35676,0x35696,turbo,Maximum boost target,×0.0078125 kPa,traced,,,14EBB4
+0x361BC,,u8,4,1,RAM 400030A4,,0x35BC6,,turbo,,raw,unknown,,,14E78E
+0x361C2,,u16,4,1,RAM 400030A4,,0x35BC6,,turbo,,raw,unknown,,,14E78E
+0x361CE,,u16,15,6,Engine speed,Barometric pressure,0x35676,0x35BD0,turbo,Maximum compressor pressure ratio,×0.00012207 ratio,traced,,,14EBB4
+0x36286,,u16,16,16,Boost over ambient,Boost demand,0x35B76,0x35B54,turbo,Wastegate base duty,×0.0244141 %,traced,,,14E318
+0x3648A,,u16,15,6,Engine speed,Barometric pressure,0x35B98,0x35BB8,turbo,Minimum boost estimate,raw,traced,,,14EAA8
+0x36564,,s16,5,6,Time since start,Intake air temp,,,oil,,raw,unknown,,,E6D88
+0x365A4,,s16,5,9,?,?,,,oil,,raw,unknown,,1,E6D88
+0x36624,,u16,9,1,Coolant temp 2,,,,oil,,raw,unknown,,,E6C84
+0x3664A,,s16,11,9,Time 1CB8,Coolant temp,,,oil,,raw,unknown,,,E6A18
+0x36720,,u16,9,1,Coolant temp,,,,oil,,raw,unknown,,,E6EDA
+0x3673E,,u16,7,5,?,Coolant temp,,0x36600,oil,,raw,unknown,,,E6A7C
+0x3679C,,u16,13,5,Engine speed,Coolant temp,0xF126E,0x36600,oil,,raw,unknown,,,E6C84
+0x36822,,s16,13,1,Engine speed,,0xF126E,,oil,,raw,unknown,,,E6BC8
+0x3683E,,s16,17,1,Load,,0xE6972,,oil,,raw,unknown,,,E6BC8
+0x36864,,s16,11,9,Intake air temp,Vehicle speed,0x3660C,,oil,,raw,unknown,,,E6BC8
+0x3694A,,u8,5,1,Coolant temp,,0x3693E,,oil,,raw,unknown,,,155522
+0x36951,,s8,5,1,Engine speed,,0x36932,,oil,,raw,unknown,,,155522
+0x36958,,s8,5,1,Engine speed,,0x36932,,oil,,raw,unknown,,,155522
+0x36960,,u16,7,1,Engine speed,,0x369C0,,oil,,raw,unknown,,,155522
+0x36978,,u16,7,5,?,?,,,oil,,raw,unknown,,1,E6A7C
+0x369D4,,u16,10,1,Engine speed,,0x369EA,,oil,,raw,unknown,,,E63B4
+0x36A04,,s16,10,8,Engine speed,Coolant temp,0x369EA,0x36B4A,oil,,raw,unknown,,,E63B4
+0x36AA8,,s16,10,8,?,Coolant temp,,0x36B4A,oil,,raw,unknown,,,E63B4
+0x36B5E,,s16,9,5,Engine speed,Coolant temp,0x36BC6,0x36BBA,oil,,raw,unknown,,,E6364 E63B4
+0x36C10,,s16,8,1,Engine speed,,0x36BFE,,oil,,raw,unknown,,,E6508
+0x36C24,,s16,7,6,Engine speed,Coolant temp,0x36BE0,0x36BF0,oil,,raw,unknown,,,E6508
+0x36C7C,,s16,7,6,Engine speed,Coolant temp,0x36BE0,0x36BF0,oil,,raw,unknown,,,E6508
+0x36CD2,,s16,8,1,Engine speed,,0x36BFE,,oil,,raw,unknown,,,E6508
+0x36CE6,,s16,7,6,Engine speed,Coolant temp,0x36BE0,0x36BF0,oil,,raw,unknown,,,E6508
+0x36D3E,,s16,7,6,Engine speed,Coolant temp,0x36BE0,0x36BF0,oil,,raw,unknown,,,E6508
+0x36D96,,s16,7,6,Engine speed,Coolant temp,0x36BE0,0x36BF0,oil,,raw,unknown,,,E6508
+0x36DEE,,s16,7,6,Engine speed,Coolant temp,0x36BE0,0x36BF0,oil,,raw,unknown,,,E6508
+0x36E64,,s16,7,8,Engine speed,RAM 400045A6,0x36BE0,0x36E50,oil,,raw,unknown,,,E67AC
+0x36ED6,,u16,5,1,?,,0x36E44,,oil,,raw,unknown,,,E67AC
+0x36EF6,,s16,9,1,Coolant temp,,,,oil,,raw,unknown,,,E6692
+0x36FA6,,s16,8,18,Gear,?,0xFA43E,0x36F7E,rev,Rev limiter gain by gear 1,raw,probable,,,FA5AC
+0x370CA,,s16,8,18,Gear,?,0xFA43E,0x36F7E,rev,Rev limiter gain by gear 2,raw,probable,,,FA5AC
+0x3720E,,u16,5,1,Pedal or throttle,,0x37202,,rev,Rev limiter throttle factor,×0.00152588 %,probable,,,F9DC4
+0x3724E,,u16,8,1,?,,,,pedal,,raw,unknown,,1,FD996
+0x37262,,u16,8,1,?,,,,pedal,,raw,unknown,,1,FD996
+0x37274,,u16,8,1,?,,,,pedal,,raw,unknown,,1,FD996
+0x37286,,s8,19,1,Speed error,,0x24FA4,,pedal,,raw,unknown,,,FDAF4
+0x372AC,,s16,33,5,Speed error,Engine speed,0x39CEC,0x3AF84,pedal,,raw,unknown,,,FE0E0
+0x373FA,,s16,33,5,Speed error,Engine speed,0x39CEC,0x3AF84,pedal,,raw,unknown,,,FE0E0
+0x37548,,s16,33,5,Speed error,Engine speed,0x39CEC,0x3AF84,pedal,,raw,unknown,,,FE0E0
+0x37698,,s16,5,1,Engine speed,,0x3AF84,,pedal,,raw,unknown,,,FE0E0
+0x376CC,,s16,10,11,Gear row (0 = 1st),Engine speed,,0x37F96,pedal,Torque kept after lift-off 1,×0.0625 Nm,traced,,,F8D48
+0x377C2,,s16,10,11,Gear row (0 = 1st),Engine speed,,0x37F96,pedal,Torque kept after lift-off 2,×0.0625 Nm,traced,,,F8D48
+0x378B6,,u16,15,1,Coolant temp,,,,pedal,,raw,unknown,,,F8D48
+0x378D6,,u16,15,1,Coolant temp,,,,pedal,,raw,unknown,,,F8D48
+0x378FA,,u16,8,11,Gear row (0 = 1st),Engine speed,,0x37F96,pedal,Torque decay filter 1,×0.00152588 %,traced,,1,F8D48
+0x379AE,,u16,8,11,Gear row (0 = 1st),Engine speed,,0x37F96,pedal,Torque decay filter 2,×0.00152588 %,traced,,1,F8D48
+0x37A60,,u16,11,1,Engine speed,,0x37F96,,pedal,,raw,unknown,,,F8D48
+0x37B6E,,u16,11,11,Gear row (0 = 1st),Engine speed,,0x37F96,pedal,Torque decay step,raw,traced,,,F8D48
+0x37C62,,u16,15,1,Coolant temp,,,,pedal,,raw,unknown,,,F8D48
+0x37C82,,u16,15,1,?,,,,pedal,,raw,unknown,,1,F8D48
+0x37CA4,,s16,10,11,Gear row (0 = 1st),Engine speed,,0x37F96,pedal,Lift-off torque step 1,raw,probable,,,F8D48
+0x37D9A,,s16,10,11,Gear row (0 = 1st),Engine speed,,0x37F96,pedal,Lift-off torque step 2,raw,probable,,,F8D48
+0x37EA2,,u16,11,11,Gear row (0 = 1st),Engine speed,,0x37F96,pedal,Torque hold time after lift,raw,traced,,,F8D48
+0x37FC6,,u16,11,1,?,,0x37FAE,,pedal,,raw,unknown,,,F8D48
+0x38008,,s16,9,1,Engine speed,,0x37FF4,,egt,,raw,unknown,,,82700
+0x38026,,u16,17,1,Coolant temp,,,,egt,,raw,unknown,,,15181C
+0x3805C,,s16,33,17,Load,Engine speed,,,egt,Exhaust temperature base,raw,probable,,,151E42
+0x384C2,,s16,17,1,RAM 40003E26,,0x38886,,egt,,raw,unknown,,,151E42
+0x384FA,,s16,17,8,Vehicle speed,Intake air temp,,0x384E6,egt,,raw,unknown,,,151E42
+0x3860C,,u16,17,1,RAM 4000303A,,0x28C24,,egt,,raw,unknown,,,151E42
+0x38630,,u16,17,1,?,,,,egt,,raw,unknown,,,151E42
+0x38654,,u16,17,1,RAM 4000303A,,0x28C24,,egt,,raw,unknown,,,151E42
+0x38678,,u16,17,1,?,,,,egt,,raw,unknown,,,151E42
+0x3869E,,s16,9,9,RAM 40004792,Engine speed,0x38AF8,,egt,,raw,unknown,,,151E42
+0x38752,,u16,33,1,?,,,,egt,,raw,unknown,,,152532
+0x387E6,,s16,7,1,?,,,,egt,,raw,unknown,,,151E42
+0x38820,,u16,14,1,?,,0x38802,,egt,,raw,unknown,,,151978
+0x3883E,,s16,17,1,Coolant temp 2,,,,egt,,raw,unknown,,,151978
+0x38862,,u16,17,1,RAM 4000303A,,0x28C24,,egt,,raw,unknown,,,151E42
+0x388D8,,u16,17,1,?,,,,egt,,raw,unknown,,1,15211E
+0x388FC,,u16,17,1,?,,,,egt,,raw,unknown,,1,15211E
+0x38920,,u16,17,1,?,,,,egt,,raw,unknown,,1,152188
+0x38968,,u16,33,1,RAM 400039AC,,,,egt,,raw,unknown,,,1521E6
+0x38A04,,u16,9,1,?,,0x38A54,,egt,,raw,unknown,,,1523C6
+0x38A18,,u16,9,1,?,,0x38A68,,egt,,raw,unknown,,,1523C6
+0x38A2C,,u16,9,1,?,,0x38A7C,,egt,,raw,unknown,,,1521E6
+0x38A40,,u16,9,1,?,,0x38A90,,egt,,raw,unknown,,,1521E6
+0x38AAA,,u16,17,1,Coolant temp,,,,egt,,raw,unknown,,,15181C
+0x38ACE,,u16,17,1,Coolant temp 2,,,,egt,,raw,unknown,,,15260E
+0x38B18,,u16,11,1,?,,,,idle,,raw,unknown,,1,D24C8
+0x38B30,,u16,11,1,?,,,,idle,,raw,unknown,,1,D24C8
+0x38B5E,,u16,8,17,?,Coolant temp,,,idle,,raw,unknown,,,D41BC
+0x38C70,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D41BC
+0x38C94,,u16,17,1,?,,,,idle,,raw,unknown,,1,D41BC
+0x38CD2,,u16,17,1,?,,,,idle,,raw,unknown,,1,D138C
+0x38CF6,,u16,17,1,?,,,,idle,,raw,unknown,,1,D138C
+0x38D20,,u16,17,1,Coolant temp 2,,,,idle,,raw,unknown,,,D1A20
+0x38D44,,u16,17,1,Coolant temp 2,,,,idle,,raw,unknown,,,D1A20
+0x38D98,,s16,10,1,Coolant temp,,0x38D82,,idle,,raw,unknown,,,CEF70
+0x38DAE,,s16,10,1,?,,,,idle,,raw,unknown,,,CEF70
+0x38FE6,,u16,17,1,?,,,,idle,,raw,unknown,,,D0066
+0x3900A,,u16,17,1,?,,,,idle,,raw,unknown,,,D0066
+0x3903E,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D211C
+0x39094,,u16,5,5,Vehicle speed,Coolant temp,0x39086,0x3907A,idle,,raw,unknown,,,D488E
+0x390D2,,u16,7,17,Barometric pressure,Coolant temp,,,idle,Idle target 1,×0.125 rpm,probable,,,D4A58
+0x391C4,,u16,7,17,Barometric pressure,Coolant temp,,,idle,Idle target 2,×0.125 rpm,probable,,,D4A58
+0x392B6,,u16,7,17,Barometric pressure,Coolant temp,,,idle,Idle target 3,×0.125 rpm,probable,,,D4A58
+0x393A6,,u16,17,1,Coolant temp,,,,idle,Idle speed adder 1,×0.125 rpm,probable,,,D3F94
+0x393CA,,u16,17,1,?,,,,idle,,raw,unknown,,1,D3F94
+0x393EE,,u16,17,1,?,,,,idle,,raw,unknown,,1,D3F94
+0x39412,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D3F94
+0x39436,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D3F94
+0x3946A,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D534C
+0x394B6,,s16,11,1,?,,0x3949E,,idle,,raw,unknown,,,D204C
+0x394D0,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D211C
+0x394F4,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D211C
+0x39518,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D211C
+0x3953C,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D211C
+0x39560,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D211C
+0x39584,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D211C
+0x395A8,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D211C
+0x395CC,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D211C
+0x395F6,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D267A
+0x3961C,,u16,7,17,Barometric pressure,Coolant temp,0x3970C,,idle,,raw,unknown,,,D267A
+0x3971C,,s16,17,1,Vehicle speed,,0x3AA96,,idle,,raw,unknown,,,D279A
+0x3978A,,s16,7,1,Barometric pressure,,,,idle,,raw,unknown,,,D11EE
+0x3979A,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D2970 D3DB0
+0x397BE,,u16,17,1,?,,,,idle,,raw,unknown,,,D2970
+0x397E2,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D3CC0
+0x39806,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D3CC0
+0x3982A,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D3CC0
+0x3985A,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D267A
+0x39900,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0EDC
+0x3998C,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0EDC
+0x399B2,,u16,7,17,?,?,,0x39D30,idle,,raw,unknown,,,CDDCE
+0x39AA4,,u16,7,17,?,?,,,idle,,raw,unknown,,,CDDCE
+0x39BC0,,u16,21,1,?,,,,idle,,raw,unknown,,,CDDCE
+0x39BEC,,u16,21,1,?,,,,idle,,raw,unknown,,,CDDCE
+0x39C18,,u16,21,1,?,,0x39B94,,idle,,raw,unknown,,,CDDCE
+0x39C44,,u16,21,1,?,,,,idle,,raw,unknown,,,CDDCE
+0x39C70,,u16,21,1,?,,0x39B94,,idle,,raw,unknown,,,CDDCE CDF4C
+0x39CCC,,u16,5,1,?,,0x39CC0,,idle,,raw,unknown,,,CDAD4
+0x39D54,,s16,33,1,?,,,,idle,,raw,unknown,,,CEE10
+0x39D9A,,s16,7,17,?,?,,0x39D30,idle,,raw,unknown,,,CEE10
+0x39E8A,,s16,33,1,?,,,,idle,,raw,unknown,,,CEE10
+0x39ECE,,s16,33,1,?,,,,idle,,raw,unknown,,,CEE10
+0x39F12,,s16,10,1,Coolant temp,,0x38D82,,idle,,raw,unknown,,,CECE0
+0x39F28,,s16,10,1,?,,,,idle,,raw,unknown,,,CECE0
+0x39F3E,,s16,10,1,?,,,,idle,,raw,unknown,,,CECE0
+0x39F60,,u16,19,1,?,,,,idle,,raw,unknown,,1,CEF70
+0x39F88,,u16,19,1,?,,,,idle,,raw,unknown,,1,CEF70
+0x39FB0,,u16,19,1,?,,,,idle,,raw,unknown,,1,CEF70
+0x39FD8,,u16,19,1,?,,,,idle,,raw,unknown,,1,CEF70
+0x3A00C,,u16,21,1,?,,,,idle,,raw,unknown,,,D3AD8
+0x3A05A,,u16,9,1,?,,,,idle,,raw,unknown,,1,D45EC
+0x3A06E,,u16,9,1,?,,,,idle,,raw,unknown,,1,D45EC
+0x3A0B6,,u16,10,1,Engine speed,,0x3A0A0,,idle,,raw,unknown,,,D357E
+0x3A0CC,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D357E
+0x3A0F0,,s16,9,1,RAM 400053F2,,0x3A104,,idle,,raw,unknown,,,D357E
+0x3A118,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0372
+0x3A15A,,u16,8,1,Coolant temp,,,,idle,,raw,unknown,,,D3254
+0x3A16C,,s16,8,1,Coolant temp,,,,idle,,raw,unknown,,,D3254
+0x3A17E,,s16,8,1,Coolant temp,,,,idle,,raw,unknown,,,D357E
+0x3A190,,s16,5,1,?,,,,idle,,raw,unknown,,,D357E
+0x3A19C,,u16,9,1,?,,,,idle,,raw,unknown,,1,D357E
+0x3A1B8,,u16,6,1,Vehicle speed,,0x3A1C6,,idle,,raw,unknown,,,D4584
+0x3A1D8,,u16,17,1,?,,,,idle,,raw,unknown,,1,D4EBC
+0x3A1FC,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D4EBC
+0x3A23C,,u16,11,1,?,,,,idle,,raw,unknown,,1,D24C8
+0x3A254,,u16,11,1,?,,,,idle,,raw,unknown,,1,D24C8
+0x3A26E,,s16,8,17,?,Coolant temp,,,idle,,raw,unknown,,,D4A58
+0x3A382,,u16,8,17,?,?,,,idle,,raw,unknown,,1,D4A58
+0x3A4AE,,u16,8,1,Vehicle speed,,0x3A49C,,idle,,raw,unknown,,,D4C7A
+0x3A4CA,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0858 D0CF8
+0x3A4F0,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D534C
+0x3A520,,u16,5,1,RAM 4000010E,,0x3A514,,idle,,raw,unknown,,,D509A
+0x3A532,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D4A58
+0x3A556,,u16,17,1,?,,,,idle,,raw,unknown,,,D4A58
+0x3A5A4,,s16,33,1,?,,0x39CEC,,idle,,raw,unknown,,,CEE10
+0x3A5E8,,s16,33,1,?,,,,idle,,raw,unknown,,,CEE10
+0x3A62E,,u16,19,1,?,,,,idle,,raw,unknown,,1,CEF70
+0x3A670,,s16,10,1,?,,0x3A65A,,idle,,raw,unknown,,,D386E
+0x3A696,,u16,7,1,Speed error,,0x3A686,,idle,,raw,unknown,,,D386E
+0x3A6A8,,u16,9,1,Intake air temp,,0x206EC,,idle,,raw,unknown,,,D50EC
+0x3A6D8,,u16,10,1,Coolant temp,,0x3A6C2,,idle,,raw,unknown,,,D2F30
+0x3A73A,,u16,6,8,?,?,,,idle,,raw,unknown,,1,D3036
+0x3A79E,,u16,6,8,?,?,,,idle,,raw,unknown,,,D3036
+0x3A802,,u16,6,8,?,?,,,idle,,raw,unknown,,1,D3036
+0x3A872,,u16,6,1,?,,0x3A864,,idle,,raw,unknown,,,D3036
+0x3A894,,s16,5,1,Idle target,,0x39CC0,,idle,,raw,unknown,,,D2DAE
+0x3A8D2,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0858
+0x3A8F6,,u16,17,1,?,,,,idle,,raw,unknown,,1,D0A0E
+0x3A91A,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0858
+0x3A93E,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0A0E
+0x3A96E,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0858
+0x3A992,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0858
+0x3A9B6,,u16,17,1,?,,,,idle,,raw,unknown,,1,D0A0E
+0x3A9DA,,u16,17,1,?,,,,idle,,raw,unknown,,1,D0A0E
+0x3A9FE,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0858
+0x3AA22,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0858
+0x3AA46,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0A0E
+0x3AA6A,,s16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D0A0E
+0x3AD44,,s16,4,1,?,,,,idle,,raw,unknown,,1,D48DA
+0x3AD4E,,u16,4,1,Coolant temp,,,,idle,,raw,unknown,,,D48DA
+0x3AD98,,u16,6,1,?,,0x3AD8A,,idle,,raw,unknown,,,D3036
+0x3ADE2,,u16,8,1,RAM 40004E20,,0x3ADD0,,idle,,raw,unknown,,,D2F30
+0x3AE08,,u16,5,1,Coolant temp,,0x3ADFC,,idle,,raw,unknown,,,CF1E4
+0x3AE14,,u16,5,1,Coolant temp,,0x3ADFC,,idle,,raw,unknown,,,CF1E4
+0x3AE20,,u16,5,1,Coolant temp,,0x3ADFC,,idle,,raw,unknown,,,CF1E4
+0x3AE5E,,u16,7,1,Coolant temp,,0x3AE4E,,idle,,raw,unknown,,,D3CC0
+0x3AE7E,,u16,7,1,?,,,,idle,,raw,unknown,,1,D2970
+0x3AE8E,,u16,7,1,?,,,,idle,,raw,unknown,,,D2970
+0x3AEA0,,u16,12,1,Coolant temp,,,,idle,,raw,unknown,,,D41BC
+0x3AEBE,,u16,17,1,Coolant temp,,,,idle,Idle speed adder 2,×0.125 rpm,probable,,,D3F94
+0x3AEE4,,u16,17,1,Coolant temp,,,,idle,,raw,unknown,,,D5144
+0x3AF0E,,u16,7,1,Barometric pressure,,,,idle,Idle speed against altitude,×0.125 rpm,probable,,,D534C
+0x3AF20,,u16,6,1,Charge temp,,0x3AF2E,,idle,,raw,unknown,,,D41BC
+0x3AF54,,u16,4,5,Knock learning,Intake air temp,0x3AF48,0x3AF3C,idle,Idle speed against intake temp,×0.125 rpm,probable,,,D4C7A
+0x3AFA4,,s16,8,5,Speed error,Engine speed,0x3AF90,0x3AF84,idle,,raw,unknown,,,1576DA
+0x3AFF8,,s16,8,5,Speed error,Engine speed,0x3AF90,0x3AF84,idle,,raw,unknown,,,1576DA
+0x3B04C,,s16,8,5,Speed error,Engine speed,0x3AF90,0x3AF84,idle,,raw,unknown,,,1576DA
+0x3B09E,,u16,9,1,Coolant temp,,,,idle,,raw,unknown,,,157E5A
+0x3B0D0,,u16,11,1,RAM 40004C6C,,0x3B0E8,,torque,,raw,unknown,,,FE0E0 1576DA
+0x3B212,,u16,11,1,RAM 40004D36,,0x3B1FA,,torque,,raw,unknown,,,1576DA
+0x3B254,,u16,8,8,Pedal or throttle,Vehicle speed,0x3B22E,0x3B240,torque,,raw,unknown,,,1576DA
+0x3B2D8,,u16,6,8,Gearbox or oil temp,Vehicle speed,0x3B33A,0x3B240,torque,,raw,unknown,,,1576DA
+0x3B34C,,s16,11,8,?,Pedal or throttle,,0x3B22E,torque,,raw,unknown,,,1576DA
+0x3B3FE,,u16,8,1,?,,,,torque,,raw,unknown,,1,157A44
+0x3B410,,u16,8,1,?,,,,fuel,,raw,unknown,,1,157A44
+0x3B424,,u16,17,1,Coolant temp,,,,fuel,,raw,unknown,,,B5ADC
+0x3B470,,u16,33,6,?,RAM 400054E6,0xB4DF8,,fuel,,raw,unknown,,,B5058
+0x3B600,,u16,5,17,Engine speed,Coolant temp,,0x20712,fuel,Cranking AFR,×0.000488281 AFR,traced,,,B524C
+0x3B6AE,,u16,5,17,Engine speed,Coolant temp,,0x20712,fuel,Cranking AFR (alternate),×0.000488281 AFR,traced,,,B524C
+0x3B75F,,u8,17,24,Engine speed,RAM 40003016,,0xF133E,fuel,Base open-loop AFR,×0.125 AFR,traced,,,B5498 B5D94
+0x3B8FE,,u16,17,1,Battery voltage,,,,fuel,,raw,unknown,,,B4D9C
+0x3B922,,u8,17,1,Coolant temp,,0x241D8,,fuel,,raw,unknown,,,B53D8
+0x3B936,,u16,17,1,Coolant temp,,0x241D8,,fuel,,raw,unknown,,,B5344
+0x3B95B,,u8,17,19,RAM 400041E2,Engine speed,0x3B448,0x29740,fuel,Injection correction 3 (mappack),×0.0078125 ×,probable,,,B4E54 B5430
+0x3BAA2,,u16,9,1,?,,,,fuel,,raw,unknown,,,B5D28
+0x3BD68,,u8,6,1,Coolant temp 2,,,,fuel,,raw,unknown,,,B9580
+0x3BD72,,s16,5,8,Engine speed,Spark efficiency loss,0x3BDD6,0x3BDC4,fuel,Lambda change for spark retard,×3.05176e-05 λ,traced,,,B555C
+0x3BDE3,,u8,20,15,Load,Engine speed,0x3BF32,0x3BF12,fuel,Weight of retard enrichment,×0.0078125 ×,traced,,,B555C
+0x3BF5F,,u8,20,15,Load,Engine speed,0x3C0AE,0x3C08E,fuel,High-load lambda,×0.0078125 λ,traced,,,B555C
+0x3C0E6,,u16,7,7,Load,Engine speed,0x3C15A,0x3C14A,fuel,,raw,unknown,,,B555C
+0x3C180,,u16,8,1,Coolant temp 2,,0x3C192,,fuel,,raw,unknown,,,B555C
+0x3C1A6,,u16,7,7,Coolant temp,Engine speed,0x3C21A,0x3C20A,fuel,,raw,unknown,,,B555C
+0x3C242,,u16,7,1,?,,0x3C232,,spark,,raw,unknown,,,152B1C
+0x3C3EB,,s8,19,20,Engine speed,Load,0x3CF82,0x3CF58,spark,Base spark A (good fuel),×0.5 +10 °,traced,,,B555C F0124 F0368
+0x3C56A,,s8,15,9,?,?,,,spark,Cranking spark 1,×0.5 °,traced,,1,EFDE4
+0x3C5F4,,s8,15,9,?,?,,,spark,Cranking spark 2,×0.5 °,traced,,1,EFDE4
+0x3C67E,,s8,19,20,Engine speed,Load,0x3CF82,0x3CF58,spark,Optimum spark (torque model),×0.5 +10 °,traced,,,B555C F0368
+0x3C7FD,,s8,11,20,Charge temp,Load,0x3CF14,0x3CF58,spark,Charge-temperature spark correction (idle flag),×0.5 °,traced,,,EFED4
+0x3C8DC,,s8,11,20,Charge temp,Load,0x3CF14,0x3CF58,spark,Charge-temperature spark correction,×0.5 °,traced,,,EFED4
+0x3C9BB,,s8,19,7,Engine speed,RAM 40003E26,0x3CF82,0x3CFEE,spark,,raw,unknown,,,F0098
+0x3CA43,,s8,15,20,Coolant temp,Load,0x3CF38,0x3CF58,spark,Coolant spark correction,×0.5 °,traced,,,EFFF8
+0x3CBF3,,s8,19,20,Engine speed,Load,0x3CF82,0x3CF58,spark,Spark added in power enrichment,×0.5 °,traced,,,F0268
+0x3D128,,u8,7,1,Engine speed,,0x3CF04,,spark,,raw,unknown,,,EE77C
+0x3D148,,u16,17,17,Battery voltage,Coolant temp,,,spark,Dwell correction,×3.05176e-05 ×,probable,,,EEC00 EECF8
+0x3D38C,,u16,9,1,Vehicle speed,,0x3CFFE,,spark,,raw,unknown,,,EFED4
+0x3D3AE,,u16,19,20,Engine speed,Load,0x3CF82,0x3CF58,spark,Charge-temperature correction weight,×3.05176e-05 ×,probable,,,EFED4
+0x3D6A8,,s8,10,1,Engine speed,,0x3CFD8,,spark,,raw,unknown,,,EE868
+0x3D6B4,,u16,15,1,Coolant temp,,0x2009E,,spark,,raw,unknown,,,EE930
+0x3D6D4,,u16,15,1,?,,,,spark,,raw,unknown,,1,EE930
+0x3D6F4,,u16,15,1,?,,,,spark,,raw,unknown,,,EE930
+0x3D714,,u16,15,1,?,,,,spark,,raw,unknown,,1,EE930
+0x3D734,,s8,15,1,Coolant temp,,0x3CF38,,spark,,raw,unknown,,,EFFF8
+0x3D746,,s8,19,20,Engine speed,Load,0x3CF82,0x3CF58,spark,Base spark B (after knock),×0.5 +10 °,traced,,,F0124 F0368
+0x3D8C4,,u16,17,1,Battery voltage,,,,spark,,raw,unknown,,,EEC00
+0x3D8EA,,u16,17,20,Battery voltage,Engine speed,,,spark,Coil dwell,raw,traced,,,EEC00 EECF8
+0x3DB94,,u16,19,1,Engine speed,,0x3CF82,,spark,,raw,unknown,,,F0814
+0x3DBBC,,u16,6,1,Pedal or throttle,,0x3DBCA,,spark,,raw,unknown,,,EE930
+0x3DC24,,s16,11,1,?,,,,spark,,raw,unknown,,,EF824
+0x3DC62,,u16,3,1,Coolant temp,,0x3DC3C,,spark,,raw,unknown,,,F09C8
+0x3DC6B,,s8,17,3,Speed error,Coolant temp,0x3DC00,0x3DC3C,spark,,raw,unknown,,,F09C8
+0x3DCA0,,u16,8,1,Coolant temp 2,,0x3DC44,,spark,,raw,unknown,,,EEB34
+0x3DCB4,,u16,8,9,?,?,,,spark,,raw,unknown,,1,EF97E
+0x3DD48,,u16,8,9,?,?,,,spark,,raw,unknown,,1,EF97E
+0x3DDDC,,u8,7,1,Engine speed,,0x3CF04,,spark,,raw,unknown,,,EFAC0
+0x3DDFE,,u16,13,4,Engine speed,Load,0x3DFAC,0x3DFC8,spark,,raw,unknown,,,F05EE
+0x3DE6A,,u16,13,4,Engine speed,Load,0x3DFAC,0x3DFC8,spark,,raw,unknown,,,F05EE
+0x3DED6,,u16,13,4,Engine speed,Load,0x3DFAC,0x3DFC8,spark,,raw,unknown,,,F05EE
+0x3DF42,,u16,13,4,Engine speed,Load,0x3DFAC,0x3DFC8,spark,,raw,unknown,,,F05EE
+0x3E014,,u16,6,1,Knock learning,,0x3E006,,spark,,raw,unknown,,,F0814
+0x3E024,,s16,19,5,Engine speed,Charge temp,0x3DFD2,0x3DFFA,spark,,raw,unknown,,,F0814
+0x3E0E6,,s16,19,5,Engine speed,Charge temp,0x3DFD2,0x3DFFA,spark,,raw,unknown,,,F0814
+0x3E1A8,,u16,19,5,Engine speed,Charge temp,0x3DFD2,0x3DFFA,spark,,raw,unknown,,,F0814
+0x3E26A,,u16,19,20,?,?,,,spark,,raw,unknown,,1,EFDC2
+0x3E565,,u8,6,11,Engine speed,Spark retard,0x3CEF6,0x3DC24,spark,Spark efficiency against retard,×0.0078125 ×,traced,,,51382 B555C
+0x3E640,,u16,17,1,?,,,,spark,,raw,unknown,,1,AE25A
+0x3E70E,,u16,17,1,Coolant temp 2,,0x3E600,,unk,,raw,unknown,,,ADA12
+0x3EB04,,u32,4,1,Coolant temp 2,,0x3E674,,unk,,raw,unknown,,,AD68C AED58
+0x3EB18,,s16,8,1,RAM 40003AF2,,0xAD5C6,,unk,,raw,unknown,,,AED58
+0x3EB36,,u16,5,1,?,,0x3EB66,,unk,,raw,unknown,,,AE09C
+0x3EB7C,,u16,6,1,Engine speed,,,,unk,,raw,unknown,,,AEF24
+0x3EF38,,u16,17,1,?,,,,unk,,raw,unknown,,1,AE25A
+0x3EFEE,,s16,5,1,RAM 40003318,,0x3EFC2,,cool,Fan temperature threshold 1,×0.0078125 °C,probable,,,8C8C8
+0x3EFFA,,s16,5,1,RAM 40003318,,0x3EFC2,,cool,Fan temperature threshold 2,×0.0078125 °C,probable,,,8C8C8
+0x3F006,,s16,5,1,RAM 40003318,,0x3EFC2,,cool,Fan temperature threshold 3,×0.0078125 °C,probable,,,8C8C8
+0x3F042,,u16,4,10,?,RAM 4000351C,0x3F020,0x3F02A,air,,raw,unknown,,,A07F8
+0x3F094,,s16,10,1,RAM 4000351C,,0x3F02A,,air,,raw,unknown,,,A0848
+0x3F0B4,,s16,7,1,?,,,,torque,,raw,unknown,,,FBE20
+0x3F0C4,,s16,7,1,?,,,,torque,,raw,unknown,,,FBE20
+0x3F0E2,,u16,6,1,Barometric pressure,,,,turbo,,raw,unknown,,,14DCE0
+0x3F0F0,,u16,6,1,Barometric pressure,,,,turbo,,raw,unknown,,,14DCE0
+0x64848,,s16,8,8,Vehicle speed,Engine speed,0x64834,0x64822,unk,,raw,unknown,,,13960C
+0x648CA,,u16,7,1,?,,,,unk,,raw,unknown,,,4E438
+0x648FC,,s16,17,15,Engine speed,Gearbox or oil temp,0x64AFC,,unk,,raw,unknown,,,13D2CC
+0x64B4E,,u16,10,1,RAM 4000C4E4,,0x64B38,,unk,,raw,unknown,,,13960C
+0x64C18,,s16,5,1,Pedal or throttle,,0x64C0C,,unk,,raw,unknown,,,13CDCC
+0x64C4E,,u16,17,1,Coolant temp 2,,,,unk,,raw,unknown,,,53270
+0x66D4A,,u16,9,9,Coolant temp,Coolant temp 2,,,unk,,raw,unknown,,,DDFEC
+0x66DF0,,u16,4,1,Charge temp,,,,unk,,raw,unknown,,,DDFEC
+0x66E3A,,u16,11,1,Battery voltage,,,,diag,,raw,unknown,,,86E10 86F0A
+0x66F46,,u16,19,9,Engine speed,Barometric pressure,,,turbo,Overboost limit,×0.00390625 kPa,traced,,,15931E
+0x670A0,,u16,19,9,Engine speed,Barometric pressure,,,turbo,Overboost limit (second check),×0.00390625 kPa,probable,,,159692
+0x671FE,,u16,9,1,Barometric pressure,,,,diag,,raw,unknown,,,1591D0
+0x67218,,u16,9,1,RAM 4000479C,,,,diag,,raw,unknown,,,15931E
+0x6722C,,u16,12,1,Intake air temp,,,,diag,,raw,unknown,,,15931E
+0x67246,,u16,19,1,Engine speed,,,,diag,,raw,unknown,,,159228
+0x67272,,u16,19,1,Engine speed,,,,diag,,raw,unknown,,,159228
+0x6729A,,u8,21,1,RAM 40005604,,,,diag,,raw,unknown,,,159228
+0x672BE,,u16,9,1,RAM 4000479C,,,,diag,,raw,unknown,,,159692
+0x672D2,,u16,12,1,Intake air temp,,,,diag,,raw,unknown,,,159692
+0x67378,,u16,9,1,RAM 40005618,,0x67364,,turbo,Overboost margin 1,×0.00390625 kPa,traced,,,15931E
+0x6738C,,u16,9,1,RAM 40005618,,0x67364,,turbo,Overboost margin 2,×0.00390625 kPa,traced,,,15931E
+0x6744E,,u16,8,9,RAM 40005834,RAM 40005838,,,unk,,raw,unknown,,,16CFC
+0x674EA,,u16,17,1,Vehicle speed,,,,unk,,raw,unknown,,,16E80
+0x67510,,u16,9,9,Vehicle speed,RAM 40006048,,,unk,,raw,unknown,,,16DF8
+0x67682,,u16,17,1,RAM 40005AD2,,,,unk,,raw,unknown,,,A3D14 A62A4
+0x67782,,u16,17,1,Temperature 52BC,,,,unk,,raw,unknown,,,A8110
+0x677A6,,u16,17,1,Temperature 52BC,,,,unk,,raw,unknown,,,A4310
+0x677CA,,u16,17,1,RAM 40005AD2,,,,unk,,raw,unknown,,,A39CC
+0x677EE,,u16,17,1,RAM 40005AD2,,,,unk,,raw,unknown,,,A4310
+0x6783A,,s16,9,1,RAM 40005AD2,,,,unk,,raw,unknown,,,A7D94
+0x6784E,,s16,9,1,RAM 40005AD2,,,,unk,,raw,unknown,,,A7E68
+0x67862,,s16,17,1,RAM 40005AD2,,,,unk,,raw,unknown,,,A82B0
+0x67886,,s16,17,1,RAM 40005AD2,,,,unk,,raw,unknown,,,A82B0
+0x678AA,,s16,17,1,RAM 40005AD2,,,,unk,,raw,unknown,,,A82B0
+0x678CE,,s16,11,1,RAM 40005B00,,,,unk,,raw,unknown,,,A82B0
+0x678E6,,s16,11,1,RAM 40005B00,,,,unk,,raw,unknown,,,A82B0
+0x678FE,,u16,17,1,RAM 400054E6,,,,unk,,raw,unknown,,,A8110
+0x67946,,u16,17,1,RAM 4000527E,,,,unk,,raw,unknown,,,A5274
+0x6796A,,u16,17,1,RAM 40003906,,,,unk,,raw,unknown,,,A8110
+0x67A42,,s16,11,1,Time since start,,,,unk,,raw,unknown,,,A82B0
+0x67B0E,,u16,17,1,Coolant temp 2,,,,unk,,raw,unknown,,,A37F8
+0x67B34,,u16,17,1,RAM 40005B00,,,,unk,,raw,unknown,,,A7A5C
+0x67B58,,u16,17,1,?,,0xF1458,,unk,,raw,unknown,,,A24B4
+0x67B84,,s16,17,9,RAM 40005AD2,RAM 40005A86,,,unk,,raw,unknown,,,A24B4
+0x67CC0,,u16,26,1,?,,,,unk,,raw,unknown,,1,A24B4
+0x67D1E,,s16,17,1,RAM 40005AD2,,,,unk,,raw,unknown,,,A4290
+0x67D9A,,u16,9,1,Barometric pressure,,0x67DAE,,unk,,raw,unknown,,,A660C
+0x67E6A,,u16,5,5,Coolant temp 2,?,0x67E50,0x67E5C,unk,,raw,unknown,,,A8FA0
+0x67EBC,,u16,5,1,?,,0x67EB0,,unk,,raw,unknown,,,A9086
+0x67F22,,u16,16,1,?,,,,unk,,raw,unknown,,,A9D1E
+0x67F44,,u16,5,1,RAM 4000303A,,0xA9C70,,unk,,raw,unknown,,,A9C80
+0x67FA4,,u16,9,1,?,,,,unk,,raw,unknown,,1,90A30
+0x680FC,,u16,33,1,?,,,,unk,,raw,unknown,,,AF6DE
+0x68146,,u16,33,1,RAM 40005282,,,,unk,,raw,unknown,,,AF6DE
+0x68410,,u16,21,1,RAM 40005E8C,,0x683AE,,unk,,raw,unknown,,,CD606
+0x6843C,,u16,21,1,Modelled exhaust temp,,,,unk,,raw,unknown,,,CD606
+0x68468,,u16,21,1,RAM 40005E8C,,,,unk,,raw,unknown,,,CD536
+0x68553,,u8,17,9,Engine speed,Pedal or throttle,,,diag,,raw,unknown,,,15C2CA 15C542
+0x685EF,,u8,17,9,Engine speed,Pedal or throttle,,,diag,,raw,unknown,,,15C2CA 15C4AE
+0x6868A,,u8,17,1,Engine speed,,,,diag,,raw,unknown,,,15C42C
+0x688D2,,u16,9,1,Engine speed,,,,diag,,raw,unknown,,,DDDA0
+0x688EA,,u16,9,1,Engine speed,,,,diag,,raw,unknown,,,DD518 DDA1E
+0x68A4A,,u16,10,1,?,,,,diag,,raw,unknown,,,DEA18
+0x68A8B,,u8,13,9,Engine speed,RAM 40006182,,,diag,,raw,unknown,,,DEA18
+0x68B04,,u16,8,5,?,RAM 40006182,,,diag,,raw,unknown,,,DEA18
+0x69133,,u8,13,9,Engine speed,RAM 40006182,,,diag,,raw,unknown,,,DEA18
+0x691AB,,u8,13,9,Engine speed,RAM 40006182,,,diag,,raw,unknown,,,DEA18
+0x697FF,,u8,16,17,Engine speed,RAM 40006048,0xF12E6,,diag,,raw,unknown,,,DF4E0
+0x69912,,u8,16,17,Engine speed,RAM 40006048,0xF12E6,,diag,,raw,unknown,,,DF4E0
+0x69A28,,u16,21,7,Engine speed,Barometric pressure,0x146708,,diag,,raw,unknown,,,DF94C 14C0D4
+0x69B50,,u16,17,1,Coolant temp,,,,diag,,raw,unknown,,,DF94C 14C0D4
+0x69B7E,,u16,21,7,Engine speed,Manifold pressure,0xDF066,,diag,,raw,unknown,,,DF4E0
+0x6A0E6,,u16,9,1,RAM 40005516,,,,diag,,raw,unknown,,,113220
+0x6A252,,u16,12,1,Engine speed,,0x3CFBE,,diag,,raw,unknown,,,15DE90
+0x6A26C,,u16,12,1,Engine speed,,0x3CFBE,,diag,,raw,unknown,,,15DE90
+0x6A35E,,u16,7,1,?,,,,torque,,raw,unknown,,,FE82C
+0x6A370,,u16,6,1,RAM 40004796,,,,torque,,raw,unknown,,,FE868
+0x6A37E,,s16,5,1,Coolant temp,,,,torque,,raw,unknown,,,FE948
+0x6A38A,,s16,8,1,Charge temp,,,,torque,,raw,unknown,,,FE948
+0x6A3A2,,s16,10,17,Engine speed,Load,0x6A6DC,,torque,,raw,unknown,,,FE8FC
+0x6A4F8,,u16,29,1,Load,,,,torque,,raw,unknown,,,FE948
+0x6A534,,u16,29,1,Load,,,,torque,,raw,unknown,,,FE948
+0x6A570,,s16,13,1,?,,,,torque,,raw,unknown,,,FE89C
+0x6A58E,,s16,13,11,?,?,,,torque,,raw,unknown,,,FE89C
+0x6A710,,u16,8,1,Coolant temp,,,,torque,,raw,unknown,,,FEA18
+0x6A724,,s16,5,8,Idle target,?,,,torque,,raw,unknown,,,FEB08
+0x6A78A,,s16,5,9,Idle target,Load,,0x6A6FC,torque,,raw,unknown,,,FEB08
+0x6A7E8,,s16,10,1,Speed error,,0x6A6AE,,torque,,raw,unknown,,,FF1CC
+0x6A7FE,,s16,10,1,Speed error,,0x6A6AE,,torque,,raw,unknown,,,FF1CC
+0x6A818,,s16,10,4,Speed error,Coolant temp,0x6A6AE,0x6A6F2,torque,,raw,unknown,,,FF1CC
+0x6A8A3,,u8,9,11,Engine speed,?,0x6A88E,,torque,,raw,unknown,,,FE77C
+0x6A90C,,s16,7,1,Coolant temp 2,,0x30262,,torque,,raw,unknown,,,FE648
+0x6A920,,u16,5,1,Coolant temp,,0xFE766,,torque,,raw,unknown,,,FE3E4
+0x6A938,,s16,8,11,Coolant temp,Engine speed,,0x6A9EA,torque,,raw,unknown,,,FE598
+0x6AA1A,,s16,16,1,?,,,,unk,,raw,unknown,,,FF6A8
+0x6AA3C,,s16,16,1,?,,,,unk,,raw,unknown,,,FF6A8
+0x6AB3C,,u32,9,1,Coolant temp,,,,unk,,raw,unknown,,,14F93C
+0x6AB62,,u16,9,1,Coolant temp,,,,unk,,raw,unknown,,,14F93C
+0x6AB78,,u16,9,6,RAM 4000312C,RAM 40003110,0x6AB18,0x6AAFC,unk,,raw,unknown,,,14F52C 14F93C
+0x6ABE8,,u16,5,1,?,,0x6AB2E,,unk,,raw,unknown,,,14F6E8
+0x6ABF8,,u32,9,1,Coolant temp,,,,unk,,raw,unknown,,,14F7D4 14FAF4
+0x6AC1E,,u16,9,1,Coolant temp,,,,unk,,raw,unknown,,,14F7D4 14FAF4
+0x6AC32,,s16,9,1,Coolant temp,,0x6AB18,,unk,,raw,unknown,,,14F4A4 14F7D4
+0x6AC4A,,u16,9,6,Coolant temp,RAM 40003110,0x6AB18,0x6AAFC,unk,,raw,unknown,,,14F4A4 14F7D4
+0x6ACBA,,u16,5,1,?,,0x6AB2E,,unk,,raw,unknown,,,14F5C8
+0x6ACD6,,u16,5,1,Temperature 52BC,,0x150474,,unk,,raw,unknown,,,150594
+0x6ACE4,,u16,5,1,Temperature 52BC,,0x150480,,unk,,raw,unknown,,,150594
+0x6AD14,,s16,9,1,Coolant temp,,0x6AB18,,etc,,raw,unknown,,,14FAF4
+0x6AD28,,u16,9,1,Coolant temp,,0x6AB18,,etc,,raw,unknown,,,14FAF4
+0x6AD3E,,u16,9,1,Coolant temp,,0x6AB18,,etc,,raw,unknown,,,14FAF4
+0x6AD8E,,u16,11,1,?,,,,etc,,raw,unknown,,1,99F30
+0x6ADA6,,u16,11,1,RAM 4000366C,,,,etc,,raw,unknown,,,99F30
+0x6ADD8,,u16,11,1,?,,,,etc,,raw,unknown,,1,9A398
+0x6ADF0,,u16,11,1,RAM 4000366C,,,,etc,,raw,unknown,,,9A398
+0x6AE6E,,u16,11,1,?,,,,etc,,raw,unknown,,,9851C
+0x6AEA6,,s16,11,1,RAM 4000366C,,,,etc,,raw,unknown,,,994B0
+0x6AEBE,,s16,11,1,RAM 4000366C,,,,etc,,raw,unknown,,,994B0
+0x6AFF5,,u8,5,5,?,?,,,etc,,raw,unknown,,1,10A618
+0x6B011,,u8,5,5,?,?,,,egt,,raw,unknown,,1,10A618
+0x6B09B,,u8,5,5,?,?,,,egt,,raw,unknown,,1,10A618
+0x6B0B7,,u8,5,5,?,?,,,egt,,raw,unknown,,1,10A618
+0x6B0DA,,u16,8,1,Pressure 342A,,0x6B0EC,,egt,,raw,unknown,,,BD3B0
+0x6B110,,u16,8,1,RAM 40004080,,0x6B0FE,,egt,,raw,unknown,,,BD408
+0x6B136,,u16,8,1,RAM 40004046,,0x6B124,,egt,,raw,unknown,,,BD620
+0x6B17E,,u16,8,16,RAM 40001E48,RAM 40001E4C,0x6B148,0x6B15A,egt,,raw,unknown,,,BD620
+0x6B282,,u16,8,8,Engine speed,RAM 40004030,0x6B39A,0x6B388,egt,,raw,unknown,,,BD49C
+0x6B306,,u16,8,8,Engine speed,RAM 40004030,0x6B39A,0x6B388,egt,,raw,unknown,,,BD49C
+0x6B3D6,,u16,8,8,RAM 40003E26,RAM 40004082,0x6B3C2,0x6B3B0,egt,,raw,unknown,,,BD9F4
+0x6B47E,,u16,8,8,RAM 40003E26,RAM 40004082,0x6B46A,0x6B458,egt,,raw,unknown,,,BD9F4
+0x6B510,,u16,6,1,RAM 40004092,,0x6B502,,egt,,raw,unknown,,,BDAC4
+0x6B52A,,u16,5,1,Coolant temp,,0x6B51E,,egt,,raw,unknown,,,BDAC4
+0x6B544,,u16,6,1,Modelled exhaust temp,,0x6B536,,egt,,raw,unknown,,,BDAC4
+0x6B560,,u16,5,1,RAM 40003E26,,0x6B554,,egt,,raw,unknown,,,BDAC4
+0x6B59A,,u16,22,1,Coolant temp 2,,0x6B56C,,egt,,raw,unknown,,,BDD1C
+0x6B638,,s16,22,1,RAM 40004052,,0x6B60A,,egt,,raw,unknown,,,BE2C0
+0x6B66E,,u16,9,1,RAM 400040C8,,0x6B682,,egt,,raw,unknown,,,BE1A8
+0x6B698,,s16,11,1,RAM 40004052,,0x6B6B0,,egt,,raw,unknown,,,BE1A8
+0x6B72C,,u16,15,20,RAM 400040C8,Engine speed,0x6B70A,0x6B6E0,egt,,raw,unknown,,,BE41C
+0x6B9AC,,u16,8,8,RAM 40004052,RAM 40004046,0x6B986,0x6B998,egt,,raw,unknown,,,BE4A0
+0x6BA40,,u16,21,1,RAM 40004044,,0x6BA6C,,egt,,raw,unknown,,,BE9EC
+0x6BA9E,,u16,10,12,Pressure 342A,Engine speed,0x6BBAA,0x6BB90,egt,,raw,unknown,,,BE9EC
+0x6BBFE,,u16,12,1,Time 1CB8,,,,egt,,raw,unknown,,,BD828
+0x6BCCA,,u16,5,9,Barometric pressure,RAM 40004030,0x6BCBC,0x6BCA8,egt,,raw,unknown,,,BF668
+0x6BD28,,u16,5,9,Barometric pressure,RAM 40004030,0x6BCBC,0x6BCA8,egt,,raw,unknown,,,BF748
+0x6BD86,,s16,5,9,Barometric pressure,RAM 40004030,0x6BCBC,0x6BCA8,egt,,raw,unknown,,,BF928
+0x6BDE4,,s16,8,9,Engine speed,RAM 40004030,0x6BEA0,0x6BCA8,egt,,raw,unknown,,,BFB84
+0x6BEB2,,s16,5,1,Barometric pressure,,0x6BCBC,,egt,,raw,unknown,,,BFB84
+0x6BEF8,,u16,9,1,Coolant temp,,,,unk,,raw,unknown,,,92008 934D8
+0x6BF0E,,u16,9,1,Temperature 3396,,0x6C572,,unk,,raw,unknown,,,91978
+0x6BF22,,u16,9,1,Coolant temp,,,,unk,,raw,unknown,,,91B8E
+0x6BF48,,u16,9,9,?,?,,,unk,,raw,unknown,,1,92008
+0x6C000,,u16,9,1,Temperature 3396,,0x6C572,,unk,,raw,unknown,,,91978
+0x6C016,,u16,8,9,?,Temperature 3396,0x6C1DE,0x6C572,unk,,raw,unknown,,,92F86
+0x6C0AA,,u16,17,9,RAM 400033A4,Temperature 33A6,0x6C1F0,0x6C572,unk,,raw,unknown,,,92DD2
+0x6C216,,u16,17,7,Engine speed,Barometric pressure,,,unk,,raw,unknown,,,91BD4
+0x6C324,,u16,9,9,?,RAM 40003338,,0x918E8,unk,,raw,unknown,,,92008
+0x6C3CE,,u16,11,1,RAM 4000337C,,0x6C306,,unk,,raw,unknown,,,926AC
+0x6C40A,,s16,11,1,?,,0x6C3F2,,unk,,raw,unknown,,,926AC
+0x6C428,,u16,9,1,Coolant temp,,,,unk,,raw,unknown,,,924C4
+0x6C45C,,u16,9,9,Temperature 3396,Coolant temp 2,0x6C572,,unk,,raw,unknown,,,93284
+0x6C510,,u32,9,1,RAM 40001BE8,,0x91914,,unk,,raw,unknown,,,92924
+0x6C538,,u32,9,1,RAM 40003338,,0x918E8,,unk,,raw,unknown,,,93284
+0x6C586,,s16,9,1,Temperature 3396,,0x6C572,,unk,,raw,unknown,,,924C4
+0x6C59A,,s16,9,1,Temperature 3396,,0x6C572,,unk,,raw,unknown,,,924C4
+0x6C5B0,,u16,9,6,Temperature 3396,RAM 40003338,0x6C572,0x91928,unk,,raw,unknown,,,92EC8
+0x6C61E,,u16,9,1,?,,0x6C55E,,unk,,raw,unknown,,,92EC8
+0x6C634,,u16,9,9,Temperature 3396,RAM 40001BE8,0x6C572,0x91914,unk,,raw,unknown,,,93284
+0x6C6DA,,u16,9,9,?,RAM 40003338,,0x918E8,unk,,raw,unknown,,,92008
+0x6C77E,,u16,9,1,?,,,,unk,,raw,unknown,,,92008
+0x6C794,,u16,9,9,?,RAM 40003338,,0x918E8,unk,,raw,unknown,,,92008
+0x6C844,,s16,9,6,Temperature 3396,RAM 40003338,0x6C572,0x91928,unk,,raw,unknown,,,930D8
+0x6C8B4,,s16,9,6,Temperature 3396,RAM 40003338,0x6C572,0x91928,unk,,raw,unknown,,,930D8
+0x6C938,,u16,9,1,Coolant temp,,,,unk,,raw,unknown,,,924C4
+0x6C95A,,u16,9,9,Temperature 3396,RAM 40003338,0x6C572,0x918E8,unk,,raw,unknown,,,91978
+0x6CA00,,u16,9,9,Temperature 3396,RAM 40003338,0x6C572,0x918E8,unk,,raw,unknown,,,91978
+0x6CC78,,u16,9,9,Temperature 3396,Coolant temp 2,0x6C572,,unk,,raw,unknown,,,92ACC
+0x6CD30,,u16,12,1,Engine speed,,,,unk,,raw,unknown,,,92BC8
+0x6CD4C,,u16,9,9,Temperature 3396,RAM 40003338,0x6C572,0x918E8,unk,,raw,unknown,,,92BC8
+0x6CDF0,,s16,9,1,Temperature 3396,,0x6C572,,unk,,raw,unknown,,,92BC8
+0x6CE0E,,u16,9,1,Temperature 3396,,0x6C572,,unk,,raw,unknown,,,92008
+0x6CE46,,u16,13,1,Engine speed,,0xF126E,,unk,,raw,unknown,,,9390C
+0x6CE64,,u16,13,1,Engine speed,,0xF126E,,unk,,raw,unknown,,,93950
+0x6CEF2,,u16,6,1,Cruise speed error,,0x6CEE4,,cruise,,raw,unknown,,,13000
+0x6CF04,,s16,15,1,Vehicle speed,,0x6D1B8,,cruise,,raw,unknown,,,150B0
+0x6CF24,,s16,15,1,Vehicle speed,,0x6D1B8,,cruise,,raw,unknown,,,150B0
+0x6CF44,,s16,15,1,Vehicle speed,,0x6D1B8,,cruise,,raw,unknown,,,14F5C
+0x6CF84,,u16,12,1,Vehicle speed,,,,cruise,,raw,unknown,,,13F48 143A6 146F0 14914
+0x6CFA2,,u16,13,1,Cruise speed error,,,,cruise,,raw,unknown,,,151B6
+0x6CFBE,,u16,12,1,Vehicle speed,,,,cruise,,raw,unknown,,,151B6 1528A
+0x6D008,,u16,5,1,Barometric pressure,,0x6CFFC,,cruise,,raw,unknown,,,1267E
+0x6D014,,s16,17,1,RAM 40003216,,,,cruise,,raw,unknown,,,1267E
+0x6D038,,u16,12,1,Vehicle speed,,,,cruise,,raw,unknown,,,125B4
+0x6D052,,s16,12,1,Vehicle speed,,,,cruise,,raw,unknown,,,1267E
+0x6D06C,,s16,17,1,?,,,,cruise,,raw,unknown,,,129AE
+0x6D090,,u16,12,1,?,,,,cruise,,raw,unknown,,1,129AE
+0x6D0AA,,u16,12,1,?,,,,cruise,,raw,unknown,,1,129AE
+0x6D188,,u16,9,1,Vehicle speed,,0x6D1A4,,cruise,,raw,unknown,,,158D18
+0x6D1D8,,u8,9,1,Vehicle speed,,0x6D1A4,,cruise,,raw,unknown,,,158D92
+0x6D1E3,,u8,9,1,Vehicle speed,,0x6D1A4,,cruise,,raw,unknown,,,158D92
+0x6D29E,,u16,11,1,?,,0x6D286,,unk,,raw,unknown,,,83940
+0x6D2B6,,u16,11,1,?,,0x6D286,,unk,,raw,unknown,,,83940
+0x6D2D2,,u16,6,1,Barometric pressure,,0x6D2E0,,unk,,raw,unknown,,,C09A4
+0x6D328,,u16,7,1,RAM 4000302A,,0x6D318,,air,,raw,unknown,,,868D2
+0x6D33A,,u16,9,1,RAM 40005424,,,,air,,raw,unknown,,,86A12
+0x6D36A,,u16,6,1,Battery voltage,,0x6D35C,,cool,,raw,unknown,,,151222
+0x6D37E,,s16,6,6,RAM 40003010,Vehicle speed,0x6D3DA,0x6D3E8,cool,,raw,unknown,,,15106A
+0x6D3C8,,s16,8,1,Coolant temp,,0x6D40A,,cool,,raw,unknown,,,151222
+0x6D41C,,s16,8,1,Coolant temp,,0x6D3F8,,cool,,raw,unknown,,,151222
+0x6D432,,s16,6,6,RAM 40003010,Coolant temp,0x6D5B0,0x6D5DC,cool,,raw,unknown,,,151222
+0x6D480,,s16,6,7,RAM 40003010,Engine speed,0x6D5A2,0x6D592,cool,,raw,unknown,,,15106A
+0x6D4DA,,s16,6,7,Vehicle speed,Intake air temp,0x6D5CE,0x6D5BE,cool,,raw,unknown,,,15106A
+0x6D536,,s16,13,1,?,,0x6D62A,,cool,,raw,unknown,,,151222
+0x6D552,,s16,13,1,?,,0x6D60E,,cool,,raw,unknown,,,151222
+0x6D56E,,s16,8,1,Coolant temp,,0x6D5EA,,cool,,raw,unknown,,,15144C
+0x6D580,,u16,8,1,Coolant temp,,0x6D5FC,,cool,,raw,unknown,,,15144C
+0x6D672,,u16,17,1,?,,,,etc,,raw,unknown,,,9D230
+0x6D6A4,,u16,17,1,?,,,,etc,,raw,unknown,,,9D230
+0x6D6C8,,u16,17,1,?,,,,etc,,raw,unknown,,,9D230
+0x6DB20,,u16,80,1,?,,,,etc,,raw,unknown,,,9D230
+0x6DBC2,,u16,80,1,?,,,,etc,,raw,unknown,,,9D230
+0x6DD34,,u16,5,1,RAM 4000529E,,0x6DD28,,etc,,raw,unknown,,,9CBF4
+0x6DD40,,u16,15,1,Temperature 3530,,,,etc,,raw,unknown,,,9CBF4
+0x6DD62,,u16,11,13,RAM 400035E4,Engine speed,0xF1308,0xF126E,etc,,raw,unknown,,,9CBF4
+0x6DE88,,u16,17,1,Coolant temp,,,,etc,,raw,unknown,,,9D230
+0x6DEE2,,u16,6,1,?,,,,etc,,raw,unknown,,,9BF04
+0x6DF78,,s16,17,1,?,,,,etc,,raw,unknown,,,9FC1A
+0x6DF9C,,s16,17,1,RAM 400036E0,,,,etc,,raw,unknown,,,9FB70
+0x6DFD0,,s16,17,1,?,,,,etc,,raw,unknown,,,9FE4C
+0x6DFF4,,s16,17,1,RAM 400036DE,,,,etc,,raw,unknown,,,9FE4C
+0x6E0C6,,u8,9,1,Engine speed,,0x2463C,,etc,,raw,unknown,,,B44BC
+0x6E0D2,,u8,9,5,?,?,,,etc,,raw,unknown,,1,B4388
+0x6E105,,u8,8,7,?,?,,,diag,,raw,unknown,,1,B34C4
+0x6E140,,u8,8,7,?,?,,,diag,,raw,unknown,,1,B33C2
+0x6E17B,,u8,8,7,?,?,,,diag,,raw,unknown,,1,B33C2
+0x6E1D2,,u16,5,1,Coolant temp 2,,0x6E1C6,,diag,,raw,unknown,,,153E3E
+0x6E296,,u16,33,1,?,,,,diag,,raw,unknown,,,D6E38
+0x6E35A,,u16,6,14,?,?,,,diag,,raw,unknown,,1,EC894
+0x6E55E,,u16,6,14,?,?,,,diag,,raw,unknown,,1,EC894
+0x6E6B6,,u16,6,14,?,?,,,diag,,raw,unknown,,1,EC894
+0x6E776,,s16,17,9,Load,Engine speed,0x6E31C,0x6E308,diag,,raw,unknown,,,EC4FC
+0x6EA9A,,s16,12,1,RAM 40004D96,,0x6EAB4,,diag,,raw,unknown,,,EC894
+0x6EADA,,u16,8,1,?,,0x6EAEC,,diag,,raw,unknown,,,ECC0E
+0x6EC42,,s16,12,1,RAM 40004D96,,0x6EAB4,,diag,,raw,unknown,,,EC894
+0x6ECA8,,s16,12,1,?,,0x6EC8E,,diag,,raw,unknown,,,ED1D4
+0x6ED8A,,u16,7,1,?,,,,torque,,raw,unknown,,,F8846
+0x6EDAB,,u8,7,5,?,?,,,torque,,raw,unknown,,,F8904
+0x6EDD1,,u8,7,5,RAM 400049EC,Vehicle speed,0x6ED8A,0x6ED9A,torque,,raw,unknown,,,F8904
+0x6EE24,,u16,6,1,Coolant temp 2,,0x6EE16,,torque,,raw,unknown,,,F8528
+0x6EE32,,u16,6,1,Coolant temp 2,,0x6EE16,,torque,,raw,unknown,,,F8528
+0x6EE40,,u16,6,1,Coolant temp 2,,0x6EE16,,torque,,raw,unknown,,,F8528
+0x6EEC4,,u16,17,1,Battery voltage,,,,etc,,raw,unknown,,,10E5C8
+0x6EEE8,,s16,33,1,RAM 4000525C,,0xF13F0,,etc,,raw,unknown,,,10E5C8
+0x6EF2C,,s16,33,1,RAM 40005242,,,,etc,,raw,unknown,,,10E868
+0x6EF70,,s16,29,1,?,,0xF13B4,,etc,,raw,unknown,,,10E5C8
+0x6EFAC,,s16,17,1,Battery voltage,,,,etc,,raw,unknown,,,10E5C8
+0x6EFD0,,s16,17,1,Battery voltage,,,,etc,,raw,unknown,,,10E5C8
+0x6F00A,,s16,9,1,?,,,,etc,,raw,unknown,,,10E868
+0x6F0AE,,u16,5,1,RAM 4000366C,,,,etc,,raw,unknown,,,10E868
+0x6F0BC,,u16,5,1,?,,,,etc,,raw,unknown,,1,90DEC
+0x6F0D6,,u16,5,1,?,,,,etc,,raw,unknown,,1,91448
+0x6F10A,,u16,5,1,?,,,,etc,,raw,unknown,,1,90DEC
+0x6F116,,u16,5,1,?,,,,etc,,raw,unknown,,1,90DEC
+0x6F172,,u16,5,1,?,,,,etc,,raw,unknown,,1,91448
+0x6F17E,,u16,5,1,?,,,,etc,,raw,unknown,,1,91448
+0x6F1FC,,u16,6,1,RAM 400031DC,,0x6F1EE,,unk,,raw,unknown,,,150A2A
+0x6F218,,u16,6,1,Vehicle speed,,0x6F20A,,unk,,raw,unknown,,,150A2A
+0x6F23A,,u16,9,1,RAM 40003010,,0x6F226,,unk,,raw,unknown,,,150B0E
+0x6F262,,u16,9,1,RAM 400031F4,,0x6F24E,,unk,,raw,unknown,,,15089C 150D54
+0x6F2A0,,u16,9,9,Charge temp,Charge temp,0x6F28A,0x6F276,unk,,raw,unknown,,,150B0E
+0x6F366,,s16,7,7,?,?,0x6F354,0x6F344,unk,,raw,unknown,,,150B0E
+0x6F3DE,,u16,9,1,RAM 400031E2,,0x6F3CA,,unk,,raw,unknown,,,150B0E
+0x6F406,,s16,9,1,?,,0x6F3F2,,unk,,raw,unknown,,,150B0E
+0x6F43E,,u16,9,6,RAM 400031E2,Intake air temp,0x6F428,0x6F41A,unk,,raw,unknown,,,15089C
+0x6F4D0,,u16,9,6,Engine speed,?,0x6F4BA,,unk,,raw,unknown,,,15096E
+0x6F540,,s16,6,6,Charge temp,?,0x6F4AC,,unk,,raw,unknown,,,15096E
+0x6F832,,u16,4,16,?,?,,,unk,,raw,unknown,,1,DB010
+0x6F8B6,,u16,4,16,?,?,,,unk,,raw,unknown,,1,DB010
+0x6F93A,,u16,4,16,?,?,,,unk,,raw,unknown,,1,DB010
+0x6F9BE,,u16,4,16,?,?,,,unk,,raw,unknown,,1,DB010
+0x6FA40,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DB010
+0x6FA62,,u16,20,1,?,,,,knock,,raw,unknown,,,DB6FC
+0x6FA8C,,u16,20,1,?,,,,knock,,raw,unknown,,,DB6FC
+0x6FAB6,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DB6FC
+0x6FADA,,u16,3,20,?,?,,,knock,,raw,unknown,,,DB6FC
+0x6FB56,,u16,3,20,?,?,,,knock,,raw,unknown,,,DB6FC
+0x6FBD0,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DB010
+0x6FBF2,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DB010
+0x6FC16,,u16,4,16,?,?,,,knock,,raw,unknown,,1,DB010
+0x6FC9A,,u16,4,16,?,?,,,knock,,raw,unknown,,1,DB010
+0x6FD1E,,u16,4,16,?,?,,,knock,,raw,unknown,,1,DB010
+0x6FDA2,,u16,4,16,?,?,,,knock,,raw,unknown,,1,DB010
+0x6FE2C,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DB6FC
+0x6FE4E,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DB010
+0x6FE70,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DB010
+0x6FE94,,u16,16,6,Engine speed,Load,,,knock,,raw,unknown,,,DB010
+0x6FF58,,u16,16,6,Engine speed,Load,,,knock,,raw,unknown,,,DB010
+0x7001C,,u16,16,6,Engine speed,Load,,,knock,,raw,unknown,,,DB010
+0x700E0,,u16,20,1,Engine speed,,,,knock,,raw,unknown,,,DB6FC
+0x7010A,,u16,20,1,Engine speed,,,,knock,,raw,unknown,,,DB6FC
+0x70136,,u16,3,20,Load,?,0x6FE24,,knock,,raw,unknown,,,DB6FC
+0x701B2,,u16,3,20,Load,?,0x6FE24,,knock,,raw,unknown,,,DB6FC
+0x70274,,s16,22,15,Load,Engine speed,0x70230,,knock,,raw,unknown,,,154938
+0x7050C,,s16,22,15,Load,Engine speed,0x70230,,knock,,raw,unknown,,,154938
+0x707A4,,s16,22,15,?,?,,,knock,,raw,unknown,,,154938
+0x70A3C,,s16,22,15,?,?,,,knock,,raw,unknown,,,154938
+0x70CD2,,s16,16,1,Engine speed,,,,knock,,raw,unknown,,,154938
+0x70CF4,,s16,16,1,Engine speed,,,,knock,,raw,unknown,,,154938
+0x70D1A,,s16,8,8,RAM 40004506,Engine speed,0x70DAE,0x70D9C,knock,,raw,unknown,,,154938
+0x70DC6,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC18C
+0x70E14,,s16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC624 DCFB8
+0x70E36,,s16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC624 DCFB8
+0x70E5E,,u16,6,1,Knock learning,,0x71316,,knock,,raw,unknown,,,DC624
+0x70EAA,,s16,12,16,Load,Engine speed,0x70E8E,0x70E6C,knock,,raw,unknown,,,DC624
+0x7102E,,s16,12,16,Load,Engine speed,0x70E8E,0x70E6C,knock,,raw,unknown,,,DC624
+0x711BC,,s16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC624
+0x711EA,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC624
+0x7120C,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC624
+0x71254,,u16,6,1,?,,,,knock,,raw,unknown,,,DC330 DC464
+0x71268,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC624
+0x7128A,,s16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC624
+0x712B2,,s16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC624
+0x712D8,,u16,16,1,Engine speed,,,,knock,,raw,unknown,,,DC624
+0x712FA,,u16,6,1,Engine speed,,0x71308,,knock,,raw,unknown,,,DCFB8

@@ -1,0 +1,9 @@
+{
+  "groups": [["rev", "Rev limiter", "Text shown at the top of this area."], ["spark", "Ignition", ""]],
+  "vars": {"40001000": ["Engine speed", "rpm", 0.25, 0, "v", "Where this came from."]},
+  "par": [{"a": 131072, "t": "u16", "n": "Hard cut", "g": "rev", "z": [0.25, 0, "rpm", 0], "c": "p", "note": "Example."}],
+  "tabs": [{"a": 131136, "t": "u8", "nx": 8, "ny": 8, "g": "spark", "n": "Base spark", "c": "p", "z": [0.75, 0, "°", 1],
+            "x": {"n": 8, "a": 131104, "t": "u16", "v": "40001000"}, "y": {"n": 8, "a": 131120, "t": "u16", "s": ["Load", "%", 0.1, 0]}}],
+  "raw": [],
+  "pc": {}
+}
