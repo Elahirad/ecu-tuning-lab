@@ -4,7 +4,7 @@
 
 Only 15 bytes differ. All of them are in the **fault-class table 0x20B8C**: one byte per fault path, where 0 means "no class".
 
-The calibration CRC was not recomputed. The 0x20000–0x3FEFF range checks as BAD, but it is also BAD in the original BA0095 dump.
+The calibration CRC was not recomputed. The 0x20000–0x3FEFF range checks as BAD, as it does in the original BA0095 dump. The ECU checks that range only when a tester asks, not at start ([ARCHITECTURE.md](ARCHITECTURE.md#checksum-three-layers-and-only-the-first-runs-at-every-start)).
 
 The P-code for each path comes from table 0x21D14 (u16 per path).
 

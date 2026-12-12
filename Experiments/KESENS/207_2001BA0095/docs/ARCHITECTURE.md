@@ -29,42 +29,82 @@ TC1.3.1, a minor revision of the TC1.3 core. For peripheral addresses, use the
 
 ### Segment header (at the start of each segment)
 ```
-+0x00  header size (0x10/0x40/0x60)      +0x08  segment start / entry info
-+0x30  descriptors, 0x20 bytes each:
-       +0x00 value (CRC compensation word for the first descriptor)
-       +0x04 type   (bit 0x40000 = range not CRC protected)
-       +0x08 start  +0x0C end (inclusive)
-       +0x10 0xFADECAFE  +0x14 0xCAFEAFFE  (markers)
-segment end: <compensation word> 0xDEADBEEF
++0x00  header size (0x10 boot / 0x60 cal / 0x40 app)
++0x0C  address of the segment end marker 0xDEADBEEF
++0x10  boot: pointer to the check-method table 0x80004FB8; app: pointer to the entry 0x800435A0
++0x18  boot: number of check methods (0x13)
++0x2C  number of descriptors (u16)
++0x30  CRC compensation word of the header (CRC of +0x00..+0x33 = 0xCAFEAFFE)
++0x34  descriptors, 0x20 bytes each:
+       +0x00 type   bit 0x100000 = checked at every start, bit 0x40000 = additive sum checked while running
+       +0x04 start  +0x08 end (inclusive)
+       +0x0C seed 0xFADECAFE  +0x10 expected 0xCAFEAFFE
+       +0x14, +0x18 pointers (cal: app key 0x800FFE78, cal key 0x8003FE74)
+       +0x1C byte: check method (index into the boot's table), +0x1D byte: 0x10 = table is in the boot block
+after the last descriptor: its method word, then the compensation word of the CRC over header + descriptors
 ```
 The application header at `0x80040010` holds a pointer to `0x800435A0`, and the word stored
 there is the **application entry `0x8009AD24`**.
 
-### Checksum (fully solved, see `checksum.py` in the tools)
-The boot block routine `0x800016BE` is a reflected CRC-32 (poly `0xEDB88320`) seeded with
-`0xFADECAFE`. A block is valid when `CRC == 0xCAFEAFFE`. Each block contains a
-**compensation word** that forces this result. That word is at header+0x30 for headers
-and in the last 4 bytes of the range (just before `DEADBEEF`) for data ranges.
+### Checksum: three layers, and only the first runs at every start
+Two check methods are used, taken from the boot's table at `0x80004FB8`:
 
-```
-zlib.crc32(block, ~0xFADECAFE & 0xFFFFFFFF) == 0xCAFEAFFE
-```
+| Method | Routine | What it computes |
+|---|---|---|
+| 0 | `0x800016BE` | reflected CRC-32 (poly `0xEDB88320`) seeded with `0xFADECAFE`, inverted: `zlib.crc32(block, ~0xFADECAFE & 0xFFFFFFFF)` |
+| 16 | `0x800005EE` | `0xFADECAFE` + every 16-bit halfword, with the last 32-bit word added whole |
 
-Result for this dump:
+A block is right when the result is `0xCAFEAFFE`. Each block ends in a spare word chosen to make that so.
 
-| Range | Status |
-|---|---|
-| boot `0x00000-0x0BEFB` | OK |
-| boot info `0x0BF00-0x0BFDF` | OK |
-| all three headers | OK |
-| application `0x40000-0xFFEFF` | OK |
-| **calibration `0x20000-0x3FEFF`** | **BAD** |
+**1. Every start** (boot, `sub_8000462C` with mode 3, `boot_check_segment_header` `0x8000471C`), per segment:
+* CRC of the header `+0x00..+0x33`, and CRC of the header plus all descriptors (`0x20000-0x20097` for the calibration)
+* the `0xDEADBEEF` end marker
+* every descriptor with type bit `0x100000`. Only one has it: calibration `0x20100-0x20203` (CRC).
+* the **pairing key** (`sub_80004A6E`): the word at cal `0x3FE74` must equal the word at app `0xFFE78`.
+  B30083 has `9F5884EE` in both, BA0095 `4FEE9DE6`. A calibration from one build will not start with the other's program.
 
-The calibration data in this file was changed after the checksum was set (a tuned or edited file?).
-`python checksum.py in.bin out.bin --fix` writes a corrected copy. It never overwrites the input.
+The whole boot, calibration and program ranges are **not** checked at start.
 
-The application also runs a background CRC monitor (`0x800C7B90` → `crc32_update`
-`0x800C7D38`, table at `0x80041974`), but in this build it covers only small ranges.
+**2. Only when a tester asks** (boot routine `0x80002846`, mode 7, normally after programming): every
+descriptor range is checked with its method, and the result goes back in the diagnostic response.
+
+**3. While running** (application `sub_8004CA7E` / `sub_8004CAD6`, 1000 bytes per call, method-16 sum in `sub_800489C0`):
+* program `0x48998-0x4D243`. This range holds the checksum monitor itself, so **patching that code is caught**.
+  Switched off if byte `0x2024A` = `0x55` (stock: `0x00`, on).
+* calibration `0x20238-0x20623`. Switched off if byte `0x2024B` = `0x55` (stock: `0x55`, **off**).
+* If byte `0x20625` = `0x33`, one is added to the sum, which forces a failure (a test switch).
+* A failure sets bit 0x04 in `D0005FCC`.
+
+Not checked by any code found:
+* a sum list at `0x20204`: (start, end, sum of 16-bit halfwords, its complement) for `0x20034-0x2FFFF` and `0x30000-0x3FE73`
+* the CVN: `crc_background_monitor` `0x800C7B90` runs a plain CRC-32 over `0x20000-0x3FF03` and only stores it, for OBD mode 09.
+
+Result for the stock dumps (both builds, and NO_O2):
+
+| Check | When | Status |
+|---|---|---|
+| headers, header + descriptor lists, end markers | every start | OK |
+| calibration `0x20100-0x20203` | every start | OK |
+| pairing key | every start | OK |
+| program sum `0x48998-0x4D243` | while running | OK |
+| calibration sum `0x20238-0x20623` | switched off | wrong |
+| boot, boot info, program CRCs | when a tester asks | OK |
+| **calibration CRC `0x20000-0x3FEFF`** | when a tester asks | **wrong** |
+| sum list `0x20034-0x2FFFF` | not checked | wrong |
+| sum list `0x30000-0x3FE73` | not checked | OK |
+
+**Why stock fails.** The two builds are byte-identical in `0x30000-0x3FE73`, where the sum list still
+matches, and differ by 37,326 bytes in `0x20624-0x2FFFF`, where it does not. The car maker changed its
+part of the calibration after Bosch set the checksums, and since the ECU does not check that range at
+start, it runs. The spare word at `0x3FEFC` (`677319B4`) is the same in both builds, so it is filler,
+not a real compensation. The program's end word `F6A56AB6` is also the same in both builds, and its
+real compensation is the pairing-key word at `0xFFE78`. By the same pattern `0x3FE78` is probably the
+calibration's real compensation word.
+
+**What this means for edits.** Map edits in `0x20624-0x2FFFF` only change the CRC a tester asks for,
+the unchecked sum list and the CVN. `python checksum.py in.bin out.bin --fix` still makes every
+enforced block right (for a map edit it changes `0x3FEFC` only). It never overwrites the input.
+Code patches inside `0x48998-0x4D243` need the program sum fixed too (word `0x4D240`), which `--fix` does.
 
 ## 3. Start-up and run-time structure
 

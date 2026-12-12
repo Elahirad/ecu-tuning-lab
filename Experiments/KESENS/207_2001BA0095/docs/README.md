@@ -20,7 +20,7 @@ Addresses are file offsets in **2001BA0095** unless it says otherwise. Code addr
 ## The short version
 
 - Bosch ME17.8.8 on an Infineon TC1728 (TriCore), for the Peugeot 207 1.6 16V (TU5JP4).
-- **Both dumps have a wrong calibration checksum as read.** The editor or `checksum.py --fix` repairs it.
+- **The checksum is not a single CRC.** At every start the ECU checks only the headers, one small calibration block and a program/calibration pairing key. The whole-calibration CRC is checked only when a tester asks, which is why both stock dumps fail it and still run. While running, the program checks its own checksum code. See [ARCHITECTURE.md](ARCHITECTURE.md#checksum-three-layers-and-only-the-first-runs-at-every-start).
 - BA0095 is softer, not a peak-power detune: soft rev limiter, richer and earlier exhaust-protection fuelling, slower 1st–3rd gear pedal, ESP torque cuts obeyed.
 - 1st and 2nd gear get only 62.5 % torque, in both builds.
 - No launch control, no anti-lag. Below 2 km/h the gear-0 rev limit can stand in as a launch limiter.

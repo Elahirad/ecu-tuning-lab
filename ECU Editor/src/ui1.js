@@ -59,7 +59,7 @@ function apply(items, lbl, f = F()) { // items: [{a, t, v}] absolute addresses
 function step(from, to, k) { const e = from.pop(); if (!e) return; useEcu(e.f.ecu); const l = k === 'o' ? [...e.ch].reverse() : e.ch; for (const c of l) wr(e.f.data, c.a, c.t, c[k]); to.push(e); touched(e.f); S.act = S.files.indexOf(e.f); render(); toast((k === 'o' ? 'Undid: ' : 'Redid: ') + e.lbl); }
 function touched(f) { f.ck = null; saveSoon(); }
 const ck = f => f.ck || (f.ck = PROF.blocks(f.data));
-const ckBad = f => ck(f).filter(b => b.checked && !b.ok).length;
+const ckBad = f => ck(f).filter(b => b.checked && !b.ok && !b.soft).length; // soft: only checked when a tester asks
 function nEdited(f) { let n = 0; for (let i = 0; i < f.data.length; i++) if (f.data[i] !== f.orig[i]) n++; return n; }
 
 /* ---------- files ---------- */
@@ -232,7 +232,7 @@ const VIEWS = {
   checksum() {
     const f = F(), l = ck(f);
     return `<h2>Checksum</h2><div class="prose">${md(PROF.ckText)}</div>
-    <table class="list"><tr><th>Block</th><th>Range</th><th>Status</th></tr>${l.map(b => `<tr><td>${b.n || ({0: 'Boot', 131072: 'Calibration', 262144: 'Program'}[b.seg] + ' ' + b.kind)}</td><td>${b.r ? b.r.map(x => hex(x[0]) + '–' + hex(x[1] - 1)).join(', ') : hex(b.s) + '–' + hex(b.e)}</td><td>${b.bad ? '<span class="dim">Outside this file</span>' : !b.checked ? '<span class="dim">Not checked by the ECU</span>' : b.ok ? '<span class="good">Correct</span>' : '<span class="bad">Wrong</span>'}</td></tr>`).join('') || '<tr><td colspan="3">No checksum blocks found. This may not be a supported file.</td></tr>'}</table><div class="bar"><button class="pri" data-act="fixck" ${ck(f).some(b => b.checked && !b.ok && (!b.r || b.fix)) ? '' : 'disabled'}>Fix now</button><span class="dim">Can be undone.</span></div>`;
+    <table class="list"><tr><th>Block</th><th>Range</th><th>Status</th></tr>${l.map(b => `<tr><td>${b.n || ({0: 'Boot', 131072: 'Calibration', 262144: 'Program'}[b.seg] + ' ' + b.kind)}</td><td>${b.r ? b.r.map(x => hex(x[0]) + '–' + hex(x[1] - 1)).join(', ') : hex(b.s) + '–' + hex(b.e)}</td><td>${b.bad ? '<span class="dim">Outside this file</span>' : !b.checked ? `<span class="dim">${esc(b.st || 'Not checked by the ECU')}</span>` : b.ok ? '<span class="good">Correct</span>' : b.soft ? '<span class="warnt">Wrong, but only checked when a tester asks</span>' : '<span class="bad">Wrong</span>'}</td></tr>`).join('') || '<tr><td colspan="3">No checksum blocks found. This may not be a supported file.</td></tr>'}</table><div class="bar"><button class="pri" data-act="fixck" ${ck(f).some(b => b.checked && !b.ok && (!b.r || b.fix)) ? '' : 'disabled'}>Fix now</button><span class="dim">Can be undone.</span></div>`;
   },
   quick() { return quickView(); },
   help() {

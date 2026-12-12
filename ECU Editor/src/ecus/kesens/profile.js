@@ -6,20 +6,64 @@ function detectBuild(d) {
   if (o >= 0x29290 && o < 0x29310) return 'old';
   return null;
 }
+// Checksum as the code really uses it. Same model as checksum.py in the tools, which names the routines.
+// when: 'start' = boot, every power-up; 'run' = application, while running; 'ask' = only when a tester
+// asks for a memory check (stock dumps fail the calibration CRC here); 'off' = switched off by a flag.
+const SEGN = {0: 'Boot', 0x20000: 'Calibration', 0x40000: 'Program'}, WHEN = {start: ', every start', run: ', while running', ask: ', only when a tester asks'};
+const sumBlk = (d, s, e) => { let v = SEED; for (let i = s; i < e - 4; i += 2) v += d[i] | d[i + 1] << 8; return (v + rd(d, e - 4, 'u32')) >>> 0; };
+function ckList(d) {
+  const out = [], big = [], u = a => rd(d, a, 'u32');
+  for (const seg of [0x00000, 0x20000, 0x40000]) {
+    if (seg + 0x100 > d.length) continue;
+    const ds = []; let o = seg + 0x30;
+    for (; o + 0x24 <= d.length && u(o + 16) === SEED && u(o + 20) === MAGIC; o += 0x20) ds.push({type: u(o + 4), s: u(o + 8) - BASE, e: u(o + 12) - BASE + 1, m: d[o + 32], own: d[o + 33]});
+    if (!ds.length) continue;
+    const nm = SEGN[seg], tb = o + 4, end = u(seg + 12) - BASE;
+    out.push({n: nm + ' header' + WHEN.start, r: [[seg, seg + 0x34]], when: 'start', s: seg, at: seg + 0x30, m: 0});
+    out.push({n: nm + ' header and block list' + WHEN.start, r: [[seg, tb + 4]], when: 'start', s: seg, at: tb, m: 0});
+    out.push({n: nm + ' end marker' + WHEN.start, r: [[end, end + 4]], when: 'start', ok: end >= 0 && end + 4 <= d.length && u(end) === 0xDEADBEEF});
+    for (const x of ds) {
+      if (!(x.s >= 0 && x.e > x.s + 8 && x.e <= d.length) || !x.own || (x.m !== 0 && x.m !== 16)) continue;
+      const when = x.type & 0x100000 ? 'start' : x.type & 0x40000 ? (d[seg === 0x20000 ? 0x2024B : 0x2024A] === 0x55 ? 'off' : 'run') : 'ask';
+      (x.e - x.s > 0x10000 ? big : out).push({n: `${nm} ${x.m ? 'sum' : 'CRC'}${WHEN[when] || ''}`, r: [[x.s, x.e]], when, s: x.s, at: x.e - 4, m: x.m,
+        st: when === 'off' ? `Switched off in this file (${hex(seg === 0x20000 ? 0x2024B : 0x2024A)} = 0x55)` : ''});
+    }
+  }
+  out.push(...big);
+  for (const b of out) if (b.at != null) b.ok = (b.m ? sumBlk(d, b.s, b.at + 4) : crcBlk(d, b.s, b.at + 4)) === MAGIC;
+  if (d.length >= 0x100000) out.push({n: 'Program and calibration belong together' + WHEN.start, r: [[0x3FE74, 0x3FE78], [0xFFE78, 0xFFE7C]], when: 'start', ok: u(0x3FE74) === u(0xFFE78)});
+  for (const a of [0x20204, 0x20214]) if (d.length > 0x40000) {
+    const s = u(a) - BASE, e = u(a + 4) - BASE + 1;
+    if (s >= 0x20000 && e > s && e <= 0x40000) out.push({n: 'Sum list in the calibration', r: [[s, e], [a + 8, a + 16]], when: 'none', st: 'Not checked by any code found' + (s === 0x20034 ? '; already wrong in the stock dumps' : '')});
+  }
+  return out.map(b => ({...b, checked: b.when !== 'off' && b.when !== 'none', soft: b.when === 'ask', fix: b.at != null}));
+}
+// Inner blocks come first in the list, so fixing in order leaves the outer CRCs right.
+function ckFix(d) {
+  const done = [];
+  for (let i = 0; ; i++) {
+    const l = ckList(d); if (i >= l.length) break;
+    const b = l[i]; if (!b.checked || b.ok || !b.fix) continue;
+    let w;
+    if (b.m) { wr(d, b.at, 'u32', 0); w = (MAGIC - sumBlk(d, b.s, b.at + 4)) >>> 0; } else w = forceWord(crcReg(d, b.s, b.at), MAGIC);
+    wr(d, b.at, 'u32', w); done.push({at: b.at, t: 'u32', w});
+  }
+  return done;
+}
 ECU({
   id: 'kesens', name: 'KESENS 207', be: false, notes: 'kn:', cal: 'Calibration is 0x20000–0x3FFFF; everything else is program code.',
   fallback: 'new', lockUnknown: false, sameAddr: false, plainLabels: true, // unrecognised files open here, with a warning
   detect: d => { const b = detectBuild(d); return b && {build: b}; },
   builds: {old: ['o', 2]}, // in the old build, take addresses from field "o" of a table and slot 2 of a single value
-  blocks: d => blocks(d), fix: d => fixChecksums(d),
+  blocks: d => ckList(d), fix: d => ckFix(d),
   bname: f => !f.known ? 'Unknown build' : f.build === 'new' ? 'KESENS BA0095' : 'KESENS B30083',
   unknownNote: f => `<div class="note bad"><p><b>${esc(f.name)} is not a build this editor knows.</b> Addresses for 2001BA0095 are used and may be wrong. Check values make sense before editing.</p></div>`,
   home: 'of the Bosch ME17 calibration, for builds 2001BA0095 and 2001B30083.',
   dtcN: ALLDEFS.kesens.dtc.n, dtcExtra: [ALLDEFS.kesens.dtc.code, ALLDEFS.kesens.dtc.n * 2, 'Fault code numbers'], dtcCell: i => ({a: ALLDEFS.kesens.dtc.cls + i, t: 'u8'}), dtcCode: (f, i) => rd(f.data, ALLDEFS.kesens.dtc.code + 2 * i, 'u16'),
   dtcIntro: 'Each fault path has a class. **Class 0 means the fault is never stored and never lights the lamp.** Other classes set how it is confirmed and shown. Known values are 1, 2, 3, 5, 6, 9, 11 and 13; their exact differences are not decoded, so reuse the original number when restoring.\n\nA class of 0 hides the code. It does not fix the fault, and any fallback the ECU uses for it may still run. The same code can appear on several paths. The NO_O2 file set 15 classes to 0.',
   dtcWarn: `<div class="note warn"><p>The NO_O2 file also silenced P0171, P0172, P2187, P2188 and P2178 (real mixture faults from the front sensor) and U0140. A lean engine would give no warning. Restore those under <button class="lnk" data-go="quick">Quick changes</button>.</p></div>`,
-  ckText: 'The file holds several CRC-32 blocks. Each has one spare word that is set so the block adds up to 0xCAFEAFFE. Fixing recalculates that word.\n\nYou can choose whether to fix it each time you save. **The calibration block is already wrong in the dumps you have**, so either your tool corrects it while writing or this ECU does not refuse a wrong one. If you are not sure, leave the fix on.',
-  ckNote: 'Turn the fix off if your flashing tool corrects checksums itself. This covers the CRC blocks found in the file, and it has not been tested on a car.',
+  ckText: 'This ECU checks itself at three times. **At every start** the boot block checks the three headers and their block lists, the end markers, one small calibration block, and that the program and calibration belong to the same build. **While running**, the program adds up its own checksum code, so a patch there is caught. **Only when a tester asks** for a memory check are the whole boot, calibration and program checked.\n\nMap edits only affect the last group. **Both stock dumps already fail the whole-calibration CRC**: the car maker changed the calibration after Bosch built the file, and the ECU runs anyway. Fixing still makes that block correct, which costs nothing. Each block has one spare word that is set so it comes out at 0xCAFEAFFE.',
+  ckNote: 'Turn the fix off if your flashing tool corrects checksums itself. A wrong "only when a tester asks" block does not count as wrong on the badge. Not tested on a car.',
   findings: [
   ['1st and 2nd gear are limited', 'Both are capped at 62.5 % of indicated torque, in both builds. All other gears get 100 %. No earlier report mentioned this.', 'table:' + 0x2B2EC, 'Open the gear limit'],
   ['Why the pedal feels like rubber', 'The load-shock filter delays torque by 0.4 to 0.9 s in gears 1–3. A cable throttle takes 30–50 ms. Each gear also has its own pedal map, and 1st is very lazy above 4000 rpm.', 'group:pedal', 'Open pedal settings'],

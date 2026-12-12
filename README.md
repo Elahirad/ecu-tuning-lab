@@ -34,7 +34,7 @@ ecu tuning/
 | Software | 34A8T4P38B | 2001BA0095, 2001B30083 | IK02121580, IK01301780 |
 | Chip | MPC5634M / SPC563M64, PowerPC VLE | Infineon TC1728, TriCore (Bosch ME17.8.8) | Renesas SH-2A, probably SH72531 |
 | Byte order | Big-endian | Little-endian | Big-endian |
-| Checksum | 16-bit word sum = 0 | CRC-32 = 0xCAFEAFFE | CRC-32 stored at 0x100244 |
+| Checksum | 16-bit word sum = 0 | CRC-32 and 16-bit sums = 0xCAFEAFFE, in three layers; at start only headers and a pairing key | CRC-32 stored at 0x100244 |
 | Tables found / named | 1,221 / 122 | 611 / 69 | 1,401 / 134 |
 | File format | .bin | .bin | Intel HEX (.bin also opens) |
 
