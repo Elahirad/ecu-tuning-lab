@@ -18,6 +18,8 @@ Paths are in `tools/paths.py`. `tc1-3-archoverview-1.pdf` is the CPU core manual
 |---|---|
 | `python tools/checksum.py in.bin` | Checks the checksums |
 | `python tools/checksum.py in.bin out.bin --fix` | Writes a corrected copy. Never overwrites the input. |
+| `python tools/seedkey.py 11 22 33 44 55 66 77 88` | SecurityAccess (0x27) key for a seed. See [docs/SECURITY_ACCESS.md](../docs/SECURITY_ACCESS.md). |
+| `python tools/verify_seedkey.py` | Checks `seedkey.py` by running the ECU's real cipher bytes in a TriCore interpreter. |
 | `python tools/tcdis.py 0x8009E488 40` | Disassembles 40 instructions |
 | `python tools/rng.py 800A03D2 800A0500` | Prints that range of the annotated listing |
 | `python tools/flow.py D0000C62 2` | Who reads a RAM variable and what they write, 2 levels deep |

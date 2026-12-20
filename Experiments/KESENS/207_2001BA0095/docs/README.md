@@ -3,6 +3,8 @@
 | Document | Answers |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Which chip, memory map, checksum, how tables are stored |
+| [BOOTLOADER.md](BOOTLOADER.md) | The boot-block flash loader: erase/program primitives and its own seed/key |
+| [SECURITY_ACCESS.md](SECURITY_ACCESS.md) | The UDS 0x27 seed/key: TEA-family cipher, the 128-bit key, how to use it |
 | [REV_LIMITER.md](REV_LIMITER.md) | Hard and soft rev limiter, launch limiter, limp-home cap |
 | [PEDAL_RESPONSE.md](PEDAL_RESPONSE.md) | Why the pedal feels like rubber, and how to sharpen it |
 | [GEAR_TORQUE_CAP.md](GEAR_TORQUE_CAP.md) | 1st and 2nd gear are capped at 62.5 % torque |
