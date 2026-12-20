@@ -78,3 +78,54 @@ Restore `0x22602=200`, `0x2D1E8=200`, `0x2D20C=255`. Then recompute the checksum
 - **Limp-home rpm cap** (not launch): 0x800A7BB2 → D0000FB8.
   - Pedal-dependent curve 0x22604: 0/10/40/50+ % pedal → 1216/1216/2816/3328 rpm. A second fault class uses a fixed 1680 rpm (0x22612).
   - Armed by fault-reaction flags (D000230F bit7 / D00022C4 bit6, set in 0x800A3612..36C0 from monitoring and fault states).
+
+## Hard fuel cut has no hysteresis (and none can be calibrated in)
+
+**Question:** can we get a fuel-cut limiter with hysteresis — cut at `n_max`, hold the
+cut off until rpm falls to `n_max − band`, then re-light — so it bounces on the fuel path
+without closing the throttle? **Answer: no. The hard cut is a fixed-threshold comparator
+with no feedback path, and this cannot be changed in calibration.**
+
+### The cut is a single instantaneous compare
+The complete-cut flag is `D00022C7` bit 5. It is written in only three places, all inside
+the limiter, and the only set/clear pair is one per-loop comparator (`0x800A0556..057C`):
+
+```
+flag.5 = (nmot > n_max + C_HARD)        set/cleared every loop, no second threshold
+EEC    = 0  when flag.5 set, else EEA   (0x800A066C -> 0x800A067A)
+```
+
+There is no lower re-enable threshold, no counter and no timer on this bit, so the full
+cut releases the same loop rpm falls back below `n_max + C_HARD`. It bounces tightly on
+that one line.
+
+### `n_max` never moves when the cut engages
+For hysteresis you would need the cut reference `n_max` (`D0000EEE`) to drop while the cut
+is active (resume-lower). Tracing how `n_max` is built in `sub_800A03D2` (`0x800A03D2..0442`):
+
+```
+n_max_target (EE6) = TAB_NMAX[selector]                 0x2D270, static per gear
+ramped             = rises instantly; falls only by C_RAMP (0x2D1E6) per loop
+n_max (EEE)        = min( D0000FB8 , Cutoff 0x2D25A , ramped target )
+```
+
+Inputs to `n_max` are: `D0000FB8` (limp-home / fault-reaction cap), `Cutoff 0x2D25A`
+(static calibration), and the per-gear target. **Neither the fuel-cut flag `D00022C7.5`
+nor the limiter-active flag `D00022F5` is an input.** Confirmed two ways:
+* `D00022C7` bit 5 is read only once in the whole image — `0x800A066C`, to gate `EEC` — and never in the `n_max` block.
+* `D00022F5` is a status/output flag; all of its reads are in other subsystems (cruise, etc.), none inside `0x800A03D2..0442`.
+
+So the cut threshold `n_max + C_HARD` is fixed at runtime (apart from gear selection and
+fault/limp caps), and there is no code path by which a cut event lowers it. A clean
+"cut at X, resume at X − band, no throttle motion" limiter is **not achievable on this
+ECU's fuel-cut path**, and no table value can create the feedback link because it does
+not exist.
+
+### Note on the ramp and the only dynamic reducer
+* `C_RAMP` (`0x2D1E6`) rate-limits only the **downward** movement of `n_max`; the limit jumps up to target instantly. This is a ramp on the limit for gear/selector changes, not a per-bounce hysteresis.
+* The only thing that pulls `n_max` down at runtime is `D0000FB8` (the fault/limp cap, pedal curve `0x22604`). Driving the cut through that would trip fault reactions / DTCs and put the car in limp — not a usable hysteresis mechanism.
+
+### Consequence for tuning
+* **Hard, no throttle bounce** → plain fuel cut (`C_HARD` low); accept the no-hysteresis chatter around the threshold.
+* **Hysteresis *feel*** → only via the torque governor's hold (`EEA < D0000E7E`, where `E7E` is the live torque request, `0x800A04C8..04D0`). That is torque/throttle-based and therefore brings throttle bounce; it is not an rpm-hysteresis on the cut.
+* **Governor shape** is set by maps `0x2D210` (integrator gain → `D0001CD4`) and `0x2D230` (feed-forward → `D0001CD7`), the window `0x2D1E8`, and the integrator clamp `0x2D20C` (which is the output saturation limit, *not* a proportional gain). Sharper governor action = more throttle bounce; the two trade off on the same air-path actuator.
