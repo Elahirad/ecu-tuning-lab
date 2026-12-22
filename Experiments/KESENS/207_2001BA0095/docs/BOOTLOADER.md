@@ -138,13 +138,122 @@ random cases by
   start-up checks (headers, pairing key) described in
   [ARCHITECTURE.md](ARCHITECTURE.md).
 
+## Seed on the wire and how `D0001740` is seeded (inferred from disassembly)
+
+The seed-response builder is **`sub_80008080`**. It does, in order:
+
+```
+80008080: ld.w  d1, [a0]#-0x68c0   ; d1 = D0001750
+80008090: st.w  [a0]#-0x68d0, d1   ; D0001740 = D0001750
+80008094: st.b  [resp]#1, d1>>24   ; seed byte 1
+800080A0: st.b  [resp]#2, (D1740>>16)&FF
+800080AC: st.b  [resp]#3, (D1740>>8)&FF
+800080B6: st.b  [resp]#4, D1740&FF  ; seed byte 4
+```
+
+So the boot seed on the wire = **big-endian `D0001740`**, and `D0001740` is
+simply **copied from `D0001750`** at the moment the seed is requested.
+
+But **no boot-block code ever writes `D0001750`** (or `D0001740`). The only
+writers of `D0001750` in the image are in the *application* (`0x8007BAA2`,
+`0x8007BAF2`), where they store a sensor/monitor byte produced by the
+interpolation library — an unrelated reuse of the same RAM. Likewise the eight
+`W0`/`W1` seed bytes at `D000046C+0xA8` (`D0000514..D000051B`) are written only
+by application code at `0x80061xxx`. And critically, **`sub_80008080` and
+`sub_8000820C` have no reachable caller**: no `call` targets them, and no
+aligned pointer in the boot block (`0x0–0xBFFF`) points at them (the only byte
+matches are segment-descriptor / geometry data such as `0x8000bf74` and the
+flash-size table near `0x80004f00`).
+
+Conclusion: as built in this image, the `sub_80008080`/`sub_8000820C` boot SA is
+**vestigial** — its seed source is never initialized by boot code and nothing
+dispatches to it. This matches the live result in
+[SECURITY_ACCESS.md](SECURITY_ACCESS.md) that the boot-block key was computed
+byte-exact yet **rejected** on the car, and that the real programming-session
+gate is a *distinct application-side* 4-byte seed (latched at startup). So the
+boot seed is neither a boot-side timer/RNG/counter nor a boot-side constant —
+it is an uninitialized/stale RAM cell on a dead path. The *computation*
+(`boot_key`) remains validated byte-exact (40004/40004,
+`python verify_boot_seedkey.py`); only its wiring is dead.
+
+## The transport that drives the dispatcher (inferred from disassembly)
+
+The flash-loader service entry is **`sub_80001F54`**. It reads an op byte at
+`[a4]#0`, bounds-checks `< 8`, and jumps through a table at **`0x8000505C`**
+(8 entries):
+
+| op `[a4]#0` | handler | meaning |
+|---|---|---|
+| 0 | `sub_80001FA2` | return stored status |
+| 1 | `sub_80001F70`→`sub_80002030` | RequestDownload: validate addr/sector vs. region table (RAM `0xD001CE80`, 6×0xC) |
+| 2 | `sub_80001F7C`→`sub_80001DA4` | dispatcher `d4=2` → **erase** |
+| 3 | `sub_80001F82` | dispatcher `d4=1` (no-op `sub_80002200`) |
+| 4 | `sub_80001F70`→`sub_80002030` | region check (program variant) |
+| 5 | `sub_80001F8C`→`sub_80001DDE` | **TransferData**: accumulate bytes into page buffer `[ctx+0x28]`, dispatcher `d4=4` → **program** |
+| 6 | `sub_80001F92`→`sub_80001EF6` | RequestTransferExit / fill remainder, program + `d4=1` |
+| 7 | `sub_80001F98` | read status `[ctx+0x27]` |
+
+The dispatcher **`sub_800021BA`** then: reads `[a4]#1` (must be 1 or 2, else
+NRC 0xB), requires `d4 < 5`, and jumps through table **`0x8000507C`**:
+`d4=0→sub_800021FC`(nop), `1→sub_80002200`(nop), `2→sub_80002204`(erase),
+`3→sub_800021F6`(NRC 0xB), `4→sub_800022F0`(program). (`0x8000505C` and
+`0x8000507C` are contiguous — the service table's 8 words end exactly where the
+primitive table begins.)
+
+Request-struct layout (built e.g. by `sub_80003DC8`, which runs op 4→5→6 to
+program-and-verify a block):
+
+| offset | field |
+|---|---|
+| `+0x00` | op byte (service selector, 0–7) |
+| `+0x01` | sub-op (1/2; set by the region check `sub_80002030` → `[ctx+1]`) |
+| `+0x04` | address / sector base |
+| `+0x08` | end address |
+| `+0x0C` | source data pointer |
+| `+0x10` | length / count |
+| `+0x14` | pointer to the hardware **context struct** (becomes `a12`/`a15` in erase/program; its `+0x1C` is the page source buffer, `+0x18` remaining, `+0x24` page-fill count, `+0x27` status) |
+
+The erase/program handlers read their flash address from the **context struct**
+(`[ctx+4]`/`[ctx+8]`/`[ctx+0x10]`), which `sub_80002030` populated from the
+matched region-table entry — not directly from the on-wire message. The top of
+the chain (who parses the actual CAN/UDS message into `[a4]`) is the set of
+callers of `sub_80003DC8`/`sub_80001F54` in `0x80003Dxx–0x80004xxx`; those were
+read but not transcribed here.
+
+## The `0x8FE00000` erase/program window (inferred; needs TC1728 UM to name sectors)
+
+Both `sub_80002204` (erase) and `sub_800022F0` (program) clamp the flash address
+to the window **`0x8FE00000 – 0x8FE1FFFF`** and then OR it with `0xA0000000`
+before issuing the command cycle (`+0x5554`/`+0xAAA8`/`+0x55F0`):
+
+```
+movh d0,#0x8fe1; addi d0,d0,#-1   → d0 = 0x8FE0FFFF
+... if end <= 0x8FE0FFFF: keep; else clamp sector base to 0x8FE10000
+... unless end > 0x8FE1FFFF (then keep)   → per-bank base clamp
+or   d15, #0xA0000000              → non-cached alias 0xAFE0xxxx
+```
+
+This is a **two-bank, 64 KB-per-bank** layout (bank 0 `0x8FE00000`, bank 1
+`0x8FE10000`), accessed through the segment-A non-cached alias `0xAFE00000`.
+The status poll `sub_8000247C` reads two flash-controller status registers at
+`0xF8001010` and `0xF8002010`. On the Infineon **AUDO** family (TC1796 / TC1728)
+the `0x8FE00000` region is the **Data Flash** (`DFLASH0`/`DFLASH1`); PFlash is at
+`0x80000000`. Naming the exact physical sectors needs the **TC1728 User's
+Manual** — the on-repo PDF is only the generic *TriCore Architecture Overview
+Handbook V1.3.3*, which gives the 16-segment model (segment 8 cached / segment A
+non-cached) but **no flash sector map**, so this identification rests on
+AUDO-family convention plus the firmware evidence above, not on the PDF.
+
 ## Still open
 
-- The seed/key is validated as a *computation*, but which value the ECU
-  actually sends as the seed on the wire (and how `D0001740` is seeded per
-  session) is inferred, not traced end to end.
-- The transport that delivers a request to the dispatcher (CAN/UDS routine,
-  block-transfer / RequestDownload sequencing, the op/sub-op encoding of the
-  request struct) is not fully traced.
-- The exact meaning of the `0x8FE0FFFF`/`0x8FE1FFFF` bounds (which physical
-  sectors they admit) is not confirmed against the TC1728 sector map.
+- Who parses the raw CAN/UDS programming message into the op/sub-op request
+  struct (`[a4]`) at the very top of the transport — the callers of
+  `sub_80003DC8` were located (`0x80003Dxx–0x80004xxx`) but not transcribed.
+- The reachable programming/write gate is now **found and validated** — it does
+  **not** re-use this boot `sub_800083F8`/`847E` computation at all. It is a
+  separate app-side 4-byte **standard-XTEA** handler (`sub_800C8D1C`, key
+  `QUILEESIYEKDOGLA`), which is why the live car rejected the `sub_8000820C`
+  key. See "The write gate, SOLVED in firmware" in
+  [SECURITY_ACCESS.md](SECURITY_ACCESS.md).
+- Physical TC1728 sector IDs for the `0x8FE00000–0x8FE1FFFF` window (needs the
+  TC1728 User's Manual, not the generic arch-overview PDF in the repo).

@@ -82,8 +82,19 @@ python "re tools and setup/tools/seedkey.py" 11 22 33 44 55 66 77 88
 
 * Level A (3/4) confirmed live; **level B (5/6) is not** — its key also depends on a
   chaining word (`chain=`), which was not captured or confirmed on the car.
-* The seed **generator** (what the ECU returns for `0x27 03`) was not traced; it is
-  not needed to answer a seed, only to predict one.
+* The seed **generator** (what the ECU returns for `0x27 03`) is now traced
+  (inferred from disassembly, not byte-exact validated — its STM-timer input is
+  non-deterministic). The `0x27 03/05` handler `sub_800B2E54` first tests whether
+  the level is already unlocked (`sub_800BD198`: `(8 & D0003EF8) != 0` for level A,
+  `0x10` for level B) and, if so, answers an all-zero seed. Otherwise it issues a
+  fresh seed and latches it into RAM for the later key compare:
+  `sub_800B2D84(d4=1)` calls **`sub_800AD5DA`** — the generator — to fill the 8
+  response bytes, then stores them big-endian into `D0004630`/`D0004634`
+  (level A; `D0004638`/`D000463C` for level B). `sub_800AD5DA` is a PRNG: a 32-bit
+  state in RAM **`D0004564`**, re-mixed every 4 output bytes by XOR with the free-
+  running **STM system timer at `0xF0000210`** (byte counter `D000141F`), emitted
+  low-byte-first. So the application seed **varies per request** (timer-seeded),
+  unlike the programming-session seed below (latched at power-up).
 * Which level unlocks what (routine control, write-by-identifier, flashing) is not
   mapped. Reflashing itself is gated separately in the boot block by a magic pair
   (`0xED78`/`0x1287`, `sub_80001254`), not by this seed/key.
@@ -108,6 +119,78 @@ seed→key not yet confirmed live.**
 * The boot-block key (CRC-16 handler `sub_8000820C`) was computed byte-exact and
   **rejected** live (`NRC 0x35`): that routine has zero real callers and is not the
   live gate. So the write gate is a *distinct application-side* 4-byte seed→key.
+
+## The write gate, SOLVED in firmware (validated byte-exact, 2026-12-23)
+
+The 4-byte seed→key gate was found in the firmware by static RE and its algorithm
+**validated byte-exact** against the real ECU bytes. It is **standard XTEA**, and it
+is **not** any of the host `tnm_seedkey.py` algorithms — which is exactly why both
+live attempts were rejected.
+
+Two UDS service-dispatch tables share one table-pair (header `0x80043050`, referenced
+by all three session descriptors at `0x80042F84/FA8/FCC`). That pair holds **two**
+service-`0x27` entries, the only two in the whole image:
+
+| Table entry | mask | handler | seed | cipher |
+|---|---|---|---|---|
+| file `0x433D8` | `FE07FF27` | `sub_800B2E54` | 8 bytes | application XTEA (above), subfn 3/4/5/6 — live-confirmed |
+| file `0x43180` | `FFFFFF27` | **`sub_800C8D1C`** | **4 bytes** | **the write gate**, subfn 1/2 |
+
+Since `sub_800B2E54` (same table-pair) is the live-confirmed application gate, this
+pair is the live diagnostic config; the write handler beside it is equally live. (The
+earlier note that the `0x800AB5xx` XTEA "is not wired to `0x27`" predated finding this
+second service table — it **is** wired, via `sub_800C8D1C`.)
+
+| Part | Address | Note |
+|---|---|---|
+| Write-gate `0x27` handler | `sub_800C8D1C` | subfn **1** = requestSeed, subfn **2** = sendKey; other subfns → NRC `0x12` |
+| Seed/key engine | `sub_800AB4E8` | `d4=1` generate 4-byte seed, `d4=2` check key |
+| The cipher | inside `sub_800AB4E8` (`0x800AB5A0`+) | **standard XTEA, 2 rounds**, delta `0x9E3779B9`, key index `sum&3` / `(sum>>11)&3` |
+| 128-bit XTEA key | file `0x42180` | ASCII **`QUILEESIYEKDOGLA`** = LE words `[0x4C495551,0x49534545,0x444B4559,0x414C474F]`; identical in BA0095 / B30083 / NO_O2 |
+| Latched seed (RAM) | `0xD000537C` (`a0`+`0x27D4`) | the cell the key-check reads, big-endian |
+| Seed generator | `sub_800AD5DA` | builds the seed from an accumulator at RAM `0xD0004564` (`a0`+`0x19BC`) mixed every 4th byte with the STM free-running timer `0xF0000210` |
+
+**Protocol** (seed and key 4 bytes, taken/sent **big-endian**):
+```
+0x27 0x01            -> 0x67 0x01 <4 seed bytes>     request seed
+0x27 0x02 <4 key>                                    send key
+```
+Attempt counter RAM `0xD00012FF` (3 tries → NRC `0x36`), seed-issued flag `0xD00012FC`.
+
+**Algorithm** (`v0` is the 32-bit key returned):
+```
+v0 = seed; v1 = ~seed; sum = 0
+for 2 rounds:
+    v0 += (((v1<<4) ^ (v1>>5)) + v1) ^ (sum + k[sum & 3])
+    sum += 0x9E3779B9
+    v1 += (((v0<<4) ^ (v0>>5)) + v0) ^ (sum + k[(sum>>11) & 3])
+key = v0
+```
+
+Implemented in `../re tools and setup/tools/prog_seedkey.py`; **validated byte-exact**
+by `verify_prog_seedkey.py`, which executes the real bytes of `sub_800AB4E8` in a
+TriCore interpreter and captures `d2` at `0x800AB61C`:
+```
+python verify_prog_seedkey.py            # -> 20000/20000 random match
+```
+
+**Predicted keys for the two live-captured seeds** (big-endian on the wire):
+
+| seed (on wire) | key (on wire) |
+|---|---|
+| `91013ED4` | `4E1C1A54` |
+| `0BFB7D0E` | `56C5BD8E` |
+
+None of `level1` / `findkey` (nor their byte-order variants) produce these, confirming
+the host generic algorithm is the wrong family for this ECU.
+
+**One point still inferred, not validated:** the *subfunction numbering*. The firmware
+handler `sub_800C8D1C` uses requestSeed = subfn `01` and sendKey = subfn `02` (subfn
+`03/05/07` → NRC `0x12`). The earlier live note recorded the programming-session seed
+on subfn `03/07` with `01/05` → NRC `0x12`. Only two `0x27` handlers exist in the whole
+image and only this one is 4-byte, so this **is** the write gate regardless; the
+earlier note's subfunction labels are the likely error. The next live session should
+request the seed on **`0x27 01`** and answer on **`0x27 02`** with the key above.
 
 ## The TNM programmer (how the tool does it) — fully reversed
 
@@ -147,7 +230,12 @@ via `mask.dll` / `Mask1.dll`, which were reversed byte-exact in
 * `FindKeyFromSeed`   — 32-bit, table = SHA-256 K[]   (algorithm A)
 * `generateKeyLevel3` — 64-bit, multi-stage           (algorithm B)
 
-## Candidate matrix (to test live when the car is available)
+## Candidate matrix (SUPERSEDED — kept for history)
+
+> **Superseded by "The write gate, SOLVED in firmware" above.** The gate is standard
+> XTEA with the key `QUILEESIYEKDOGLA`, not any host `tnm_seedkey.py` algorithm, so this
+> sweep of host-algorithm candidates is moot. Use `prog_seedkey.py` instead. The rows
+> below are left only to document what was already ruled out live.
 
 Two combinations are already **rejected** live: `level1(91013ED4)=59089850` and
 `findkey(0BFB7D0E)=53204EF7`, both big-endian seed → big-endian key, subfunction 3.
